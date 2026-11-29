@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>Beta 4.4.0-beta.12</title>
+<title>Beta 4.4.0-beta.13</title>
 <style>
 :root {
-  --bg: #000000; --surface: #141414; --raised: #1f1f1f; --line: #5c5c5c;
+  --bg: #000000; --surface: #141414; --raised: #0e0e0e; --line: #5a3d12;   
+  --panel: #0a0a0a; --panel-line: #2a1c08; --rule: 3px; --dot: #1c1c1c;   
   --text: #ffffff; --muted: #d0d0d0; --accent: #ff9a1a; --on-accent: #000000;
   --danger: #ff6b6b;
   --guide: #b48cff; --on-guide: #000000;   
@@ -15,9 +16,10 @@
   --font-ui: system-ui, sans-serif;   
   --font-num: "Atkinson Hyperlegible", system-ui, sans-serif;
   --num-slant: normal;
-  --radius: 12px; --stroke: 1.5px; --label-case: none;
+  --radius: 6px; --stroke: 2px; --label-case: uppercase;
+  --glow: 0 0 22px #ffffff55, 0 0 3px #fff; --glow-accent: 0 0 26px #ff9a1a55; --glow-label: 0 0 12px #ff9a1a88;   
   
-  --status-size: var(--fs-24); --status-weight: 600; --status-tracking: 0.02em; --status-color: var(--text); --status-font: var(--font-num);
+  --status-size: var(--fs-18); --status-weight: 700; --status-tracking: 0.2em; --status-color: var(--accent); --status-font: var(--font-num);
   
   --fs-12: 12px; --fs-13: 13px; --fs-14: 14px; --fs-15: 15px; --fs-16: 16px; --fs-18: 18px; --fs-24: 24px; --fs-28: 28px;
   --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px;
@@ -84,12 +86,13 @@ body{margin:0;background:var(--bg)}
 <body>
 <div class="pg"><div class="in">
 <div class="bub">
-<div class="ttl"><a class="back" href="../index.html" aria-label="Beta">‹</a><b>4.4.0-beta.12</b><span class="chip">BETA</span></div>
-<div class="meta">Built from main · 12 commits since v4.3.0. A test build for units with engineering mode on. It is not an official release; the official release 4.4.0 replaces it.</div>
+<div class="ttl"><a class="back" href="../index.html" aria-label="Beta">‹</a><b>4.4.0-beta.13</b><span class="chip">BETA</span></div>
+<div class="meta">Built from main · 13 commits since v4.3.0. A test build for units with engineering mode on. It is not an official release; the official release 4.4.0 replaces it.</div>
 </div>
 <div class="sec">
-<div class="sh"><b>Changes since v4.3.0</b><span class="n">12</span></div>
+<div class="sh"><b>Changes since v4.3.0</b><span class="n">13</span></div>
 <div class="tl">
+<div class="c"><span class="ty">commit</span><span class="tx">Web UI 2.0 (LED look L2), header, game clock status, interval layout, stopwatch signal, layout check (#514 #515 #517 #518 #519 #478) (#529)</span></div>
 <div class="c"><span class="ty">commit</span><span class="tx">ui_doc.py: a fresh Chrome profile per shot, builds are reproducible (#465) (#524)</span></div>
 <div class="c"><span class="ty">Tests</span><span class="tx">the web pictures are checked only at a release (ui_doc.py check --pictures, gate 15); the duplicate guide test in S1 is dropped (#465) (#523)</span></div>
 <div class="c"><span class="ty">commit</span><span class="tx">Token economy: release-prepare tighter (8.4 to 6.7 KB), CLAUDE.md no longer repeats the docs index and the skill table; release budgets lowered to 14 KB (#513)</span></div>
