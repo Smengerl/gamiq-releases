@@ -1,16 +1,16 @@
 {
  "format": 1,
  "channel": "official",
- "version": "4.3.0",
- "summary": "New game type interval timer (work, rest, rounds) and a colour wheel for circuit training",
+ "version": "4.4.0",
+ "summary": "A new look and a calmer web page: the whole phone page in the LED look with one operating panel",
  "images": [
   {
    "hw": "mps3-64",
-   "url": "https://smengerl.github.io/gamiq-releases/official/4.3.0/gamiq-mps3-64-4.3.0.bin",
-   "size": 1893792,
-   "sha256": "dbe52db2fbf30961eed5964c3f002347d10e105b6a9bc0707453cc06ec7dbc18",
+   "url": "https://smengerl.github.io/gamiq-releases/official/4.4.0/gamiq-mps3-64-4.4.0.bin",
+   "size": 1898096,
+   "sha256": "c5365ade4f1eedbad1ccce9a22c7ce8bfcb2772ac17d494182c5e1cb4fb2bf65",
    "min_version": "2.0.0-0"
   }
  ],
- "notes_url": "https://smengerl.github.io/gamiq-releases/official/4.3.0/notes.html"
+ "notes_url": "https://smengerl.github.io/gamiq-releases/official/4.4.0/notes.html"
 }

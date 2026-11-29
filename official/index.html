@@ -6,7 +6,8 @@
 <title>Release notes</title>
 <style>
 :root {
-  --bg: #000000; --surface: #141414; --raised: #1f1f1f; --line: #5c5c5c;
+  --bg: #000000; --surface: #141414; --raised: #0e0e0e; --line: #5a3d12;   
+  --panel: #0a0a0a; --panel-line: #2a1c08; --rule: 3px; --dot: #1c1c1c;   
   --text: #ffffff; --muted: #d0d0d0; --accent: #ff9a1a; --on-accent: #000000;
   --danger: #ff6b6b;
   --guide: #b48cff; --on-guide: #000000;   
@@ -15,7 +16,10 @@
   --font-ui: system-ui, sans-serif;   
   --font-num: "Atkinson Hyperlegible", system-ui, sans-serif;
   --num-slant: normal;
-  --radius: 12px; --stroke: 1.5px; --label-case: none;
+  --radius: 6px; --stroke: 2px; --label-case: uppercase;
+  --glow: 0 0 22px #ffffff55, 0 0 3px #fff; --glow-accent: 0 0 26px #ff9a1a55; --glow-label: 0 0 12px #ff9a1a88;   
+  
+  --status-size: var(--fs-18); --status-weight: 700; --status-tracking: 0.2em; --status-color: var(--accent); --status-font: var(--font-num);
   
   --fs-12: 12px; --fs-13: 13px; --fs-14: 14px; --fs-15: 15px; --fs-16: 16px; --fs-18: 18px; --fs-24: 24px; --fs-28: 28px;
   --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px;
@@ -85,8 +89,11 @@ body{margin:0;background:var(--bg)}
 <div class="bub">
 <div class="ttl col"><b>Release notes</b><span>Units of the same MAJOR version work together. A new MAJOR version is not compatible with older units: flash both.</span></div>
 <div class="tlx">
+<div class="grp">4.4</div>
+<a class="row now last" href="4.4.0/notes.html"><span class="tx"><b>v4.4.0</b><small>2026-11-29 · A new look and a calmer web page: the whole phone page in the LED look with one operating panel</small></span><svg class="op" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5H5V6h5"/></svg></a>
+
 <div class="grp">4.3</div>
-<a class="row now last" href="4.3.0/notes.html"><span class="tx"><b>v4.3.0</b><small>2026-11-27 · New game type interval timer (work, rest, rounds) and a colour wheel for circuit training</small></span><svg class="op" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5H5V6h5"/></svg></a>
+<a class="row last" href="4.3.0/notes.html"><span class="tx"><b>v4.3.0</b><small>2026-11-27 · New game type interval timer (work, rest, rounds) and a colour wheel for circuit training</small></span><svg class="op" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5H5V6h5"/></svg></a>
 
 <div class="grp">4.2</div>
 <a class="row" href="4.2.1/notes.html"><span class="tx"><b>v4.2.1</b><small>2026-11-24 · A delivery after 4.2.0: the update screen, the settings of each game type, a manual with</small></span><svg class="op" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5H5V6h5"/></svg></a>
