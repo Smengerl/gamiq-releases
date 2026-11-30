@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>Beta</title>
+<title>Release notes v4.5.0</title>
 <style>
 :root {
   --bg: #000000; --surface: #141414; --raised: #0e0e0e; --line: #5a3d12;   
@@ -85,12 +85,43 @@ body{margin:0;background:var(--bg)}
 </head>
 <body>
 <div class="pg"><div class="in">
-<div class="hd">GAMiq</div>
 <div class="bub">
-<div class="ttl col"><b>Beta channel</b></div>
-<div class="meta">A test build for units with engineering mode on; only the latest beta is kept.</div>
+<div class="ttl"><a class="back" href="../index.html" aria-label="All versions">‹</a><b>v4.5.0</b><span class="n">2026-11-30</span></div>
+<div class="meta">A way to turn a unit's picture without a cable, and a calmer, more consistent phone page: the orientation of a mounted unit is corrected from the web page, and every game type uses the same words for the same action. Works with units of the same MAJOR version; update all units.</div>
 </div>
-<p class="foot"><a href="4.5.0-beta.14/notes.html">Notes of 4.5.0-beta.14</a></p>
+<div class="sec">
+<div class="sh"><svg class="sic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><b>Highlights</b><span class="n">4</span></div>
+<div class="list"><div class="it"><b>Orientation of a unit, corrected over WiFi</b>with engineering mode on, the unit's details in <i>Einstellungen</i> offer 0°, 90°, 180° and 270°, and the picture turns at once, on the Master and, relayed, on a Slave. The correction is kept like the orientation written at delivery: it survives updates, public images and an NVS erase; <code>ship factory</code> clears it.<br><span class="ref">#539</span></div>
+<div class="it"><b>One word per action</b>the game types use the same words for pause, resume, reset and the other keys; a state word is never a key name; the rules are in the design system and a check finds sizes outside the design tokens.<br><span class="ref">#516</span></div>
+<div class="it"><b>Readability from a distance</b>digit heights and contrast of the colour pairs, measured on the golden images, what may be claimed and the weak spots, in the design system. No viewing distance is claimed until it is measured on a real panel.<br><span class="ref">#375</span></div>
+<div class="it"><b>Pictures for the public site</b>the pictures of the site are made per language with a manifest, and release gate 17 checks that they, and the copy in the site's repository, are current.<br><span class="ref">#531</span><span class="ref">#546</span></div>
+</div>
+</div>
+
+<div class="sec">
+<div class="sh"><svg class="sic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><b>Fixes and changes</b><span class="n">4</span></div>
+<div class="list"><div class="it">The language folders of the manual are published to the release repository.<br><span class="ref">#536</span></div>
+<div class="it">The layout check of the phone page no longer fails by chance: the mock server's backlog and a race of the page's iframes.<br><span class="ref">#534</span></div>
+<div class="it">The trace of a game no longer prints garbage while the game type changes: four name lookups read past their table (found by the first run of the tests on Linux, #545).</div>
+<div class="it">Build and CI: the build platform is pinned to the pioarduino release the units are built with (the plain name had moved to Arduino-ESP32 4.0 and broke every fresh build), the checks and the simulation run on Linux before a beta or a release is published, and the release gates fail when <code>gh</code> or <code>git</code> cannot answer.<br><span class="ref">#545</span><span class="ref">#548</span><span class="ref">#555</span></div>
+</div>
+</div>
+
+<div class="sec">
+<div class="sh"><svg class="sic warn" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l9 16H3z"/><path d="M12 10v4"/><path d="M12 17.2v.1"/></svg><b>Known limits</b><span class="n">4</span></div>
+<div class="list"><div class="it">The display still flickers during an OTA update; it is cosmetic and not planned<br><span class="ref">#454</span></div>
+<div class="it">The QR code of the real panel scans only sometimes<br><span class="ref">#2</span></div>
+<div class="it">The USB port on the back of the enclosure gives neither power nor data<br><span class="ref">#27</span></div>
+<div class="it">The contrast check of the golden images in <code>panel.py</code> and the decision on the weak spots of the readability study are not done<br><span class="ref">#375</span></div>
+</div>
+</div>
+
+<div class="sec">
+<div class="sh"><svg class="sic ok" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg><b>Hardware verification</b></div>
+<div class="hw">The orientation correction was tried by the owner on the blue unit on 2026-11-30 (one quarter turn clockwise, by eye), on a development build of this source (<code>4.4.0-2-g4748718-dirty</code>). Stages S0 to S2 ran in simulation and on Linux for the release commit. Stages S4 and S5 and the hardware rows of the list (H30: the orientation correction after an update and an NVS erase, the flash write while a clock runs) were not run on the release build. The owner accepted these gates, and the licence and site gates, without a run on the release build (2026-11-30).</div>
+</div>
+
+<div class="nav"><a href="../4.4.0/notes.html">‹ v4.4.0</a><span></span></div>
 </div></div>
 </body>
 </html>
