@@ -1,16 +1,16 @@
 {
  "format": 1,
  "channel": "official",
- "version": "4.5.0",
- "summary": "A way to turn a unit's picture without a cable, and a calmer, more consistent phone page: the",
+ "version": "4.6.0",
+ "summary": "Judo as a new game type, full 8-bit colour inside the firmware and a way to calibrate the",
  "images": [
   {
    "hw": "mps3-64",
-   "url": "https://smengerl.github.io/gamiq-releases/official/4.5.0/gamiq-mps3-64-4.5.0.bin",
-   "size": 1919472,
-   "sha256": "24153492f67f61bad481209b91c7c86392afd8cab16b95b77429ad7c6c3e0d6d",
+   "url": "https://smengerl.github.io/gamiq-releases/official/4.6.0/gamiq-mps3-64-4.6.0.bin",
+   "size": 1970000,
+   "sha256": "4ec850b2bb435a0528ff1203f415c5168c942c12e1daf5d4b76259967d92bdb8",
    "min_version": "2.0.0-0"
   }
  ],
- "notes_url": "https://smengerl.github.io/gamiq-releases/official/4.5.0/notes.html"
+ "notes_url": "https://smengerl.github.io/gamiq-releases/official/4.6.0/notes.html"
 }
