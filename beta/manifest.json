@@ -1,16 +1,16 @@
 {
  "format": 1,
  "channel": "beta",
- "version": "4.6.0-beta.14",
+ "version": "4.6.0-beta.15",
  "summary": "Test build of main since v4.5.0, for units with engineering mode",
  "images": [
   {
    "hw": "mps3-64",
-   "url": "https://smengerl.github.io/gamiq-releases/beta/4.6.0-beta.14/gamiq-mps3-64-4.6.0-beta.14.bin",
-   "size": 1970000,
-   "sha256": "f4848b222d902cbbae19203e5867fddd0eac752b3691a5ec0d4cb17471789e34",
+   "url": "https://smengerl.github.io/gamiq-releases/beta/4.6.0-beta.15/gamiq-mps3-64-4.6.0-beta.15.bin",
+   "size": 1969984,
+   "sha256": "eb3d352747f4ba1a1bdc5fdd42b6afba22a3438653d35b467c4d952c9247f20f",
    "min_version": "2.0.0-0"
   }
  ],
- "notes_url": "https://smengerl.github.io/gamiq-releases/beta/4.6.0-beta.14/notes.html"
+ "notes_url": "https://smengerl.github.io/gamiq-releases/beta/4.6.0-beta.15/notes.html"
 }
