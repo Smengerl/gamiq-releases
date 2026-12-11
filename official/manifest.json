@@ -1,16 +1,16 @@
 {
  "format": 1,
  "channel": "official",
- "version": "4.6.0",
- "summary": "Judo as a new game type, full 8-bit colour inside the firmware and a way to calibrate the",
+ "version": "4.7.0",
+ "summary": "A new panel driver with finer colour steps and a calmer WiFi, and a guided way to deliver units",
  "images": [
   {
    "hw": "mps3-64",
-   "url": "https://smengerl.github.io/gamiq-releases/official/4.6.0/gamiq-mps3-64-4.6.0.bin",
-   "size": 1970000,
-   "sha256": "4ec850b2bb435a0528ff1203f415c5168c942c12e1daf5d4b76259967d92bdb8",
+   "url": "https://smengerl.github.io/gamiq-releases/official/4.7.0/gamiq-mps3-64-4.7.0.bin",
+   "size": 1964736,
+   "sha256": "335c53f46b152c224e7c54729e03c2cfdf6b20e4643fe1fb620eadef8ddd9070",
    "min_version": "2.0.0-0"
   }
  ],
- "notes_url": "https://smengerl.github.io/gamiq-releases/official/4.6.0/notes.html"
+ "notes_url": "https://smengerl.github.io/gamiq-releases/official/4.7.0/notes.html"
 }

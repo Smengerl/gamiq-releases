@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Release notes v4.7.0</title>
+<style>
+:root {
+  --bg: #000000; --surface: #141414; --raised: #0e0e0e; --line: #5a3d12;   
+  --panel: #0a0a0a; --panel-line: #2a1c08; --rule: 3px; --dot: #1c1c1c;   
+  --text: #ffffff; --muted: #d0d0d0; --accent: #ff9a1a; --on-accent: #000000;
+  --danger: #ff6b6b;
+  --guide: #b48cff; --on-guide: #000000;   
+  --shadow: #5c5c5c; --shadow-size: 4px;   
+  --unit: #ff4d4d;   
+  --font-ui: system-ui, sans-serif;   
+  --font-num: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --num-slant: normal;
+  --radius: 6px; --stroke: 2px; --label-case: uppercase;
+  --glow: 0 0 22px #ffffff55, 0 0 3px #fff; --glow-accent: 0 0 26px #ff9a1a55; --glow-label: 0 0 12px #ff9a1a88;   
+  
+  --status-size: var(--fs-18); --status-weight: 700; --status-tracking: 0.2em; --status-color: var(--accent); --status-font: var(--font-num);
+  
+  --fs-12: 12px; --fs-13: 13px; --fs-14: 14px; --fs-15: 15px; --fs-16: 16px; --fs-18: 18px; --fs-24: 24px; --fs-28: 28px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px;
+  --touch: 44px; --btn: 80px;
+  
+  --bubble-shadow: drop-shadow(var(--shadow-size) var(--shadow-size) 0 var(--shadow));
+}
+html{touch-action:pan-x pan-y}
+body{margin:0;background:var(--bg)}
+.pg{box-sizing:border-box;min-height:100vh;background:var(--bg);color:var(--text);font:var(--fs-15)/1.5 var(--font-ui);padding:20px var(--sp-4) 40px}
+.pg{--ok:#7cff6b}   /* this page's own "checked" green (a passed row, the hardware box); the phone page has none */
+.pg *{box-sizing:border-box}
+.pg .in{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:24px}
+.pg a{color:var(--accent)}
+.pg code{font-size:var(--fs-13);background:var(--bg);padding:1px 5px;border-radius:4px}
+.pg .hd{font-size:var(--fs-13);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.pg .bub{background:var(--surface);border:var(--stroke) solid var(--line);border-radius:20px;filter:var(--bubble-shadow);overflow:hidden}
+.pg .ttl{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) var(--sp-4);border-bottom:var(--stroke) solid var(--line)}
+.pg .ttl b{flex:1;font-size:var(--fs-18)}
+.pg .ttl .n{font-size:var(--fs-13);color:var(--muted)}
+.pg .ttl.col{display:block;padding:14px var(--sp-4)}
+.pg .ttl.col b{display:block}
+.pg .ttl.col span{font-size:var(--fs-13);color:var(--muted)}
+.pg .back{display:flex;align-items:center;justify-content:center;width:var(--touch);height:var(--touch);margin:-8px 0 -8px -12px;color:var(--text);text-decoration:none;font-size:22px}
+.pg .meta{padding:var(--sp-3) var(--sp-4);font-size:var(--fs-14);color:var(--muted)}
+.pg .meta+.meta{padding-top:0}
+.pg .sic{flex:none;color:var(--accent)}
+.pg .sic.warn{color:var(--danger)}
+.pg .sic.ok{color:var(--ok)}
+.pg .sec{display:flex;flex-direction:column;gap:var(--sp-3)}
+.pg .sh{display:flex;align-items:center;gap:var(--sp-3);padding:0 var(--sp-1)}
+.pg .sh b{flex:1;font-size:var(--fs-18)}
+.pg .sh .n{font-size:var(--fs-13);color:var(--muted)}
+.pg .list{display:flex;flex-direction:column;gap:10px}
+.pg .it{padding:14px;background:var(--raised);border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-14);overflow-wrap:anywhere}
+.pg .it b{display:block;margin-bottom:2px;font-size:var(--fs-15)}
+.pg .ref,.pg .chip{display:inline-block;padding:0 var(--sp-2);border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-12);color:var(--muted)}
+.pg .ref{margin:6px 6px 0 0}
+.pg .chip{border-color:var(--accent);font-weight:600;color:var(--accent)}
+.pg .hw{padding:14px;border:var(--stroke) solid var(--ok);border-radius:var(--radius);font-size:var(--fs-14);background:var(--raised)}
+.pg .nav{display:flex;justify-content:space-between;gap:var(--sp-4);padding:0 var(--sp-1);font-size:var(--fs-14)}
+.pg .tlx{position:relative;padding:6px 0 var(--sp-2)}
+.pg .tlx:before{content:"";position:absolute;left:27px;top:30px;bottom:34px;width:var(--stroke);background:var(--line)}
+.pg .grp{padding:var(--sp-3) var(--sp-4) 2px 52px;font-size:var(--fs-12);font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.pg .row{position:relative;display:flex;align-items:center;gap:var(--sp-3);min-height:64px;padding:var(--sp-3) var(--sp-4) var(--sp-3) 52px;color:var(--text);text-decoration:none}
+.pg .row:before{content:"";position:absolute;left:22px;top:23px;width:11px;height:11px;border-radius:50%;background:var(--surface);border:var(--stroke) solid var(--accent)}
+.pg .row.now:before{background:var(--accent)}
+.pg .row:after{content:"";position:absolute;left:52px;right:var(--sp-4);bottom:0;border-bottom:var(--stroke) solid var(--line)}
+.pg .row.last:after{display:none}
+.pg .tx{flex:1;min-width:0}
+.pg .tx b{display:flex;align-items:center;gap:var(--sp-2);font-size:var(--fs-16)}
+.pg .tx small{display:block;font-size:var(--fs-13);line-height:1.4;color:var(--muted)}
+.pg .op{flex:none;color:var(--muted)}
+.pg .foot{margin:0;font-size:var(--fs-13);color:var(--muted)}
+.pg .tl{position:relative;display:flex;flex-direction:column;gap:10px;padding-left:28px}
+.pg .tl:before{content:"";position:absolute;left:5px;top:12px;bottom:12px;width:var(--stroke);background:var(--line)}
+.pg .c{position:relative;display:flex;align-items:flex-start;gap:10px;padding:var(--sp-3);background:var(--raised);border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-14);overflow-wrap:anywhere}
+.pg .c:before{content:"";position:absolute;left:-28px;top:16px;width:11px;height:11px;border-radius:50%;background:var(--surface);border:var(--stroke) solid var(--accent)}
+.pg .ty{flex:none;width:76px;padding:0 var(--sp-2);text-align:center;border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-12);color:var(--muted)}
+.pg .ty.fix{border-color:var(--danger);color:var(--danger)}
+.pg p{margin:0}
+</style>
+</head>
+<body>
+<div class="pg"><div class="in">
+<div class="bub">
+<div class="ttl"><a class="back" href="../index.html" aria-label="All versions">‹</a><b>v4.7.0</b><span class="n">2026-12-11</span></div>
+<div class="meta">A new panel driver with finer colour steps and a calmer WiFi, and a guided way to deliver units over USB. Works with units of the same MAJOR version; update all units; units of 4.6 keep working but lose their colour calibration, see <i>Updating from 4.6</i>.</div>
+</div>
+<div class="sec">
+<div class="sh"><svg class="sic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><b>Highlights</b><span class="n">6</span></div>
+<div class="list"><div class="it"><b>Panel driver with 8 bit planes</b>the display is driven by the full-DMA driver at 8 bit planes instead of 4: dark greys and the first steps of a gradient are finer, the WiFi stays clean (panel clock 10 MHz, drive strength 1), the update over WiFi no longer makes the panel flash, and the RAM left beside the driver is enough for the update over HTTPS (H38 to H40).<br><span class="ref">#580</span></div>
+<div class="it"><b>Delivery values only over USB</b>a unit never writes its own record any more; colour, orientation, logo and the panel calibration are written by the owner's tool from the register of delivered units (<code>owner/register/</code>) and read back byte by byte.<br><span class="ref">#610</span><span class="ref">#614</span><span class="ref">#616</span></div>
+<div class="it"><b>Guided production run</b><code>ship factory --port P</code> writes the register's values, then talks to the running unit over the USB cable (orientation arrow, every pixel, gradient, calibration) and checks its <code>status</code> against the register; <code>ship bench setup</code> puts WiFi and engineering mode on a bench unit over the same channel.<br><span class="ref">#617</span><span class="ref">#618</span></div>
+<div class="it"><b>Calibration by candidate pictures</b><code>choose</code> in <code>ship calibrate</code> shows four grey gradients in the quarters of the panel; the owner picks the best one, round by round (exponent, then white balance).<br><span class="ref">#619</span></div>
+<div class="it"><b>Panel calibration in the unit record</b>one entry per colour depth (8 planes on today's units), written with the record.<br><span class="ref">#613</span></div>
+<div class="it"><b>USB command channel</b>the service mode, <code>status</code>, previews of orientation and calibration also work over the cable, in every state but the splash.<br><span class="ref">#612</span></div>
+</div>
+</div>
+
+<div class="sec">
+<div class="sh"><svg class="sic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><b>Fixes and changes</b><span class="n">8</span></div>
+<div class="list"><div class="it">No orientation choice in the web page, the unit link or REST any more: the orientation is a delivery value.<br><span class="ref">#615</span></div>
+<div class="it">A command the page could not deliver is reported to the operator ("Befehl nicht angenommen"); a full command queue is answered <code>503</code> and the page repeats it; commands queued while the Master stops are dropped.<br><span class="ref">#608</span><span class="ref">#609</span></div>
+<div class="it">A restarted Master keeps a time changed before the first start; every game type takes over a game when one unit of a pair restarts.<br><span class="ref">#626</span></div>
+<div class="it">Judo: a pure timer waits at time-up for Golden Score.<br><span class="ref">#604</span></div>
+<div class="it">Colour cycle and time bar: the Slave takes over the step count and a changed total; a bar is never fuller than full.</div>
+<div class="it">The report of a Slave on the unit link has room again: no IP, no offer summaries.<br><span class="ref">#576</span></div>
+<div class="it">Findings of the v4.0.0 to v4.6.0 review: link codecs, command queue, orientation guard.<br><span class="ref">#607</span></div>
+<div class="it">Tools: <code>ship bench</code> stops when a bench unit is not with the Master and when another server holds the ports; <code>ship factory</code> waits for the old USB port to vanish, accepts the reset only when esptool printed it, and compares the partition before the restart; the merge check runs on Linux; a beta is built only on demand; an official release closes its tracking issue and milestone.<br><span class="ref">#599</span><span class="ref">#592</span><span class="ref">#625</span><span class="ref">#595</span><span class="ref">#634</span><span class="ref">#605</span></div>
+</div>
+</div>
+
+<div class="sec">
+<div class="sh"><svg class="sic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/></svg><b>Updating from 4.6</b><span class="n">2</span></div>
+<div class="list"><div class="it">Units of 4.6 take the update over WiFi and keep colour, orientation of the record, name and pairing. <b>Their calibration and the orientation adjustment made in the service mode are gone</b> (4.7 reads neither, owner decision #614): the panel shows the default calibration until the unit is calibrated again and written over USB (<code>ship calibrate</code>, then <code>ship factory</code>).</div>
+<div class="it">Units of 4.6 and 4.7 pair and play together; the 4.7 unit ignores the orientation and IP a 4.6 unit reports.</div>
+</div>
+</div>
+
+<div class="sec">
+<div class="sh"><svg class="sic warn" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l9 16H3z"/><path d="M12 10v4"/><path d="M12 17.2v.1"/></svg><b>Known limits</b><span class="n">2</span></div>
+<div class="list"><div class="it">The site sync of gamiq-site stops where <code>print/stl/_hooks.stl</code> is missing from the repository; it concerns the website, not the units.<br><span class="ref">#593</span></div>
+<div class="it">The QR code of the real panel scans only sometimes.<br><span class="ref">#2</span></div>
+</div>
+</div>
+
+<div class="sec">
+<div class="sh"><svg class="sic ok" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg><b>Hardware verification</b><span class="n">8</span></div>
+<div class="hw">On the bench units <code>cb5cb0</code> and <code>cb5cb4</code> over WiFi, build <code>4.6.0-74-g374937b</code> (same sources as the merge of #645):</div><div class="hw"><b>S4 hardware suite:</b> 10 of 10 passed.</div><div class="hw"><b>S5 soak, 60 min, 3 phones:</b> 8 targets met, 0 not met; commands confirmed 100 % (1092 of 1092, none lost or run twice), phones online 100 %, no unplanned restart, game kept over 7 of 7 resets of a unit by command (not a real power cut). A1 and A2 (pair availability, split brain) were not measurable in this run.</div><div class="hw">During development: H35 without the preview step, H36 on <code>cb5cb0</code>, H38 to H40 (WiFi, no flashing during the update, RAM).</div><div class="hw">Run with the owner at the panels on 2026-12-11 (bench units <code>cb5cb0</code> red and <code>cb5cb4</code> blue, build <code>4.6.0-74-g374937b</code>):</div><div class="hw"><b>S6, panels and QR by eye:</b> checked and accepted by the owner.</div><div class="hw"><b>H34, USB command channel (#612):</b> <code>status</code>, <code>service</code>, <code>pattern</code>, <code>orient</code> and <code>gamma</code> each answered by one line, <code>store</code> refused, three malformed lines unanswered, the unit stayed on the WiFi; the panel followed every step as expected.</div><div class="hw"><b>H35, workshop run (#617):</b> <code>ship factory --preview</code> on <code>cb5cb4</code>: record read, register written, read back and checked, orientation and pixels by eye ok. With the Mac's USB port as the only supply the full white screen caused two brownout restarts (<code>bo=2</code>) and a yellowish white; on the mains supply the same white picture stayed on and neutral. A unit needs its own supply for the full white screen.</div><div class="hw"><b>H37, candidate pictures (#619):</b> <code>ship calibrate --unit cb5cb4</code>, <code>choose</code>: the four quarters differ visibly, the chosen table looks better on the full gradient.</div><div class="hw"><b>H41, tearing:</b> an interval session of 8 rounds on both units, no tearing seen.</div>
+</div>
+
+<div class="nav"><a href="../4.6.0/notes.html">‹ v4.6.0</a><span></span></div>
+</div></div>
+</body>
+</html>
