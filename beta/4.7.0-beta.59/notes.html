@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>Beta 4.7.0-beta.50</title>
+<title>Beta 4.7.0-beta.59</title>
 <style>
 :root {
   --bg: #000000; --surface: #141414; --raised: #0e0e0e; --line: #5a3d12;   
@@ -86,12 +86,20 @@ body{margin:0;background:var(--bg)}
 <body>
 <div class="pg"><div class="in">
 <div class="bub">
-<div class="ttl"><a class="back" href="../index.html" aria-label="Beta">‹</a><b>4.7.0-beta.50</b><span class="chip">BETA</span></div>
-<div class="meta">Built from main · 34 commits since v4.6.0. A test build for units with engineering mode on. It is not an official release; the official release 4.7.0 replaces it.</div>
+<div class="ttl"><a class="back" href="../index.html" aria-label="Beta">‹</a><b>4.7.0-beta.59</b><span class="chip">BETA</span></div>
+<div class="meta">Built from main · 42 commits since v4.6.0. A test build for units with engineering mode on. It is not an official release; the official release 4.7.0 replaces it.</div>
 </div>
 <div class="sec">
-<div class="sh"><b>Changes since v4.6.0</b><span class="n">34</span></div>
+<div class="sh"><b>Changes since v4.6.0</b><span class="n">42</span></div>
 <div class="tl">
+<div class="c"><span class="ty">docs</span><span class="tx">OTA download time and the update over HTTPS with the DMA driver (H40, #580)</span></div>
+<div class="c"><span class="ty">chore</span><span class="tx">drop the stand-ins of the M1 experiment and an unused shim constant (#580)</span></div>
+<div class="c"><span class="ty fix">fix</span><span class="tx">review of #580: shades to the top bits at 6 planes; per-depth standard in ship calibrate; 4.6 hint</span></div>
+<div class="c"><span class="ty">docs</span><span class="tx">the full-DMA driver on the bench: WiFi, RAM, depth by panels, H38 to H41 (#580, #454)</span></div>
+<div class="c"><span class="ty">feat</span><span class="tx">candidate pictures for 8 planes: a dark gradient, finer rounds; the tool at depth 8 (#580, #619)</span></div>
+<div class="c"><span class="ty">feat</span><span class="tx">internal RAM for TLS beside the DMA driver; drive strength 1 at 10 MHz; depth by panels (#580)</span></div>
+<div class="c"><span class="ty">perf</span><span class="tx">8 MHz panel clock and write only changed pixels (#580)</span></div>
+<div class="c"><span class="ty">feat</span><span class="tx">full-DMA panel driver at 8 planes behind the PanelHw port (#580)</span></div>
 <div class="c"><span class="ty">commit</span><span class="tx">Merge remote-tracking branch 'origin/main' into feat/619-candidate-pictures</span></div>
 <div class="c"><span class="ty fix">fix</span><span class="tx">rename the WiFi length limits of the USB channel</span></div>
 <div class="c"><span class="ty">commit</span><span class="tx">Merge remote-tracking branch 'origin/main' into feat/618-bench-setup-usb</span></div>
