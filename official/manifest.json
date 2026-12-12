@@ -1,16 +1,16 @@
 {
  "format": 1,
  "channel": "official",
- "version": "4.7.0",
- "summary": "A new panel driver with finer colour steps and a calmer WiFi, and a guided way to deliver units",
+ "version": "4.8.0",
+ "summary": "A web page that behaves the same everywhere, with the manual one tap away where you are stuck",
  "images": [
   {
    "hw": "mps3-64",
-   "url": "https://smengerl.github.io/gamiq-releases/official/4.7.0/gamiq-mps3-64-4.7.0.bin",
-   "size": 1964736,
-   "sha256": "335c53f46b152c224e7c54729e03c2cfdf6b20e4643fe1fb620eadef8ddd9070",
+   "url": "https://smengerl.github.io/gamiq-releases/official/4.8.0/gamiq-mps3-64-4.8.0.bin",
+   "size": 1966432,
+   "sha256": "0b5deac7d8fe0c847a49d62fc534d02bcbcbebd18cb2cb8d28cf20909d6e0161",
    "min_version": "2.0.0-0"
   }
  ],
- "notes_url": "https://smengerl.github.io/gamiq-releases/official/4.7.0/notes.html"
+ "notes_url": "https://smengerl.github.io/gamiq-releases/official/4.8.0/notes.html"
 }
