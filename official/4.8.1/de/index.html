@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>GAMiq Handbuch</title>
+<style>
+:root {
+  --bg: #000000; --surface: #141414; --raised: #0e0e0e; --line: #5a3d12;   
+  --panel: #0a0a0a; --panel-line: #2a1c08; --rule: 3px; --dot: #1c1c1c;   
+  --text: #ffffff; --muted: #d0d0d0; --accent: #ff9a1a; --on-accent: #000000;
+  --danger: #ff6b6b;
+  --guide: #b48cff; --on-guide: #000000;   
+  --shadow: #5c5c5c; --shadow-size: 4px;   
+  --unit: #ff4d4d;   
+  --font-ui: system-ui, sans-serif;   
+  --font-num: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --num-slant: normal;
+  --radius: 6px; --stroke: 2px; --label-case: uppercase;
+  --glow: 0 0 22px #ffffff55, 0 0 3px #fff; --glow-accent: 0 0 26px #ff9a1a55; --glow-label: 0 0 12px #ff9a1a88;   
+  
+  --status-size: var(--fs-18); --status-weight: 700; --status-tracking: 0.2em; --status-color: var(--accent); --status-font: var(--font-num);
+  
+  --fs-12: 12px; --fs-13: 13px; --fs-14: 14px; --fs-15: 15px; --fs-16: 16px; --fs-18: 18px; --fs-24: 24px; --fs-28: 28px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px;
+  --touch: 44px; --btn: 80px;
+  
+  --bubble-shadow: drop-shadow(var(--shadow-size) var(--shadow-size) 0 var(--shadow));
+}
+html{touch-action:pan-x pan-y}
+body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.5px) 0 0/8px 8px}
+.pg{box-sizing:border-box;min-height:100vh;color:var(--text);font:var(--fs-16)/1.6 var(--font-ui)}
+.pg{--ok:#7cff6b}   /* this page's own "checked" green (a passed row, the hardware box); the phone page has none */
+.pg *{box-sizing:border-box}
+.pg .top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:var(--rule) solid var(--accent);box-shadow:0 4px 16px color-mix(in srgb,var(--accent) 27%,transparent)}
+.pg .top a{display:flex;align-items:center;gap:var(--sp-2);width:max-content;max-width:100%;margin:0 auto;min-height:64px;font:800 var(--fs-24)/1 var(--font-num);color:var(--text);text-decoration:none}
+.pg .top i{width:14px;height:14px;border-radius:50%;background:var(--accent)}
+.pg .in{max-width:46em;margin:0 auto;padding:var(--sp-4) var(--sp-4) 40px;display:flex;flex-direction:column;gap:var(--sp-4)}
+.pg a{color:var(--accent)}
+.pg code{font-size:var(--fs-13);background:var(--bg);padding:1px 5px;border-radius:var(--radius)}
+.pg h1{margin:var(--sp-4) 0 0;font:800 var(--fs-28)/1.15 var(--font-num)}
+.pg .lead{color:var(--muted);font-size:var(--fs-18)}
+.pg .bub{background:var(--panel);border:var(--stroke) solid var(--panel-line);border-top:var(--rule) solid var(--accent);border-radius:var(--radius);overflow:hidden}
+.pg .ttl{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) var(--sp-4);border-bottom:var(--stroke) solid var(--panel-line)}
+.pg .ttl b{flex:1;font-size:var(--fs-18)}
+.pg .ttl .n{font-size:var(--fs-13);color:var(--muted)}
+.pg .back{display:flex;align-items:center;justify-content:center;width:var(--touch);height:var(--touch);margin:-8px 0 -8px -12px;color:var(--text);text-decoration:none;font-size:var(--fs-24)}
+.pg .meta{padding:var(--sp-3) var(--sp-4);font-size:var(--fs-15);color:var(--muted)}
+.pg .meta+.meta{padding-top:0}
+/* the text of a guide box: one padding, one size and colour for paragraphs, lists and steps */
+.pg .body{padding:var(--sp-4);font-size:var(--fs-15);color:var(--muted)}
+.pg .body>*+*,.pg .it>*+*{margin-top:var(--sp-3)}
+.pg ul,.pg ol{margin:0;padding-left:var(--sp-4)}
+.pg ul{list-style:none;padding:0}
+.pg ul li{position:relative;padding-left:var(--sp-4);margin-bottom:var(--sp-1)}
+.pg ul li:before{content:"\2714";position:absolute;left:0;color:var(--accent);font-size:var(--fs-12)}
+.pg ol li::marker{color:var(--accent);font-weight:700}
+.pg .pics{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--sp-3)}
+.pg .gq{position:relative;width:192px;max-width:45%;aspect-ratio:1}
+.pg .gq svg{position:absolute;inset:0;width:100%;height:100%;fill:var(--raised);stroke:var(--muted);stroke-width:1.25;stroke-linejoin:round}
+.pg .gq img{position:absolute;left:6.5%;top:6.5%;width:87%;height:87%}
+.pg .sic{flex:none;color:var(--accent)}
+.pg .sic.warn{color:var(--danger)}
+.pg .sic.ok{color:var(--ok)}
+.pg .sec{display:flex;flex-direction:column;gap:var(--sp-3);margin-top:var(--sp-4)}
+.pg .sh{display:flex;align-items:center;gap:var(--sp-3)}
+.pg .sh b{flex:1;font:800 var(--fs-24)/1.2 var(--font-num)}
+.pg .sh .n{font-size:var(--fs-13);color:var(--muted)}
+.pg .list{display:flex;flex-direction:column;gap:var(--sp-2)}
+.pg .it{padding:var(--sp-3) var(--sp-4);background:var(--surface);border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-15);color:var(--muted);overflow-wrap:anywhere}
+.pg .it>b:first-child{display:block;margin-bottom:2px;color:var(--text);font-size:var(--fs-16)}
+.pg .ref,.pg .chip{display:inline-block;padding:0 var(--sp-2);border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-12);color:var(--muted)}
+.pg .ref{margin:6px 6px 0 0}
+.pg .chip{border-color:var(--accent);font-weight:600;color:var(--accent)}
+.pg .hw{padding:var(--sp-3) var(--sp-4);border:var(--stroke) solid var(--ok);border-radius:var(--radius);font-size:var(--fs-15);background:var(--surface)}
+.pg .nav{display:flex;justify-content:space-between;gap:var(--sp-4);font-size:var(--fs-14)}
+/* the timeline of the contents page: the dot says what a version is (MAJOR large and filled, minor hollow, bugfix small and filled); --d is its size. The newest one glows. */
+.pg .tlx{position:relative;padding:var(--sp-2) 0}
+.pg .tlx:before{content:"";position:absolute;left:27px;top:30px;bottom:34px;width:var(--stroke);background:var(--line)}
+.pg .row{position:relative;display:flex;align-items:center;gap:var(--sp-3);min-height:64px;padding:var(--sp-3) var(--sp-4) var(--sp-3) 52px;color:var(--text);text-decoration:none}
+.pg .row{--d:13px}
+.pg .row.major{--d:17px}
+.pg .row.patch{--d:7px}
+.pg .row:before{content:"";box-sizing:border-box;position:absolute;left:calc(28px - var(--d)/2);top:calc(27px - var(--d)/2);width:var(--d);height:var(--d);border-radius:50%;background:var(--panel);border:var(--stroke) solid var(--accent)}
+.pg .row.major:before,.pg .row.patch:before{background:var(--accent)}
+.pg .row.now:before{box-shadow:var(--glow-accent),0 0 0 4px color-mix(in srgb,var(--accent) 30%,transparent)}
+.pg .row+.row:after{content:"";position:absolute;left:52px;right:var(--sp-4);top:0;border-top:var(--stroke) solid var(--panel-line)}
+.pg .tx{flex:1;min-width:0}
+.pg .tx b{display:flex;align-items:center;gap:var(--sp-2);font-size:var(--fs-16)}
+.pg .tx small{display:block;font-size:var(--fs-13);line-height:1.4;color:var(--muted)}
+.pg .op{flex:none;color:var(--muted)}
+.pg .foot{margin:var(--sp-4) 0 0;padding-top:var(--sp-4);border-top:var(--stroke) solid var(--line);font-size:var(--fs-14);color:var(--muted)}
+.pg .tl{position:relative;display:flex;flex-direction:column;gap:var(--sp-2);padding-left:28px}
+.pg .tl:before{content:"";position:absolute;left:5px;top:12px;bottom:12px;width:var(--stroke);background:var(--line)}
+.pg .c{position:relative;display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-3);background:var(--surface);border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-14);overflow-wrap:anywhere}
+.pg .c:before{content:"";position:absolute;left:-28px;top:16px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:var(--stroke) solid var(--accent)}
+.pg .ty{flex:none;width:76px;padding:0 var(--sp-2);text-align:center;border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-12);color:var(--muted)}
+.pg .ty.fix{border-color:var(--danger);color:var(--danger)}
+.pg p{margin:0}
+.pg [id]{scroll-margin-top:80px}   /* a jump to an anchor lands below the title bar */
+</style>
+</head>
+<body>
+<div class="pg">
+<header class="top"><a href="https://smengerl.github.io/gamiq-site/"><i></i>GAMiq</a></header>
+<main class="in">
+<h1>GAMiq Handbuch</h1>
+<div class="lead"><p>Was GAMiq ist, wie du es aufbaust und was du tun kannst, wenn etwas nicht klappt, mit Bildern der Anzeigen. Wie du während des Spiels bedienst, lernst du im Tutorial in der Seite auf dem Handy (Sperrbildschirm, <i>Tutorial</i>): Es zeigt die Bedienelemente am Gerät selbst und passt immer zur Version auf deinen Einheiten.</p></div>
+<div class="sec" id="what-you-need"><div class="sh"><b>Was du brauchst</b></div><div class="bub"><div class="body"><ul><li>Eine oder mehrere GAMiq-Einheiten (bis zu fünf pro Spiel), jede mit Strom (USB oder das eingebaute Netzteil).</li><li>Ein WLAN mit 2,4 GHz, in dem die Einheiten und dein Handy sind. Ein Handy-Hotspot geht auch.</li><li>Ein Handy oder Tablet mit Browser. Eine App ist nicht nötig.</li></ul></div></div></div>
+<div class="sec" id="first-start"><div class="sh"><b>Erster Start (einmal pro Einheit)</b></div><div class="bub"><div class="body"><ol><li>Tippe auf „WLAN einrichten“, wähle dein Netzwerk und gib das Passwort ein.</li><li>Die Einheit startet neu und verbindet sich mit dem WLAN.</li><li>Verbinde dein Handy mit demselben WLAN und scanne den QR-Code auf der Anzeige: Er öffnet die Bedienung und koppelt das Handy. Ohne Scan gibst du die dort gezeigte IP-Adresse im Browser ein und dann den Code, der unter dem QR-Code steht.</li><li>Das Tutorial zu Spiel, Einstellungen und Update findest du danach auf der Seite unter „Spiel starten“.</li><li>Schalte die zweite Einheit ein – sie findet die erste automatisch.</li></ol><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../img/hotspot_text-de.png" alt="Die Anzeige im Einrichtungsmodus: der Name des Hotspots der Einheit" title="Die Anzeige im Einrichtungsmodus: der Name des Hotspots der Einheit" loading="lazy"></div><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../img/qr_hotspot-de.png" alt="Der QR-Code, mit dem sich das Handy mit dem Hotspot der Einheit verbindet" title="Der QR-Code, mit dem sich das Handy mit dem Hotspot der Einheit verbindet" loading="lazy"></div><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../img/connected-de.png" alt="Die Einheit ist mit dem WLAN verbunden" title="Die Einheit ist mit dem WLAN verbunden" loading="lazy"></div></div><p>Ist das gespeicherte Netz nicht erreichbar (der Router startet noch), versucht die Einheit es alle 5 Minuten wieder, solange kein Handy mit ihrem Hotspot verbunden ist.</p></div></div></div>
+<div class="sec" id="every-start"><div class="sh"><b>Jeder Start</b></div><div class="bub"><div class="body"><p>Schalte die Einheiten ein. Sie verbinden sich mit dem WLAN, finden einander und einigen sich in etwa zehn Sekunden auf ihre Rollen; niemand muss einen Master wählen. Auf der Anzeige des Masters stehen ein QR-Code, die IP-Adresse und ein sechsstelliger Code. Scanne den QR-Code, dann öffnet sich die Steuerung und das Handy ist gekoppelt; ohne Scan tippst du die IP-Adresse in den Browser und gibst den Code ein. Das Handy und die Einheiten müssen im selben WLAN sein.</p><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../img/qr_master-de.png" alt="Die Anzeige des Masters: QR-Code, Adresse und Code (Beispielwerte)" title="Die Anzeige des Masters: QR-Code, Adresse und Code (Beispielwerte)" loading="lazy"></div></div></div></div></div>
+<div class="sec" id="update"><div class="sh"><b>Ein Update</b></div><div class="bub"><div class="body"><p>Neue Versionen kommen über das WLAN auf deine vorhandenen Einheiten, auch neue Spielarten und geänderte Regeln. Du brauchst dafür keinen Techniker, kein Kabel und musst kein Gehäuse öffnen.</p><p>Updates holt sich jede Einheit selbst. Du startest sie auf deinem Handy in der Bedienseite des Systems (der Seite, die sich nach dem Scannen des QR-Codes öffnet): unter <i>Einstellungen</i> (Zahnrad) bei der jeweiligen Einheit. Dafür braucht das WLAN Internet, und es darf kein Spiel laufen. Auf der Anzeige läuft der Fortschritt mit; danach steht, ob es geklappt hat. Startet die neue Version nicht richtig, kehrt die Einheit von selbst zur alten zurück.</p><p>USB brauchst du für Updates nicht. Nur wenn eine Einheit gar nicht mehr startet, wird sie über den USB-Anschluss neu bespielt; melde dich dann bei uns.</p><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../img/update_load-de.png" alt="Das Update lädt: der Ring füllt sich, in der Mitte der Fortschritt in Prozent" title="Das Update lädt: der Ring füllt sich, in der Mitte der Fortschritt in Prozent" loading="lazy"></div><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../img/update_done-de.png" alt="Das Update hat geklappt: ein grüner Haken" title="Das Update hat geklappt: ein grüner Haken" loading="lazy"></div><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../img/update_failed-de.png" alt="Das Update ist fehlgeschlagen: ein rotes Kreuz und der Grund. Die alte Version läuft weiter" title="Das Update ist fehlgeschlagen: ein rotes Kreuz und der Grund. Die alte Version läuft weiter" loading="lazy"></div><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../img/update_back-de.png" alt="Zurück auf die alte Version: das Update hat die Probe nicht bestanden, die Einheit ist zurückgekehrt" title="Zurück auf die alte Version: das Update hat die Probe nicht bestanden, die Einheit ist zurückgekehrt" loading="lazy"></div></div></div></div></div>
+<div class="sec" id="troubleshooting"><div class="sh"><b>Wenn etwas nicht klappt</b></div><div class="list"><div class="it" id="connection"><b>Verbindung unterbrochen</b><p>Zeigt die Seite „Verbindung unterbrochen“ oder steht die Zeit, erreicht das Handy das System nicht. Prüfe, ob das Handy im selben WLAN ist wie die Einheiten. Das Spiel auf den Anzeigen läuft weiter.</p></div><div class="it" id="power"><b>Eine Einheit verliert den Strom</b><p>Das Spiel läuft auf der anderen Einheit weiter, sie wird nach etwa 23 Sekunden Master. Ein pausiertes Spiel bleibt erhalten, der QR-Code deckt es aber ab, bis ein Handy verbunden ist: einmal scannen, der Code gehört zu dieser Einheit.</p></div><div class="it" id="own-qr"><b>Eine Einheit zeigt nach einem Update ihren eigenen QR-Code</b><p>Sie hat eine andere Hauptversion und schließt sich den anderen nicht mehr an. Aktualisiere die anderen Einheiten auch, eine nach der anderen, wie unter <i>Ein Update</i> beschrieben.</p><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../img/qr_slave-de.png" alt="Eine Einheit, die sich keinem System anschließt, zeigt ihren eigenen QR-Code" title="Eine Einheit, die sich keinem System anschließt, zeigt ihren eigenen QR-Code" loading="lazy"></div></div></div><div class="it" id="sound"><b>Ton</b><p>Die Einheiten haben keinen Lautsprecher, das Signal kommt vom Handy. Koppele einen Bluetooth-Lautsprecher, schalte den Ton ein und tippe nach dem Laden einmal auf die Seite. Lass die Seite im Vordergrund und stelle die Bildschirmsperre vor dem Spiel auf die längste Zeit oder aus: Ein gesperrtes Handy bleibt stumm.</p></div><div class="it" id="pairing"><b>Koppeln klappt nicht</b><p><b>Der QR-Code lässt sich nicht scannen:</b> Der LED-Abstand macht ihn für manche Kameras aus der Nähe schwer lesbar. Halte das Handy ein bis drei Meter entfernt oder tippe die Adresse unter dem Code in den Browser und gib den Code ein.</p><p><b>Der Code wird nicht angenommen:</b> Nimm den Code, der unter dem QR-Code auf der Einheit steht. Nach mehreren falschen Eingaben sperrt die Seite das Koppeln kurz; warte, bis der Zähler auf dem Knopf abgelaufen ist.</p><p><b>Wer bedienen darf:</b> Alle im selben WLAN können zusehen, bedienen dürfen nur gekoppelte Handys. Die Kopplung hält Umstehende von den Tasten fern; sie schützt nicht vor jemandem, der den Netzverkehr mitlesen kann: Nimm ein Netz, dem du vertraust, oder einen eigenen Hotspot.</p></div></div></div>
+</main></div>
+</body>
+</html>
