@@ -30,11 +30,17 @@
 html{touch-action:pan-x pan-y}
 body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.5px) 0 0/8px 8px}
 .pg{box-sizing:border-box;min-height:100vh;color:var(--text);font:var(--fs-16)/1.6 var(--font-ui)}
-.pg{--ok:#7cff6b}   /* this page's own "checked" green (a passed row, the hardware box); the phone page has none */
+.pg{--ok:#7cff6b}   /* this page's own "checked" green (what was checked); the phone page has none */
 .pg *{box-sizing:border-box}
-.pg .top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:var(--rule) solid var(--accent);box-shadow:0 4px 16px color-mix(in srgb,var(--accent) 27%,transparent)}
-.pg .top a{display:flex;align-items:center;gap:var(--sp-2);width:max-content;max-width:100%;margin:0 auto;min-height:64px;font:800 var(--fs-24)/1 var(--font-num);color:var(--text);text-decoration:none}
-.pg .top i{width:14px;height:14px;border-radius:50%;background:var(--accent)}
+.pg .top{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.85);backdrop-filter:blur(8px);border-bottom:var(--rule) solid var(--accent);box-shadow:0 4px 16px color-mix(in srgb,var(--accent) 27%,transparent)}
+.pg .top .wrap{display:flex;flex-wrap:wrap;align-items:center;column-gap:24px;max-width:1120px;min-height:64px;margin:0 auto;padding:0 var(--sp-4)}
+.pg .top a{display:flex;align-items:center;min-height:var(--touch);text-decoration:none;color:var(--muted)}
+.pg .top a:hover,.pg .top a[aria-current]{color:var(--text)}
+.pg .top .logo{gap:var(--sp-2);font:800 var(--fs-24)/1 var(--font-num);color:var(--text)}
+.pg .top i{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe2a0,#ff9a1a 55%,#b45000)}
+.pg .top .links{display:flex;gap:24px;margin-left:auto;font-size:var(--fs-15)}
+.pg .top .lang{min-height:0;padding:2px 10px;font-size:var(--fs-14);border:var(--stroke) solid var(--line);border-radius:99px}
+@media(max-width:480px){.pg .top .links{order:3;flex-basis:100%;margin-left:0}.pg .top .lang{margin-left:auto}}
 .pg .in{max-width:46em;margin:0 auto;padding:var(--sp-4) var(--sp-4) 40px;display:flex;flex-direction:column;gap:var(--sp-4)}
 .pg a{color:var(--accent)}
 .pg code{font-size:var(--fs-13);background:var(--bg);padding:1px 5px;border-radius:var(--radius)}
@@ -59,9 +65,6 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 .pg .gq{position:relative;width:192px;max-width:45%;aspect-ratio:1}
 .pg .gq svg{position:absolute;inset:0;width:100%;height:100%;fill:var(--raised);stroke:var(--muted);stroke-width:1.25;stroke-linejoin:round}
 .pg .gq img{position:absolute;left:6.5%;top:6.5%;width:87%;height:87%}
-.pg .sic{flex:none;color:var(--accent)}
-.pg .sic.warn{color:var(--danger)}
-.pg .sic.ok{color:var(--ok)}
 .pg .sec{display:flex;flex-direction:column;gap:var(--sp-3);margin-top:var(--sp-4)}
 .pg .sh{display:flex;align-items:center;gap:var(--sp-3)}
 .pg .sh b{flex:1;font:800 var(--fs-24)/1.2 var(--font-num)}
@@ -69,11 +72,7 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 .pg .list{display:flex;flex-direction:column;gap:var(--sp-2)}
 .pg .it{padding:var(--sp-3) var(--sp-4);background:var(--surface);border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-15);color:var(--muted);overflow-wrap:anywhere}
 .pg .it>b:first-child{display:block;margin-bottom:2px;color:var(--text);font-size:var(--fs-16)}
-.pg .ref,.pg .chip{display:inline-block;padding:0 var(--sp-2);border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-12);color:var(--muted)}
-.pg .ref{margin:6px 6px 0 0}
-.pg .chip{border-color:var(--accent);font-weight:600;color:var(--accent)}
-.pg .hw{padding:var(--sp-3) var(--sp-4);border:var(--stroke) solid var(--ok);border-radius:var(--radius);font-size:var(--fs-15);background:var(--surface)}
-.pg .nav{display:flex;justify-content:space-between;gap:var(--sp-4);font-size:var(--fs-14)}
+.pg .chip{display:inline-block;padding:0 var(--sp-2);border:var(--stroke) solid var(--accent);border-radius:var(--radius);font-size:var(--fs-12);font-weight:600;color:var(--accent)}
 /* the timeline of the contents page: the dot says what a version is (MAJOR large and filled, minor hollow, bugfix small and filled); --d is its size. The newest one glows. */
 .pg .tlx{position:relative;padding:var(--sp-2) 0}
 .pg .tlx:before{content:"";position:absolute;left:27px;top:30px;bottom:34px;width:var(--stroke);background:var(--line)}
@@ -87,6 +86,7 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 .pg .row+.row:after{content:"";position:absolute;left:52px;right:var(--sp-4);top:0;border-top:var(--stroke) solid var(--panel-line)}
 .pg .tx{flex:1;min-width:0}
 .pg .tx b{display:flex;align-items:center;gap:var(--sp-2);font-size:var(--fs-16)}
+.pg .tx .date{margin-left:auto;font-weight:400;font-size:var(--fs-13);color:var(--muted)}   /* the release date, right on the line of the version */
 .pg .tx small{display:block;font-size:var(--fs-13);line-height:1.4;color:var(--muted)}
 .pg .op{flex:none;color:var(--muted)}
 .pg .foot{margin:var(--sp-4) 0 0;padding-top:var(--sp-4);border-top:var(--stroke) solid var(--line);font-size:var(--fs-14);color:var(--muted)}
@@ -98,56 +98,89 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 .pg .ty.fix{border-color:var(--danger);color:var(--danger)}
 .pg p{margin:0}
 .pg [id]{scroll-margin-top:80px}   /* a jump to an anchor lands below the title bar */
+/* the start page: wider, the manual and the release notes as tiles side by side, the written offer as a third one below */
+.pg .in.home{max-width:1120px;padding-top:var(--sp-4)}
+.pg .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:var(--sp-4)}
+.pg .tile{display:flex;flex-direction:column;gap:var(--sp-3);padding:24px;color:var(--muted);font-size:var(--fs-15);text-decoration:none;overflow-wrap:anywhere}
+.pg .tile b,.pg .tile h2{margin:0;color:var(--text);font-size:var(--fs-18);font-weight:700}
+.pg .tile em{margin-top:auto;color:var(--accent);font-style:normal;font-weight:700}
+.pg a.tile:hover{border-color:var(--accent)}
+.pg .tile.wide{grid-column:1/-1}
+@media(max-width:480px){.pg [id]{scroll-margin-top:104px}}   /* the title bar has two rows there */
+/* the page of one release: the text beside a column with version, checks and the releases it works with; on a phone the column follows the text */
+.pg .in.rel{max-width:1120px;padding-top:40px;gap:40px}
+.pg .cols{display:grid;grid-template-columns:260px minmax(0,1fr);gap:48px;align-items:start}
+.pg .cols article{grid-column:2;grid-row:1;display:flex;flex-direction:column;gap:var(--sp-4)}
+.pg .cols aside{grid-column:1;grid-row:1;display:flex;flex-direction:column;gap:var(--sp-3)}
+.pg article h1{margin:0;font-size:clamp(28px,4.2vw,48px);line-height:1.12;overflow-wrap:anywhere}
+.pg .eyebrow{color:var(--accent);font-size:var(--fs-13);font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.pg .only{display:none}
+.pg .big{font:800 56px/1 var(--font-num);color:var(--accent)}
+.pg .date{color:var(--muted);font-size:var(--fs-18)}
+.pg .card{padding:24px;background:var(--panel);border:var(--stroke) solid var(--panel-line);border-top:var(--rule) solid var(--accent);border-radius:var(--radius);overflow-wrap:anywhere}
+.pg .card h2{margin:0 0 var(--sp-4);font:800 var(--fs-28)/1.2 var(--font-num)}
+.pg .tick li{padding-left:28px;margin-bottom:var(--sp-4);color:var(--muted);font-size:var(--fs-15)}
+.pg .tick li:last-child{margin-bottom:0}
+.pg .tick li:before{top:1px;font-size:var(--fs-15)}
+.pg .tick b{display:block;color:var(--text);font-size:var(--fs-16)}
+.pg ul.chips{display:flex;flex-wrap:wrap;gap:var(--sp-2)}
+.pg .chips li{margin:0;padding:4px 12px;border:var(--stroke) solid var(--ok);border-radius:99px;font-size:var(--fs-14)}
+.pg .chips li:before{content:"\2714";position:static;margin-right:6px;font-size:inherit;color:var(--ok)}
+/* the releases of the same MAJOR version, dots as on the contents page; the one shown is inverted */
+.pg ul.vtl{position:relative}
+.pg .vtl:before{content:"";position:absolute;left:8px;top:22px;bottom:22px;width:var(--stroke);background:var(--line)}
+.pg .vtl li{--d:13px;margin:0;padding:0}.pg .vtl li.major{--d:17px}.pg .vtl li.patch{--d:7px}
+.pg .vtl li:before{content:"";box-sizing:border-box;position:absolute;left:calc(9px - var(--d)/2);top:calc(22px - var(--d)/2);width:var(--d);height:var(--d);border-radius:50%;background:var(--panel);border:var(--stroke) solid var(--accent)}
+.pg .vtl li.major:before,.pg .vtl li.patch:before{background:var(--accent)}
+.pg .vtl li.now:before{box-shadow:var(--glow-accent),0 0 0 4px color-mix(in srgb,var(--accent) 30%,transparent)}
+.pg .vtl a{display:inline-flex;align-items:center;min-height:var(--touch);margin-left:24px;text-decoration:none;color:var(--text);font-size:var(--fs-15)}
+.pg .vtl b{padding:0 10px;border-radius:99px}
+.pg .vtl li.cur b{background:var(--accent);color:#000}
+.pg .pager{display:flex;justify-content:space-between;gap:var(--sp-4);padding-top:var(--sp-4);border-top:var(--stroke) solid var(--line);font-size:var(--fs-14)}
+.pg .pager a{display:flex;align-items:center;min-height:var(--touch);text-decoration:none}
+@media(max-width:700px){
+.pg .cols{grid-template-columns:minmax(0,1fr);gap:28px}
+.pg .cols article,.pg .cols aside{grid-column:1;grid-row:auto}
+.pg .only{display:block}.pg .wide{display:none}
+}
 </style>
 </head>
 <body>
 <div class="pg">
-<header class="top"><a href="https://smengerl.github.io/gamiq-site/"><i></i>GAMiq</a></header>
-<main class="in">
-<div class="bub">
-<div class="ttl"><a class="back" href="../index.html" aria-label="All versions">‹</a><b>v4.3.0</b><span class="n">2026-11-27</span></div>
-<div class="meta">New game type interval timer (work, rest, rounds) and a colour wheel for circuit training (colour cycle), a countdown job for the time bar, and cleaner panel clocks, titles and German letters. Works with units of the same MAJOR version; a unit of 4.2.1 beside a Master that plays the interval timer hears it but does not take the game (update all units).</div>
+<header class="top"><div class="wrap"><a class="logo" href="https://smengerl.github.io/gamiq-site/en/"><i></i>GAMiq</a><nav class="links" aria-label="Pages"><a href="../../en/index.html">Manual</a><a href="../../official/index.html" aria-current="page">Release notes</a></nav></div></header>
+<main class="in rel">
+<div class="cols">
+<article>
+<p class="eyebrow only">Release 4.3.0 · 2026-11-27</p>
+<h1>A new interval timer for work, rest and rounds, and more options for training.</h1>
+<p class="lead">Please update all units.</p>
+<section class="card"><h2>New</h2><ul class="tick"><li><b>Interval timer</b>Train with work, rest and rounds, for example HIIT, Tabata or EMOM.</li><li><b>Colour wheel</b>Circuit training now offers a colour wheel.</li><li><b>Countdown for the time bar</b>One display of the time bar can now count down.</li></ul></section>
+<section class="card"><h2>Improved</h2><ul class="tick"><li><b>Easier to read</b>Cleaner clocks, titles and German letters on the display.</li><li><b>Time bar choices</b>Totals from 1 to 10 minutes can be selected.</li></ul></section>
+<section class="card"><h2>Fixed</h2><ul class="tick"><li><b>Sport names</b>The games menu no longer calls every sport Basketball.</li><li><b>Circuit training</b>The settings menu and the tutorial work correctly.</li></ul></section>
+<section class="card"><h2>Good to know</h2><ul class="tick"><li><b>Update all units</b>A unit on 4.2.1 does not take part in an interval training run by a newer unit.</li><li><b>Flicker during updates</b>The display flickers while an update is downloading. This is harmless.</li><li><b>QR code</b>The code on the display does not always scan at the first try. Move closer or try again.</li><li><b>USB port at the back</b>The port on the back of the housing cannot be used for power or data.</li></ul></section>
+</article>
+<aside>
+<div class="wide"><p class="eyebrow">Version</p><p class="big">4.3.0</p><p class="date">2026-11-27</p></div>
+<p class="eyebrow">Checked</p>
+<ul class="chips"><li>Test on real hardware</li><li>Manual check</li></ul>
+<p class="eyebrow">Works with</p>
+<ul class="vtl">
+<li class="minor now"><a href="../4.9.0/notes.html"><b>v4.9.0</b></a></li>
+<li class="patch"><a href="../4.8.1/notes.html"><b>v4.8.1</b></a></li>
+<li class="minor"><a href="../4.8.0/notes.html"><b>v4.8.0</b></a></li>
+<li class="minor"><a href="../4.7.0/notes.html"><b>v4.7.0</b></a></li>
+<li class="minor"><a href="../4.6.0/notes.html"><b>v4.6.0</b></a></li>
+<li class="minor"><a href="../4.5.0/notes.html"><b>v4.5.0</b></a></li>
+<li class="minor"><a href="../4.4.0/notes.html"><b>v4.4.0</b></a></li>
+<li class="minor cur"><a href="../4.3.0/notes.html" aria-current="page"><b>v4.3.0</b></a></li>
+<li class="patch"><a href="../4.2.1/notes.html"><b>v4.2.1</b></a></li>
+<li class="minor"><a href="../4.2.0/notes.html"><b>v4.2.0</b></a></li>
+<li class="minor"><a href="../4.1.0/notes.html"><b>v4.1.0</b></a></li>
+<li class="major"><a href="../4.0.0/notes.html"><b>v4.0.0</b></a></li>
+</ul>
+</aside>
 </div>
-<div class="sec">
-<div class="sh"><svg class="sic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><b>Highlights</b><span class="n">1</span></div>
-<div class="list"><div class="it"><b>Game type interval: work, rest and rounds (HIIT, Tabata, EMOM, rounds), UI concept first</b><br><span class="ref">#475</span></div>
-</div>
-</div>
-
-<div class="sec">
-<div class="sh"><svg class="sic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><b>Fixes and changes</b><span class="n">14</span></div>
-<div class="list"><div class="it">Panel texts with the German letters: a check that the font has them, which fonts get them<br><span class="ref">#489</span></div>
-<div class="it">Time bar panel: titles in text_xs instead of the 3x5 font, one title drawing in the pool<br><span class="ref">#487</span></div>
-<div class="it">Panel clocks MM:SS: equal gaps left and right of the colon in every game type<br><span class="ref">#486</span></div>
-<div class="it">The headless Chrome of the test tools fails now and then: test_web_ui_guide (S1) and ui_doc.py build<br><span class="ref">#485</span></div>
-<div class="it">Spiele popup: every game type is called Basketball<br><span class="ref">#479</span></div>
-<div class="it">Simplify the interval display (one clamp, no dead guard, no unused parameter)<br><span class="ref">#500</span></div>
-<div class="it">Timebar job_count is the length of its job table; interval wire values are range-checked (review of 4.2.1..main)<br><span class="ref">#499</span></div>
-<div class="it">User-visible name Circuit training for the colour cycle; host comments point to page-host.md<br><span class="ref">#491</span><span class="ref">#497</span></div>
-<div class="it">The interval concept lives in the contract and the UI page; concept pages removed<br><span class="ref">#490</span><span class="ref">#496</span></div>
-<div class="it">Unknown game type on the link is heard, not applied<br><span class="ref">#492</span><span class="ref">#495</span></div>
-<div class="it">Colour cycle's colour wheel; the page host gets units() and settings()<br><span class="ref">#483</span></div>
-<div class="it">The Spiele popup offers 1 to 10 min for the time bar; a row of choices that is too long scrolls and is cut at the box's line<br><span class="ref">#482</span></div>
-<div class="it">Time bar: replace the jobs bar and digits by a countdown job<br><span class="ref">#477</span></div>
-<div class="it">Colour cycle: fix the Spiele popup and the guide's tutorial<br><span class="ref">#480</span></div>
-</div>
-</div>
-
-<div class="sec">
-<div class="sh"><svg class="sic ok" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg><b>Hardware verification</b></div>
-<div class="hw">Run on this firmware: one unit (cb5cb0, flashed with this main): the single-unit steps of H26 (colour cycle), H27 (time bar) and H28 (interval timer) through the REST interface, and the owner's look at the panel (S6) for all three game types, the QR code and the colour wheel: ok. Accepted by the owner: S4 and S5 (the hardware suite and the 60-minute soak need two units; the second unit was offline), the two-unit steps of H26 to H28 including the power cut, H29 (a unit of 4.2.1 beside a Master that plays a game type it lacks: covered by the codec tests only). #488 and #492 stay open.</div>
-</div>
-
-<div class="sec">
-<div class="sh"><svg class="sic warn" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l9 16H3z"/><path d="M12 10v4"/><path d="M12 17.2v.1"/></svg><b>Known limits</b><span class="n">4</span></div>
-<div class="list"><div class="it">The display still flickers during an OTA update<br><span class="ref">#454</span></div>
-<div class="it">The QR code of the real panel scans only sometimes<br><span class="ref">#2</span></div>
-<div class="it">The USB port on the back of the enclosure gives neither power nor data<br><span class="ref">#27</span></div>
-<div class="it">Still open: the feature record of the colour wheel and the mixed-version test on real units<br><span class="ref">#488</span><span class="ref">#492</span></div>
-</div>
-</div>
-
-<div class="nav"><a href="../4.2.1/notes.html">‹ v4.2.1</a><a href="../4.4.0/notes.html">v4.4.0 ›</a></div>
+<nav class="pager" aria-label="Releases"><a href="../4.2.1/notes.html">‹ v4.2.1</a><a href="../index.html">All versions</a><a href="../4.4.0/notes.html">v4.4.0 ›</a></nav>
 </main></div>
 </body>
 </html>

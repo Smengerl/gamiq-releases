@@ -1,16 +1,16 @@
 {
  "format": 1,
  "channel": "official",
- "version": "4.8.1",
- "summary": "A maintenance release: the score keys follow a job change at once and releases are safer",
+ "version": "4.9.0",
+ "summary": "The phone page runs steadier and says when a change did not happen",
  "images": [
   {
    "hw": "mps3-64",
-   "url": "https://smengerl.github.io/gamiq-releases/official/4.8.1/gamiq-mps3-64-4.8.1.bin",
-   "size": 1966208,
-   "sha256": "7c212f0e2dbe3ea68ba07cd49ff6f146918d08dfdf8b4d896411886678745025",
+   "url": "https://smengerl.github.io/gamiq-releases/official/4.9.0/gamiq-mps3-64-4.9.0.bin",
+   "size": 1968160,
+   "sha256": "bab69d95975b8ec48fc5c2a3ca4c45eefd552e3cc74a7bc9d658577a852c3452",
    "min_version": "2.0.0-0"
   }
  ],
- "notes_url": "https://smengerl.github.io/gamiq-releases/official/4.8.1/notes.html"
+ "notes_url": "https://smengerl.github.io/gamiq-releases/official/4.9.0/notes.html"
 }

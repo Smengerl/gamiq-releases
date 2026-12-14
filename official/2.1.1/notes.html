@@ -30,11 +30,17 @@
 html{touch-action:pan-x pan-y}
 body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.5px) 0 0/8px 8px}
 .pg{box-sizing:border-box;min-height:100vh;color:var(--text);font:var(--fs-16)/1.6 var(--font-ui)}
-.pg{--ok:#7cff6b}   /* this page's own "checked" green (a passed row, the hardware box); the phone page has none */
+.pg{--ok:#7cff6b}   /* this page's own "checked" green (what was checked); the phone page has none */
 .pg *{box-sizing:border-box}
-.pg .top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:var(--rule) solid var(--accent);box-shadow:0 4px 16px color-mix(in srgb,var(--accent) 27%,transparent)}
-.pg .top a{display:flex;align-items:center;gap:var(--sp-2);width:max-content;max-width:100%;margin:0 auto;min-height:64px;font:800 var(--fs-24)/1 var(--font-num);color:var(--text);text-decoration:none}
-.pg .top i{width:14px;height:14px;border-radius:50%;background:var(--accent)}
+.pg .top{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.85);backdrop-filter:blur(8px);border-bottom:var(--rule) solid var(--accent);box-shadow:0 4px 16px color-mix(in srgb,var(--accent) 27%,transparent)}
+.pg .top .wrap{display:flex;flex-wrap:wrap;align-items:center;column-gap:24px;max-width:1120px;min-height:64px;margin:0 auto;padding:0 var(--sp-4)}
+.pg .top a{display:flex;align-items:center;min-height:var(--touch);text-decoration:none;color:var(--muted)}
+.pg .top a:hover,.pg .top a[aria-current]{color:var(--text)}
+.pg .top .logo{gap:var(--sp-2);font:800 var(--fs-24)/1 var(--font-num);color:var(--text)}
+.pg .top i{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe2a0,#ff9a1a 55%,#b45000)}
+.pg .top .links{display:flex;gap:24px;margin-left:auto;font-size:var(--fs-15)}
+.pg .top .lang{min-height:0;padding:2px 10px;font-size:var(--fs-14);border:var(--stroke) solid var(--line);border-radius:99px}
+@media(max-width:480px){.pg .top .links{order:3;flex-basis:100%;margin-left:0}.pg .top .lang{margin-left:auto}}
 .pg .in{max-width:46em;margin:0 auto;padding:var(--sp-4) var(--sp-4) 40px;display:flex;flex-direction:column;gap:var(--sp-4)}
 .pg a{color:var(--accent)}
 .pg code{font-size:var(--fs-13);background:var(--bg);padding:1px 5px;border-radius:var(--radius)}
@@ -59,9 +65,6 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 .pg .gq{position:relative;width:192px;max-width:45%;aspect-ratio:1}
 .pg .gq svg{position:absolute;inset:0;width:100%;height:100%;fill:var(--raised);stroke:var(--muted);stroke-width:1.25;stroke-linejoin:round}
 .pg .gq img{position:absolute;left:6.5%;top:6.5%;width:87%;height:87%}
-.pg .sic{flex:none;color:var(--accent)}
-.pg .sic.warn{color:var(--danger)}
-.pg .sic.ok{color:var(--ok)}
 .pg .sec{display:flex;flex-direction:column;gap:var(--sp-3);margin-top:var(--sp-4)}
 .pg .sh{display:flex;align-items:center;gap:var(--sp-3)}
 .pg .sh b{flex:1;font:800 var(--fs-24)/1.2 var(--font-num)}
@@ -69,11 +72,7 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 .pg .list{display:flex;flex-direction:column;gap:var(--sp-2)}
 .pg .it{padding:var(--sp-3) var(--sp-4);background:var(--surface);border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-15);color:var(--muted);overflow-wrap:anywhere}
 .pg .it>b:first-child{display:block;margin-bottom:2px;color:var(--text);font-size:var(--fs-16)}
-.pg .ref,.pg .chip{display:inline-block;padding:0 var(--sp-2);border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-12);color:var(--muted)}
-.pg .ref{margin:6px 6px 0 0}
-.pg .chip{border-color:var(--accent);font-weight:600;color:var(--accent)}
-.pg .hw{padding:var(--sp-3) var(--sp-4);border:var(--stroke) solid var(--ok);border-radius:var(--radius);font-size:var(--fs-15);background:var(--surface)}
-.pg .nav{display:flex;justify-content:space-between;gap:var(--sp-4);font-size:var(--fs-14)}
+.pg .chip{display:inline-block;padding:0 var(--sp-2);border:var(--stroke) solid var(--accent);border-radius:var(--radius);font-size:var(--fs-12);font-weight:600;color:var(--accent)}
 /* the timeline of the contents page: the dot says what a version is (MAJOR large and filled, minor hollow, bugfix small and filled); --d is its size. The newest one glows. */
 .pg .tlx{position:relative;padding:var(--sp-2) 0}
 .pg .tlx:before{content:"";position:absolute;left:27px;top:30px;bottom:34px;width:var(--stroke);background:var(--line)}
@@ -87,6 +86,7 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 .pg .row+.row:after{content:"";position:absolute;left:52px;right:var(--sp-4);top:0;border-top:var(--stroke) solid var(--panel-line)}
 .pg .tx{flex:1;min-width:0}
 .pg .tx b{display:flex;align-items:center;gap:var(--sp-2);font-size:var(--fs-16)}
+.pg .tx .date{margin-left:auto;font-weight:400;font-size:var(--fs-13);color:var(--muted)}   /* the release date, right on the line of the version */
 .pg .tx small{display:block;font-size:var(--fs-13);line-height:1.4;color:var(--muted)}
 .pg .op{flex:none;color:var(--muted)}
 .pg .foot{margin:var(--sp-4) 0 0;padding-top:var(--sp-4);border-top:var(--stroke) solid var(--line);font-size:var(--fs-14);color:var(--muted)}
@@ -98,29 +98,80 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 .pg .ty.fix{border-color:var(--danger);color:var(--danger)}
 .pg p{margin:0}
 .pg [id]{scroll-margin-top:80px}   /* a jump to an anchor lands below the title bar */
+/* the start page: wider, the manual and the release notes as tiles side by side, the written offer as a third one below */
+.pg .in.home{max-width:1120px;padding-top:var(--sp-4)}
+.pg .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:var(--sp-4)}
+.pg .tile{display:flex;flex-direction:column;gap:var(--sp-3);padding:24px;color:var(--muted);font-size:var(--fs-15);text-decoration:none;overflow-wrap:anywhere}
+.pg .tile b,.pg .tile h2{margin:0;color:var(--text);font-size:var(--fs-18);font-weight:700}
+.pg .tile em{margin-top:auto;color:var(--accent);font-style:normal;font-weight:700}
+.pg a.tile:hover{border-color:var(--accent)}
+.pg .tile.wide{grid-column:1/-1}
+@media(max-width:480px){.pg [id]{scroll-margin-top:104px}}   /* the title bar has two rows there */
+/* the page of one release: the text beside a column with version, checks and the releases it works with; on a phone the column follows the text */
+.pg .in.rel{max-width:1120px;padding-top:40px;gap:40px}
+.pg .cols{display:grid;grid-template-columns:260px minmax(0,1fr);gap:48px;align-items:start}
+.pg .cols article{grid-column:2;grid-row:1;display:flex;flex-direction:column;gap:var(--sp-4)}
+.pg .cols aside{grid-column:1;grid-row:1;display:flex;flex-direction:column;gap:var(--sp-3)}
+.pg article h1{margin:0;font-size:clamp(28px,4.2vw,48px);line-height:1.12;overflow-wrap:anywhere}
+.pg .eyebrow{color:var(--accent);font-size:var(--fs-13);font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.pg .only{display:none}
+.pg .big{font:800 56px/1 var(--font-num);color:var(--accent)}
+.pg .date{color:var(--muted);font-size:var(--fs-18)}
+.pg .card{padding:24px;background:var(--panel);border:var(--stroke) solid var(--panel-line);border-top:var(--rule) solid var(--accent);border-radius:var(--radius);overflow-wrap:anywhere}
+.pg .card h2{margin:0 0 var(--sp-4);font:800 var(--fs-28)/1.2 var(--font-num)}
+.pg .tick li{padding-left:28px;margin-bottom:var(--sp-4);color:var(--muted);font-size:var(--fs-15)}
+.pg .tick li:last-child{margin-bottom:0}
+.pg .tick li:before{top:1px;font-size:var(--fs-15)}
+.pg .tick b{display:block;color:var(--text);font-size:var(--fs-16)}
+.pg ul.chips{display:flex;flex-wrap:wrap;gap:var(--sp-2)}
+.pg .chips li{margin:0;padding:4px 12px;border:var(--stroke) solid var(--ok);border-radius:99px;font-size:var(--fs-14)}
+.pg .chips li:before{content:"\2714";position:static;margin-right:6px;font-size:inherit;color:var(--ok)}
+/* the releases of the same MAJOR version, dots as on the contents page; the one shown is inverted */
+.pg ul.vtl{position:relative}
+.pg .vtl:before{content:"";position:absolute;left:8px;top:22px;bottom:22px;width:var(--stroke);background:var(--line)}
+.pg .vtl li{--d:13px;margin:0;padding:0}.pg .vtl li.major{--d:17px}.pg .vtl li.patch{--d:7px}
+.pg .vtl li:before{content:"";box-sizing:border-box;position:absolute;left:calc(9px - var(--d)/2);top:calc(22px - var(--d)/2);width:var(--d);height:var(--d);border-radius:50%;background:var(--panel);border:var(--stroke) solid var(--accent)}
+.pg .vtl li.major:before,.pg .vtl li.patch:before{background:var(--accent)}
+.pg .vtl li.now:before{box-shadow:var(--glow-accent),0 0 0 4px color-mix(in srgb,var(--accent) 30%,transparent)}
+.pg .vtl a{display:inline-flex;align-items:center;min-height:var(--touch);margin-left:24px;text-decoration:none;color:var(--text);font-size:var(--fs-15)}
+.pg .vtl b{padding:0 10px;border-radius:99px}
+.pg .vtl li.cur b{background:var(--accent);color:#000}
+.pg .pager{display:flex;justify-content:space-between;gap:var(--sp-4);padding-top:var(--sp-4);border-top:var(--stroke) solid var(--line);font-size:var(--fs-14)}
+.pg .pager a{display:flex;align-items:center;min-height:var(--touch);text-decoration:none}
+@media(max-width:700px){
+.pg .cols{grid-template-columns:minmax(0,1fr);gap:28px}
+.pg .cols article,.pg .cols aside{grid-column:1;grid-row:auto}
+.pg .only{display:block}.pg .wide{display:none}
+}
 </style>
 </head>
 <body>
 <div class="pg">
-<header class="top"><a href="https://smengerl.github.io/gamiq-site/"><i></i>GAMiq</a></header>
-<main class="in">
-<div class="bub">
-<div class="ttl"><a class="back" href="../index.html" aria-label="All versions">‹</a><b>v2.1.1</b><span class="n">2026-11-10</span></div>
-<div class="meta">Fixes the update over WiFi from the public release site. Works with <code>v2.0.0</code> and <code>v2.1.0</code> units (same MAJOR version).</div>
+<header class="top"><div class="wrap"><a class="logo" href="https://smengerl.github.io/gamiq-site/en/"><i></i>GAMiq</a><nav class="links" aria-label="Pages"><a href="../../en/index.html">Manual</a><a href="../../official/index.html" aria-current="page">Release notes</a></nav></div></header>
+<main class="in rel">
+<div class="cols">
+<article>
+<p class="eyebrow only">Release 2.1.1 · 2026-11-10</p>
+<h1>Updates over WiFi from the release site now finish.</h1>
+<p class="lead">Works with all units of version 2.</p>
+<section class="card"><h2>Fixed</h2><ul class="tick"><li><b>Update over WiFi</b>Downloading an update no longer stops after a few seconds.</li><li><b>Update summary</b>The short description of an update is a complete sentence.</li></ul></section>
+<section class="card"><h2>Good to know</h2><ul class="tick"><li><b>Once by cable</b>Units on 2.0.0 and 2.1.0 need this update by USB cable or from a local server.</li></ul></section>
+</article>
+<aside>
+<div class="wide"><p class="eyebrow">Version</p><p class="big">2.1.1</p><p class="date">2026-11-10</p></div>
+<p class="eyebrow">Checked</p>
+<ul class="chips"><li>Simulation</li><li>Test on real hardware</li></ul>
+<p class="eyebrow">Works with</p>
+<ul class="vtl">
+<li class="minor"><a href="../2.3.0/notes.html"><b>v2.3.0</b></a></li>
+<li class="minor"><a href="../2.2.0/notes.html"><b>v2.2.0</b></a></li>
+<li class="patch cur"><a href="../2.1.1/notes.html" aria-current="page"><b>v2.1.1</b></a></li>
+<li class="minor"><a href="../2.1.0/notes.html"><b>v2.1.0</b></a></li>
+<li class="major"><a href="../2.0.0/notes.html"><b>v2.0.0</b></a></li>
+</ul>
+</aside>
 </div>
-<div class="sec">
-<div class="sh"><svg class="sic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><b>Fixes and changes</b><span class="n">2</span></div>
-<div class="list"><div class="it">An update over WiFi from the public release site finishes: the download no longer ends at the first gap of the TLS stream, which broke every image download from GitHub Pages after a few kB (<code>v2.0.0</code> and <code>v2.1.0</code>; #146). Units on those versions take this release over USB or from a release served in the local network.</div>
-<div class="it">The summary of an offer is a whole sentence instead of a line cut mid-word.</div>
-</div>
-</div>
-
-<div class="sec">
-<div class="sh"><svg class="sic ok" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg><b>Hardware verification</b></div>
-<div class="hw">Download of the official 2.1.0 image over TLS from the public site on one unit: 1,687,808 bytes, verified, committed, trial passed. S0 to S3 green; S4 and S5 not repeated (the fix touches only the download loop).</div>
-</div>
-
-<div class="nav"><a href="../2.1.0/notes.html">‹ v2.1.0</a><a href="../2.2.0/notes.html">v2.2.0 ›</a></div>
+<nav class="pager" aria-label="Releases"><a href="../2.1.0/notes.html">‹ v2.1.0</a><a href="../index.html">All versions</a><a href="../2.2.0/notes.html">v2.2.0 ›</a></nav>
 </main></div>
 </body>
 </html>

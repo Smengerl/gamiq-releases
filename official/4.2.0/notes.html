@@ -30,11 +30,17 @@
 html{touch-action:pan-x pan-y}
 body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.5px) 0 0/8px 8px}
 .pg{box-sizing:border-box;min-height:100vh;color:var(--text);font:var(--fs-16)/1.6 var(--font-ui)}
-.pg{--ok:#7cff6b}   /* this page's own "checked" green (a passed row, the hardware box); the phone page has none */
+.pg{--ok:#7cff6b}   /* this page's own "checked" green (what was checked); the phone page has none */
 .pg *{box-sizing:border-box}
-.pg .top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:var(--rule) solid var(--accent);box-shadow:0 4px 16px color-mix(in srgb,var(--accent) 27%,transparent)}
-.pg .top a{display:flex;align-items:center;gap:var(--sp-2);width:max-content;max-width:100%;margin:0 auto;min-height:64px;font:800 var(--fs-24)/1 var(--font-num);color:var(--text);text-decoration:none}
-.pg .top i{width:14px;height:14px;border-radius:50%;background:var(--accent)}
+.pg .top{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.85);backdrop-filter:blur(8px);border-bottom:var(--rule) solid var(--accent);box-shadow:0 4px 16px color-mix(in srgb,var(--accent) 27%,transparent)}
+.pg .top .wrap{display:flex;flex-wrap:wrap;align-items:center;column-gap:24px;max-width:1120px;min-height:64px;margin:0 auto;padding:0 var(--sp-4)}
+.pg .top a{display:flex;align-items:center;min-height:var(--touch);text-decoration:none;color:var(--muted)}
+.pg .top a:hover,.pg .top a[aria-current]{color:var(--text)}
+.pg .top .logo{gap:var(--sp-2);font:800 var(--fs-24)/1 var(--font-num);color:var(--text)}
+.pg .top i{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe2a0,#ff9a1a 55%,#b45000)}
+.pg .top .links{display:flex;gap:24px;margin-left:auto;font-size:var(--fs-15)}
+.pg .top .lang{min-height:0;padding:2px 10px;font-size:var(--fs-14);border:var(--stroke) solid var(--line);border-radius:99px}
+@media(max-width:480px){.pg .top .links{order:3;flex-basis:100%;margin-left:0}.pg .top .lang{margin-left:auto}}
 .pg .in{max-width:46em;margin:0 auto;padding:var(--sp-4) var(--sp-4) 40px;display:flex;flex-direction:column;gap:var(--sp-4)}
 .pg a{color:var(--accent)}
 .pg code{font-size:var(--fs-13);background:var(--bg);padding:1px 5px;border-radius:var(--radius)}
@@ -59,9 +65,6 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 .pg .gq{position:relative;width:192px;max-width:45%;aspect-ratio:1}
 .pg .gq svg{position:absolute;inset:0;width:100%;height:100%;fill:var(--raised);stroke:var(--muted);stroke-width:1.25;stroke-linejoin:round}
 .pg .gq img{position:absolute;left:6.5%;top:6.5%;width:87%;height:87%}
-.pg .sic{flex:none;color:var(--accent)}
-.pg .sic.warn{color:var(--danger)}
-.pg .sic.ok{color:var(--ok)}
 .pg .sec{display:flex;flex-direction:column;gap:var(--sp-3);margin-top:var(--sp-4)}
 .pg .sh{display:flex;align-items:center;gap:var(--sp-3)}
 .pg .sh b{flex:1;font:800 var(--fs-24)/1.2 var(--font-num)}
@@ -69,11 +72,7 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 .pg .list{display:flex;flex-direction:column;gap:var(--sp-2)}
 .pg .it{padding:var(--sp-3) var(--sp-4);background:var(--surface);border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-15);color:var(--muted);overflow-wrap:anywhere}
 .pg .it>b:first-child{display:block;margin-bottom:2px;color:var(--text);font-size:var(--fs-16)}
-.pg .ref,.pg .chip{display:inline-block;padding:0 var(--sp-2);border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-12);color:var(--muted)}
-.pg .ref{margin:6px 6px 0 0}
-.pg .chip{border-color:var(--accent);font-weight:600;color:var(--accent)}
-.pg .hw{padding:var(--sp-3) var(--sp-4);border:var(--stroke) solid var(--ok);border-radius:var(--radius);font-size:var(--fs-15);background:var(--surface)}
-.pg .nav{display:flex;justify-content:space-between;gap:var(--sp-4);font-size:var(--fs-14)}
+.pg .chip{display:inline-block;padding:0 var(--sp-2);border:var(--stroke) solid var(--accent);border-radius:var(--radius);font-size:var(--fs-12);font-weight:600;color:var(--accent)}
 /* the timeline of the contents page: the dot says what a version is (MAJOR large and filled, minor hollow, bugfix small and filled); --d is its size. The newest one glows. */
 .pg .tlx{position:relative;padding:var(--sp-2) 0}
 .pg .tlx:before{content:"";position:absolute;left:27px;top:30px;bottom:34px;width:var(--stroke);background:var(--line)}
@@ -87,6 +86,7 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 .pg .row+.row:after{content:"";position:absolute;left:52px;right:var(--sp-4);top:0;border-top:var(--stroke) solid var(--panel-line)}
 .pg .tx{flex:1;min-width:0}
 .pg .tx b{display:flex;align-items:center;gap:var(--sp-2);font-size:var(--fs-16)}
+.pg .tx .date{margin-left:auto;font-weight:400;font-size:var(--fs-13);color:var(--muted)}   /* the release date, right on the line of the version */
 .pg .tx small{display:block;font-size:var(--fs-13);line-height:1.4;color:var(--muted)}
 .pg .op{flex:none;color:var(--muted)}
 .pg .foot{margin:var(--sp-4) 0 0;padding-top:var(--sp-4);border-top:var(--stroke) solid var(--line);font-size:var(--fs-14);color:var(--muted)}
@@ -98,59 +98,88 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 .pg .ty.fix{border-color:var(--danger);color:var(--danger)}
 .pg p{margin:0}
 .pg [id]{scroll-margin-top:80px}   /* a jump to an anchor lands below the title bar */
+/* the start page: wider, the manual and the release notes as tiles side by side, the written offer as a third one below */
+.pg .in.home{max-width:1120px;padding-top:var(--sp-4)}
+.pg .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:var(--sp-4)}
+.pg .tile{display:flex;flex-direction:column;gap:var(--sp-3);padding:24px;color:var(--muted);font-size:var(--fs-15);text-decoration:none;overflow-wrap:anywhere}
+.pg .tile b,.pg .tile h2{margin:0;color:var(--text);font-size:var(--fs-18);font-weight:700}
+.pg .tile em{margin-top:auto;color:var(--accent);font-style:normal;font-weight:700}
+.pg a.tile:hover{border-color:var(--accent)}
+.pg .tile.wide{grid-column:1/-1}
+@media(max-width:480px){.pg [id]{scroll-margin-top:104px}}   /* the title bar has two rows there */
+/* the page of one release: the text beside a column with version, checks and the releases it works with; on a phone the column follows the text */
+.pg .in.rel{max-width:1120px;padding-top:40px;gap:40px}
+.pg .cols{display:grid;grid-template-columns:260px minmax(0,1fr);gap:48px;align-items:start}
+.pg .cols article{grid-column:2;grid-row:1;display:flex;flex-direction:column;gap:var(--sp-4)}
+.pg .cols aside{grid-column:1;grid-row:1;display:flex;flex-direction:column;gap:var(--sp-3)}
+.pg article h1{margin:0;font-size:clamp(28px,4.2vw,48px);line-height:1.12;overflow-wrap:anywhere}
+.pg .eyebrow{color:var(--accent);font-size:var(--fs-13);font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.pg .only{display:none}
+.pg .big{font:800 56px/1 var(--font-num);color:var(--accent)}
+.pg .date{color:var(--muted);font-size:var(--fs-18)}
+.pg .card{padding:24px;background:var(--panel);border:var(--stroke) solid var(--panel-line);border-top:var(--rule) solid var(--accent);border-radius:var(--radius);overflow-wrap:anywhere}
+.pg .card h2{margin:0 0 var(--sp-4);font:800 var(--fs-28)/1.2 var(--font-num)}
+.pg .tick li{padding-left:28px;margin-bottom:var(--sp-4);color:var(--muted);font-size:var(--fs-15)}
+.pg .tick li:last-child{margin-bottom:0}
+.pg .tick li:before{top:1px;font-size:var(--fs-15)}
+.pg .tick b{display:block;color:var(--text);font-size:var(--fs-16)}
+.pg ul.chips{display:flex;flex-wrap:wrap;gap:var(--sp-2)}
+.pg .chips li{margin:0;padding:4px 12px;border:var(--stroke) solid var(--ok);border-radius:99px;font-size:var(--fs-14)}
+.pg .chips li:before{content:"\2714";position:static;margin-right:6px;font-size:inherit;color:var(--ok)}
+/* the releases of the same MAJOR version, dots as on the contents page; the one shown is inverted */
+.pg ul.vtl{position:relative}
+.pg .vtl:before{content:"";position:absolute;left:8px;top:22px;bottom:22px;width:var(--stroke);background:var(--line)}
+.pg .vtl li{--d:13px;margin:0;padding:0}.pg .vtl li.major{--d:17px}.pg .vtl li.patch{--d:7px}
+.pg .vtl li:before{content:"";box-sizing:border-box;position:absolute;left:calc(9px - var(--d)/2);top:calc(22px - var(--d)/2);width:var(--d);height:var(--d);border-radius:50%;background:var(--panel);border:var(--stroke) solid var(--accent)}
+.pg .vtl li.major:before,.pg .vtl li.patch:before{background:var(--accent)}
+.pg .vtl li.now:before{box-shadow:var(--glow-accent),0 0 0 4px color-mix(in srgb,var(--accent) 30%,transparent)}
+.pg .vtl a{display:inline-flex;align-items:center;min-height:var(--touch);margin-left:24px;text-decoration:none;color:var(--text);font-size:var(--fs-15)}
+.pg .vtl b{padding:0 10px;border-radius:99px}
+.pg .vtl li.cur b{background:var(--accent);color:#000}
+.pg .pager{display:flex;justify-content:space-between;gap:var(--sp-4);padding-top:var(--sp-4);border-top:var(--stroke) solid var(--line);font-size:var(--fs-14)}
+.pg .pager a{display:flex;align-items:center;min-height:var(--touch);text-decoration:none}
+@media(max-width:700px){
+.pg .cols{grid-template-columns:minmax(0,1fr);gap:28px}
+.pg .cols article,.pg .cols aside{grid-column:1;grid-row:auto}
+.pg .only{display:block}.pg .wide{display:none}
+}
 </style>
 </head>
 <body>
 <div class="pg">
-<header class="top"><a href="https://smengerl.github.io/gamiq-site/"><i></i>GAMiq</a></header>
-<main class="in">
-<div class="bub">
-<div class="ttl"><a class="back" href="../index.html" aria-label="All versions">‹</a><b>v4.2.0</b><span class="n">2026-11-23</span></div>
-<div class="meta">Colour cycle and time bar join basketball: two training game types on one platform. Works with units of the same MAJOR version.</div>
+<header class="top"><div class="wrap"><a class="logo" href="https://smengerl.github.io/gamiq-site/en/"><i></i>GAMiq</a><nav class="links" aria-label="Pages"><a href="../../en/index.html">Manual</a><a href="../../official/index.html" aria-current="page">Release notes</a></nav></div></header>
+<main class="in rel">
+<div class="cols">
+<article>
+<p class="eyebrow only">Release 4.2.0 · 2026-11-23</p>
+<h1>Two training games join basketball: colour cycle and time bar.</h1>
+<p class="lead">Works with all units of version 4.</p>
+<section class="card"><h2>New</h2><ul class="tick"><li><b>Time bar</b>A timer that counts up to a set time and shows the progress as a bar.</li><li><b>Colour cycle</b>Colours move on across all connected units, with a countdown.</li><li><b>Help for clubs</b>A help chapter covers lost connection, power cut, sound, pairing and who may operate.</li></ul></section>
+<section class="card"><h2>Improved</h2><ul class="tick"><li><b>New name</b>The system is now called GAMiq everywhere.</li><li><b>New start screen</b>A redrawn ball and ring while the unit starts.</li></ul></section>
+<section class="card"><h2>Good to know</h2><ul class="tick"><li><b>Settings start fresh</b>Updating to 4.2 sets up a unit like new: enter WiFi, pairing, name and settings again.</li><li><b>Very old units</b>Units with earlier software need one update by cable to receive new versions.</li></ul></section>
+</article>
+<aside>
+<div class="wide"><p class="eyebrow">Version</p><p class="big">4.2.0</p><p class="date">2026-11-23</p></div>
+<p class="eyebrow">Checked</p>
+<ul class="chips"><li>Test on real hardware</li><li>Manual check</li></ul>
+<p class="eyebrow">Works with</p>
+<ul class="vtl">
+<li class="minor now"><a href="../4.9.0/notes.html"><b>v4.9.0</b></a></li>
+<li class="patch"><a href="../4.8.1/notes.html"><b>v4.8.1</b></a></li>
+<li class="minor"><a href="../4.8.0/notes.html"><b>v4.8.0</b></a></li>
+<li class="minor"><a href="../4.7.0/notes.html"><b>v4.7.0</b></a></li>
+<li class="minor"><a href="../4.6.0/notes.html"><b>v4.6.0</b></a></li>
+<li class="minor"><a href="../4.5.0/notes.html"><b>v4.5.0</b></a></li>
+<li class="minor"><a href="../4.4.0/notes.html"><b>v4.4.0</b></a></li>
+<li class="minor"><a href="../4.3.0/notes.html"><b>v4.3.0</b></a></li>
+<li class="patch"><a href="../4.2.1/notes.html"><b>v4.2.1</b></a></li>
+<li class="minor cur"><a href="../4.2.0/notes.html" aria-current="page"><b>v4.2.0</b></a></li>
+<li class="minor"><a href="../4.1.0/notes.html"><b>v4.1.0</b></a></li>
+<li class="major"><a href="../4.0.0/notes.html"><b>v4.0.0</b></a></li>
+</ul>
+</aside>
 </div>
-<div class="sec">
-<div class="sh"><svg class="sic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><b>Highlights</b><span class="n">3</span></div>
-<div class="list"><div class="it"><b>Game type time bar: a timer counting up to a preset time, elapsed against total as a bar</b><br><span class="ref">#359</span></div>
-<div class="it"><b>Game type colour cycle: the colours move on between all connected units, with a countdown</b><br><span class="ref">#358</span></div>
-<div class="it"><b>Training game types: every training mode is a game type of its own (frame, catalogue and order)</b><br><span class="ref">#323</span></div>
-</div>
-</div>
-
-<div class="sec">
-<div class="sh"><svg class="sic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><b>Fixes and changes</b><span class="n">24</span></div>
-<div class="list"><div class="it">The simulation harness builds all game types' drawing as one translation unit: two game types cannot share a name<br><span class="ref">#409</span></div>
-<div class="it">The page is 14789 B gzip after merging v4.1.0 into main: back under 14592 B<br><span class="ref">#404</span></div>
-<div class="it">An update's progress and busy label show on both release boxes<br><span class="ref">#392</span></div>
-<div class="it">Test concept: platform vs game type tests, skills and stages that scale to more games<br><span class="ref">#389</span></div>
-<div class="it">The merge check's S1 failed three times on a commit that passes alone: the failing test is not recorded<br><span class="ref">#364</span></div>
-<div class="it">Ship stage S5 says ok whatever the KPIs are: hw_kpi.py judges nothing against the limits<br><span class="ref">#363</span></div>
-<div class="it">Hw_kpi counts an acknowledged command as lost when the lossy UDP trace has a gap: B3 "not exactly once" without a lost command<br><span class="ref">#362</span></div>
-<div class="it">Hardware reports are named after the repository, not after the firmware the units ran<br><span class="ref">#361</span></div>
-<div class="it">One token source for the panel and the phone page; the token test covers every game type<br><span class="ref">#357</span></div>
-<div class="it">Page building blocks: ui helpers in the platform, game-play elements in the pool, an element catalogue in the design system<br><span class="ref">#356</span></div>
-<div class="it">Pool: the sound player, the sounds stay with their sport<br><span class="ref">#355</span></div>
-<div class="it">Pool: digits of the panel - number setting, flip and roll in one place, fonts prefixed per game type<br><span class="ref">#354</span></div>
-<div class="it">A pool for the game types' shared assets (fonts, sounds, drawing, page elements): the boundary to the platform<br><span class="ref">#353</span></div>
-<div class="it">Document the remaining basketball-driven test paths as exceptions of 4.2<br><span class="ref">#390</span></div>
-<div class="it">Platform scenarios of the harness play the test game type; basketball owns the ones that prove it, and a guard keeps game commands out of the rest<br><span class="ref">#390</span><span class="ref">#420</span></div>
-<div class="it">Design system, platform UI and per-game-type UI pages<br><span class="ref">#416</span></div>
-<div class="it">Fix the findings of the 4.2 code review: game wrapper layout, page cache per game type, USB soak, label re-analysis, stale harness objects, A3/B2 verdicts, total_s range, colour step wrap, comment stripping<br><span class="ref">#415</span></div>
-<div class="it">Load rigs: the simulated phone and the stress rig load the page's modules and sounds<br><span class="ref">#339</span><span class="ref">#414</span></div>
-<div class="it"><b>Breaking for a unit with stored settings</b>the name <code>GAMiq</code> replaces <code>Shotclock</code> in every identifier: the NVS namespaces are <code>gamiq_config</code>, <code>gamiq_wifi</code> and <code>gamiq_upd</code>, the name key <code>unit_name</code>, the pairing cookie <code>gamiq</code>, the boot line <code>GAMIQ id=…</code>, the image <code>gamiq-&lt;hw&gt;-&lt;version&gt;.bin</code>. A unit flashed with 4.2 does not read what an older build stored: it starts as a new unit (WiFi, pairing key, name and settings are set again). No unit had been delivered</div>
-<div class="it">Help for clubs: the page's guide has the chapter <i>Hilfe</i> (connection lost, power cut, another MAJOR, sound, the QR code, who can operate), and the guide is on the public release site, <code>guide.html</code> (English) and <code>anleitung.html</code> (German), made of the same texts</div>
-<div class="it">The repositories are renamed to the GAMiq scheme (<code>gamiq</code>, <code>gamiq-releases</code>); the release site is <code>https://smengerl.github.io/gamiq-releases/</code>; it no longer carries the images of releases before 4.1.0 or the layout from before 2.2. <b>Units flashed with an older firmware ask the old address and need one flash by cable or from the bench</b><br><span class="ref">#393</span></div>
-<div class="it">Splash screen: the ball in the middle of the ring on a one-pixel line, shaded, with a shadow on the i; the WiFi screens' bouncing ball is the same ball<br><span class="ref">#423</span></div>
-<div class="it">Mount the game type the system is playing<br><span class="ref">#335</span></div>
-<div class="it">Give each game type its own names for commands and fonts<br><span class="ref">#334</span></div>
-</div>
-</div>
-
-<div class="sec">
-<div class="sh"><svg class="sic ok" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg><b>Hardware verification</b><span class="n">2</span></div>
-<div class="hw">Two units (Master and Slave) on the bench, over WiFi, firmware <code>4.1.0-64-gf17e1ef</code>, the final build:</div><div class="hw">S4 hardware suite: 10 passed, 72 skipped (simulation-only cases), 4 deselected.</div><div class="hw">S5 soak, 60 minutes with three phones, on the final build: pair available 100 %, phones online 100 %, no unplanned restart, panic or hotspot; seven planned restarts recovered in 5.8 to 7.2 s. Two earlier runs of the same build missed the command latency targets (C1, C2) while the measuring Mac was loaded; the third passed.</div><div class="hw">The owner ran S6 (panels and QR by eye, the new splash and ball, the colour cycle and time bar on a real phone) and the hardware rows by hand (2026-11-24) and accepted them; the final build was updated over WLAN to both units (<code>ship bench</code>) before S4 and S5.</div>
-</div>
-
-<div class="nav"><a href="../4.1.0/notes.html">‹ v4.1.0</a><a href="../4.2.1/notes.html">v4.2.1 ›</a></div>
+<nav class="pager" aria-label="Releases"><a href="../4.1.0/notes.html">‹ v4.1.0</a><a href="../index.html">All versions</a><a href="../4.2.1/notes.html">v4.2.1 ›</a></nav>
 </main></div>
 </body>
 </html>
