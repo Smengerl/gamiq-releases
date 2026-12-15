@@ -32,15 +32,6 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 .pg{box-sizing:border-box;min-height:100vh;color:var(--text);font:var(--fs-16)/1.6 var(--font-ui)}
 .pg{--ok:#7cff6b}   /* this page's own "checked" green (what was checked); the phone page has none */
 .pg *{box-sizing:border-box}
-.pg .top{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.85);backdrop-filter:blur(8px);border-bottom:var(--rule) solid var(--accent);box-shadow:0 4px 16px color-mix(in srgb,var(--accent) 27%,transparent)}
-.pg .top .wrap{display:flex;flex-wrap:wrap;align-items:center;column-gap:24px;max-width:1120px;min-height:64px;margin:0 auto;padding:0 var(--sp-4)}
-.pg .top a{display:flex;align-items:center;min-height:var(--touch);text-decoration:none;color:var(--muted)}
-.pg .top a:hover,.pg .top a[aria-current]{color:var(--text)}
-.pg .top .logo{gap:var(--sp-2);font:800 var(--fs-24)/1 var(--font-num);color:var(--text)}
-.pg .top i{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe2a0,#ff9a1a 55%,#b45000)}
-.pg .top .links{display:flex;gap:24px;margin-left:auto;font-size:var(--fs-15)}
-.pg .top .lang{min-height:0;padding:2px 10px;font-size:var(--fs-14);border:var(--stroke) solid var(--line);border-radius:99px}
-@media(max-width:480px){.pg .top .links{order:3;flex-basis:100%;margin-left:0}.pg .top .lang{margin-left:auto}}
 .pg .in{max-width:46em;margin:0 auto;padding:var(--sp-4) var(--sp-4) 40px;display:flex;flex-direction:column;gap:var(--sp-4)}
 .pg a{color:var(--accent)}
 .pg code{font-size:var(--fs-13);background:var(--bg);padding:1px 5px;border-radius:var(--radius)}
@@ -147,11 +138,10 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 </head>
 <body>
 <div class="pg">
-<header class="top"><div class="wrap"><a class="logo" href="https://smengerl.github.io/gamiq-site/de/"><i></i>GAMiq</a><nav class="links" aria-label="Seiten"><a href="de/index.html">Handbuch</a><a href="official/index.html">Release Notes</a></nav><a class="lang" href="en/start.html" hreflang="en" lang="en">English</a></div></header>
 <main class="in home">
 <h1>GAMiq Releases</h1>
 <p class="lead">Firmware-Stände, Handbuch und Release Notes zu GAMiq, der Anzeige für Spiel und Sport.</p>
-<div class="tiles"><a class="bub tile" href="de/index.html"><b>Handbuch</b><span>Aufbauen, einrichten und was zu tun ist, wenn etwas nicht klappt.</span><em>Zum Handbuch →</em></a><a class="bub tile" href="official/index.html"><b>Release Notes</b><span>Was jede Version neu bringt (auf Englisch).</span><em>Zu den Release Notes →</em></a><a class="bub tile" href="https://smengerl.github.io/gamiq-site/de/"><b>GAMiq Website</b><span>Was GAMiq ist, was es für Vereine kann und wie man uns erreicht.</span><em>Zur Website →</em></a><section class="bub tile wide" id="written-offer"><h2>Schriftliches Angebot (LGPL)</h2><span>Der rechtsverbindliche Text ist englisch.</span><p lang="en">This GAMiq unit contains libraries under the GNU Lesser General Public License (Arduino core for the ESP32: LGPL-2.1 or later), linked statically. For at least three years after you received this firmware, the owner provides on written request, for no more than the cost of providing it, the object files of the application, the link script and a recipe, so that you can relink it with a changed version of these libraries and install it on your unit (<code>RELINK.md</code>). Ask through the issues of <a href="https://github.com/Smengerl/gamiq-releases">https://github.com/Smengerl/gamiq-releases</a>. The GAMiq firmware itself is free software under the GNU General Public License, version 3 or later. For the same three years the owner provides on request, the same way and at no more than the cost of providing it, the complete corresponding source of the version you received.</p></section></div>
+<div class="tiles"><a class="bub tile" href="de/index.html"><b>Handbuch</b><span>Aufbauen, einrichten und was zu tun ist, wenn etwas nicht klappt.</span><em>Zum Handbuch →</em></a><a class="bub tile" href="official/index.html"><b>Release Notes</b><span>Was jede Version neu bringt (auf Englisch).</span><em>Zu den Release Notes →</em></a><a class="bub tile" href="https://smengerl.github.io/gamiq-site/de/"><b>GAMiq Website</b><span>Was GAMiq ist, was es für Vereine kann und wie man uns erreicht.</span><em>Zur Website →</em></a><section class="bub tile wide" id="written-offer"><h2>Schriftliches Angebot (LGPL)</h2><span>Der rechtsverbindliche Text ist englisch.</span><p lang="en">This GAMiq unit contains libraries under the GNU Lesser General Public License (Arduino core for the ESP32: LGPL-2.1 or later), linked statically. For at least three years after you received this firmware, the owner provides on written request, for no more than the cost of providing it, the object files of the application, the link script and a recipe, so that you can relink it with a changed version of these libraries and install it on your unit (<code>RELINK.md</code>). Ask through the issues of <a href="https://github.com/Smengerl/gamiq-releases">https://github.com/Smengerl/gamiq-releases</a>. The GAMiq firmware itself is free software under the GNU General Public License, version 3 or later. For the same three years the owner provides on request, the same way and at no more than the cost of providing it, the complete corresponding source of the version you received.</p></section></div><p class="foot"><a href="https://smengerl.github.io/gamiq-site/de/">GAMiq Website</a> · <a href="en/start.html" hreflang="en" lang="en">English</a></p>
 </main></div>
 </body>
 </html>

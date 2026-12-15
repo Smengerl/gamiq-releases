@@ -32,15 +32,6 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 .pg{box-sizing:border-box;min-height:100vh;color:var(--text);font:var(--fs-16)/1.6 var(--font-ui)}
 .pg{--ok:#7cff6b}   /* this page's own "checked" green (what was checked); the phone page has none */
 .pg *{box-sizing:border-box}
-.pg .top{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.85);backdrop-filter:blur(8px);border-bottom:var(--rule) solid var(--accent);box-shadow:0 4px 16px color-mix(in srgb,var(--accent) 27%,transparent)}
-.pg .top .wrap{display:flex;flex-wrap:wrap;align-items:center;column-gap:24px;max-width:1120px;min-height:64px;margin:0 auto;padding:0 var(--sp-4)}
-.pg .top a{display:flex;align-items:center;min-height:var(--touch);text-decoration:none;color:var(--muted)}
-.pg .top a:hover,.pg .top a[aria-current]{color:var(--text)}
-.pg .top .logo{gap:var(--sp-2);font:800 var(--fs-24)/1 var(--font-num);color:var(--text)}
-.pg .top i{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe2a0,#ff9a1a 55%,#b45000)}
-.pg .top .links{display:flex;gap:24px;margin-left:auto;font-size:var(--fs-15)}
-.pg .top .lang{min-height:0;padding:2px 10px;font-size:var(--fs-14);border:var(--stroke) solid var(--line);border-radius:99px}
-@media(max-width:480px){.pg .top .links{order:3;flex-basis:100%;margin-left:0}.pg .top .lang{margin-left:auto}}
 .pg .in{max-width:46em;margin:0 auto;padding:var(--sp-4) var(--sp-4) 40px;display:flex;flex-direction:column;gap:var(--sp-4)}
 .pg a{color:var(--accent)}
 .pg code{font-size:var(--fs-13);background:var(--bg);padding:1px 5px;border-radius:var(--radius)}
@@ -147,10 +138,12 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 </head>
 <body>
 <div class="pg">
-<header class="top"><div class="wrap"><a class="logo" href="https://smengerl.github.io/gamiq-site/en/"><i></i>GAMiq</a><nav class="links" aria-label="Pages"><a href="../en/index.html">Manual</a><a href="../official/index.html" aria-current="page">Release notes</a></nav></div></header>
 <main class="in">
-<h1>Release notes</h1>
-<p class="lead">Units of the same MAJOR version work together. A new MAJOR version is not compatible with older units: flash both.</p>
+<div class="intro">
+<h1>What&#x27;s new</h1>
+<div class="bub"><div class="body"><p><b>Updates come over WiFi.</b> Your displays can download and install them by themselves: switch on <i>Update automatically</i> in the settings.</p></div></div>
+<p class="lead">Displays work together when the first number of their version is the same, for example the 4 in 4.9.0. If it changes and you have several displays, update all of them first; then they work together again. You start this step yourself for each display.</p>
+</div>
 <div class="bub">
 <div class="tlx">
 <a class="row minor now" href="4.9.0/notes.html"><span class="tx"><b>v4.9.0<span class="date">2026-12-14</span></b><small>The phone page runs steadier and says when a change did not happen</small></span><svg class="op" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5H5V6h5"/></svg></a>
