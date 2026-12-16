@@ -134,6 +134,9 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 .pg .cols article,.pg .cols aside{grid-column:1;grid-row:auto}
 .pg .only{display:block}.pg .wide{display:none}
 }
+.pg .note-t { font: inherit; color: inherit; text-align: left; background: none; border: 0; cursor: help; padding: var(--sp-2) 0; margin: calc(-1 * var(--sp-2)) 0; text-decoration: underline dotted; text-underline-offset: 4px; }
+.pg .note-t i { font-style: normal; color: var(--accent); }
+.pg .note-tip { position: absolute; inset: auto; margin: 0; max-width: min(20em, calc(100vw - 16px)); padding: var(--sp-3) var(--sp-4); background: var(--panel); color: var(--muted); border: var(--stroke) solid var(--panel-line); border-top: var(--rule) solid var(--accent); border-radius: var(--radius); font-size: var(--fs-15); font-weight: 400; line-height: 1.4; }
 </style>
 </head>
 <body>
@@ -155,7 +158,8 @@ body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.
 <ul class="chips"><li>Test on real hardware</li></ul>
 <p class="eyebrow">Works with</p>
 <ul class="vtl">
-<li class="minor now"><a href="../4.9.0/notes.html"><b>v4.9.0</b></a></li>
+<li class="minor now"><a href="../4.10.0/notes.html"><b>v4.10.0</b></a></li>
+<li class="minor"><a href="../4.9.0/notes.html"><b>v4.9.0</b></a></li>
 <li class="patch"><a href="../4.8.1/notes.html"><b>v4.8.1</b></a></li>
 <li class="minor"><a href="../4.8.0/notes.html"><b>v4.8.0</b></a></li>
 <li class="minor"><a href="../4.7.0/notes.html"><b>v4.7.0</b></a></li>

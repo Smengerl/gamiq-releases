@@ -1,16 +1,15 @@
 {
  "format": 1,
  "channel": "official",
- "version": "4.9.0",
- "summary": "The phone page runs steadier and says when a change did not happen",
+ "version": "4.10.0",
  "images": [
   {
    "hw": "mps3-64",
-   "url": "https://smengerl.github.io/gamiq-releases/official/4.9.0/gamiq-mps3-64-4.9.0.bin",
-   "size": 1968160,
-   "sha256": "bab69d95975b8ec48fc5c2a3ca4c45eefd552e3cc74a7bc9d658577a852c3452",
+   "url": "https://smengerl.github.io/gamiq-releases/official/4.10.0/gamiq-mps3-64-4.10.0.bin",
+   "size": 1909664,
+   "sha256": "d3c7582e96e88fcc5725eeb9123c6f2707092e65c0fc907ef79b9192a690ad09",
    "min_version": "2.0.0-0"
   }
  ],
- "notes_url": "https://smengerl.github.io/gamiq-releases/official/4.9.0/notes.html"
+ "notes_url": "https://smengerl.github.io/gamiq-releases/official/4.10.0/notes.html"
 }
