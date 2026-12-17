@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Instrukcja GAMiq</title>
+<style>
+:root {
+  --bg: #000000; --surface: #141414; --raised: #0e0e0e; --line: #5a3d12;   
+  --panel: #0a0a0a; --panel-line: #2a1c08; --rule: 3px; --dot: #1c1c1c;   
+  --text: #ffffff; --muted: #d0d0d0; --accent: #ff9a1a; --on-accent: #000000;
+  --danger: #ff6b6b;
+  --guide: #b48cff; --on-guide: #000000;   
+  --shadow: #5c5c5c; --shadow-size: 4px;   
+  --unit: #ff4d4d;   
+  --font-ui: system-ui, sans-serif;   
+  --font-num: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --num-slant: normal;
+  --radius: 6px; --stroke: 2px; --label-case: uppercase;
+  --glow: 0 0 22px #ffffff55, 0 0 3px #fff; --glow-accent: 0 0 26px #ff9a1a55; --glow-label: 0 0 12px #ff9a1a88;   
+  
+  --status-size: var(--fs-18); --status-weight: 700; --status-tracking: 0.2em; --status-color: var(--accent); --status-font: var(--font-num);
+  
+  --fs-12: 12px; --fs-13: 13px; --fs-14: 14px; --fs-15: 15px; --fs-16: 16px; --fs-18: 18px; --fs-24: 24px; --fs-28: 28px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px;
+  --touch: 44px; --btn: 80px;
+  
+  --bubble-shadow: drop-shadow(var(--shadow-size) var(--shadow-size) 0 var(--shadow));
+}
+html{touch-action:pan-x pan-y}
+body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.5px) 0 0/8px 8px}
+.pg{box-sizing:border-box;min-height:100vh;color:var(--text);font:var(--fs-16)/1.6 var(--font-ui)}
+.pg{--ok:#7cff6b}   /* this page's own "checked" green (what was checked); the phone page has none */
+.pg *{box-sizing:border-box}
+.pg .in{max-width:46em;margin:0 auto;padding:var(--sp-4) var(--sp-4) 40px;display:flex;flex-direction:column;gap:var(--sp-4)}
+.pg a{color:var(--accent)}
+.pg code{font-size:var(--fs-13);background:var(--bg);padding:1px 5px;border-radius:var(--radius)}
+.pg h1{margin:var(--sp-4) 0 0;font:800 var(--fs-28)/1.15 var(--font-num)}
+.pg .lead{color:var(--muted);font-size:var(--fs-18)}
+.pg .bub{background:var(--panel);border:var(--stroke) solid var(--panel-line);border-top:var(--rule) solid var(--accent);border-radius:var(--radius);overflow:hidden}
+.pg .ttl{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) var(--sp-4);border-bottom:var(--stroke) solid var(--panel-line)}
+.pg .ttl b{flex:1;font-size:var(--fs-18)}
+.pg .ttl .n{font-size:var(--fs-13);color:var(--muted)}
+.pg .back{display:flex;align-items:center;justify-content:center;width:var(--touch);height:var(--touch);margin:-8px 0 -8px -12px;color:var(--text);text-decoration:none;font-size:var(--fs-24)}
+.pg .meta{padding:var(--sp-3) var(--sp-4);font-size:var(--fs-15);color:var(--muted)}
+.pg .meta+.meta{padding-top:0}
+/* the text of a guide box: one padding, one size and colour for paragraphs, lists and steps */
+.pg .body{padding:var(--sp-4);font-size:var(--fs-15);color:var(--muted)}
+.pg .body>*+*,.pg .it>*+*{margin-top:var(--sp-3)}
+.pg ul,.pg ol{margin:0;padding-left:var(--sp-4)}
+.pg ul{list-style:none;padding:0}
+.pg ul li{position:relative;padding-left:var(--sp-4);margin-bottom:var(--sp-1)}
+.pg ul li:before{content:"\2714";position:absolute;left:0;color:var(--accent);font-size:var(--fs-12)}
+.pg ol li::marker{color:var(--accent);font-weight:700}
+.pg .pics{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--sp-3)}
+.pg .gq{position:relative;width:192px;max-width:45%;aspect-ratio:1}
+.pg .gq svg{position:absolute;inset:0;width:100%;height:100%;fill:var(--raised);stroke:var(--muted);stroke-width:1.25;stroke-linejoin:round}
+.pg .gq img{position:absolute;left:6.5%;top:6.5%;width:87%;height:87%}
+.pg .sec{display:flex;flex-direction:column;gap:var(--sp-3);margin-top:var(--sp-4)}
+.pg .sh{display:flex;align-items:center;gap:var(--sp-3)}
+.pg .sh b{flex:1;font:800 var(--fs-24)/1.2 var(--font-num)}
+.pg .sh .n{font-size:var(--fs-13);color:var(--muted)}
+.pg .list{display:flex;flex-direction:column;gap:var(--sp-2)}
+.pg .it{padding:var(--sp-3) var(--sp-4);background:var(--surface);border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-15);color:var(--muted);overflow-wrap:anywhere}
+.pg .it>b:first-child{display:block;margin-bottom:2px;color:var(--text);font-size:var(--fs-16)}
+.pg .chip{display:inline-block;padding:0 var(--sp-2);border:var(--stroke) solid var(--accent);border-radius:var(--radius);font-size:var(--fs-12);font-weight:600;color:var(--accent)}
+/* the timeline of the contents page: the dot says what a version is (MAJOR large and filled, minor hollow, bugfix small and filled); --d is its size. The newest one glows. */
+.pg .tlx{position:relative;padding:var(--sp-2) 0}
+.pg .tlx:before{content:"";position:absolute;left:27px;top:30px;bottom:34px;width:var(--stroke);background:var(--line)}
+.pg .row{position:relative;display:flex;align-items:center;gap:var(--sp-3);min-height:64px;padding:var(--sp-3) var(--sp-4) var(--sp-3) 52px;color:var(--text);text-decoration:none}
+.pg .row{--d:13px}
+.pg .row.major{--d:17px}
+.pg .row.patch{--d:7px}
+.pg .row:before{content:"";box-sizing:border-box;position:absolute;left:calc(28px - var(--d)/2);top:calc(27px - var(--d)/2);width:var(--d);height:var(--d);border-radius:50%;background:var(--panel);border:var(--stroke) solid var(--accent)}
+.pg .row.major:before,.pg .row.patch:before{background:var(--accent)}
+.pg .row.now:before{box-shadow:var(--glow-accent),0 0 0 4px color-mix(in srgb,var(--accent) 30%,transparent)}
+.pg .row+.row:after{content:"";position:absolute;left:52px;right:var(--sp-4);top:0;border-top:var(--stroke) solid var(--panel-line)}
+.pg .tx{flex:1;min-width:0}
+.pg .tx b{display:flex;align-items:center;gap:var(--sp-2);font-size:var(--fs-16)}
+.pg .tx .date{margin-left:auto;font-weight:400;font-size:var(--fs-13);color:var(--muted)}   /* the release date, right on the line of the version */
+.pg .tx small{display:block;font-size:var(--fs-13);line-height:1.4;color:var(--muted)}
+.pg .op{flex:none;color:var(--muted)}
+.pg .foot{margin:var(--sp-4) 0 0;padding-top:var(--sp-4);border-top:var(--stroke) solid var(--line);font-size:var(--fs-14);color:var(--muted)}
+.pg .tl{position:relative;display:flex;flex-direction:column;gap:var(--sp-2);padding-left:28px}
+.pg .tl:before{content:"";position:absolute;left:5px;top:12px;bottom:12px;width:var(--stroke);background:var(--line)}
+.pg .c{position:relative;display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-3);background:var(--surface);border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-14);overflow-wrap:anywhere}
+.pg .c:before{content:"";position:absolute;left:-28px;top:16px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:var(--stroke) solid var(--accent)}
+.pg .ty{flex:none;width:76px;padding:0 var(--sp-2);text-align:center;border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-12);color:var(--muted)}
+.pg .ty.fix{border-color:var(--danger);color:var(--danger)}
+.pg p{margin:0}
+.pg [id]{scroll-margin-top:80px}   /* a jump to an anchor lands below the title bar */
+/* the start page: wider, the manual and the release notes as tiles side by side, the written offer as a third one below */
+.pg .in.home{max-width:1120px;padding-top:var(--sp-4)}
+.pg .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:var(--sp-4)}
+.pg .tile{display:flex;flex-direction:column;gap:var(--sp-3);padding:24px;color:var(--muted);font-size:var(--fs-15);text-decoration:none;overflow-wrap:anywhere}
+.pg .tile b,.pg .tile h2{margin:0;color:var(--text);font-size:var(--fs-18);font-weight:700}
+.pg .tile em{margin-top:auto;color:var(--accent);font-style:normal;font-weight:700}
+.pg a.tile:hover{border-color:var(--accent)}
+.pg .tile.wide{grid-column:1/-1}
+@media(max-width:480px){.pg [id]{scroll-margin-top:104px}}   /* the title bar has two rows there */
+/* the page of one release: the text beside a column with version, checks and the releases it works with; on a phone the column follows the text */
+.pg .in.rel{max-width:1120px;padding-top:40px;gap:40px}
+.pg .cols{display:grid;grid-template-columns:260px minmax(0,1fr);gap:48px;align-items:start}
+.pg .cols article{grid-column:2;grid-row:1;display:flex;flex-direction:column;gap:var(--sp-4)}
+.pg .cols aside{grid-column:1;grid-row:1;display:flex;flex-direction:column;gap:var(--sp-3)}
+.pg article h1{margin:0;font-size:clamp(28px,4.2vw,48px);line-height:1.12;overflow-wrap:anywhere}
+.pg .eyebrow{color:var(--accent);font-size:var(--fs-13);font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.pg .only{display:none}
+.pg .big{font:800 56px/1 var(--font-num);color:var(--accent)}
+.pg .date{color:var(--muted);font-size:var(--fs-18)}
+.pg .card{padding:24px;background:var(--panel);border:var(--stroke) solid var(--panel-line);border-top:var(--rule) solid var(--accent);border-radius:var(--radius);overflow-wrap:anywhere}
+.pg .card h2{margin:0 0 var(--sp-4);font:800 var(--fs-28)/1.2 var(--font-num)}
+.pg .tick li{padding-left:28px;margin-bottom:var(--sp-4);color:var(--muted);font-size:var(--fs-15)}
+.pg .tick li:last-child{margin-bottom:0}
+.pg .tick li:before{top:1px;font-size:var(--fs-15)}
+.pg .tick b{display:block;color:var(--text);font-size:var(--fs-16)}
+.pg ul.chips{display:flex;flex-wrap:wrap;gap:var(--sp-2)}
+.pg .chips li{margin:0;padding:4px 12px;border:var(--stroke) solid var(--ok);border-radius:99px;font-size:var(--fs-14)}
+.pg .chips li:before{content:"\2714";position:static;margin-right:6px;font-size:inherit;color:var(--ok)}
+/* the releases of the same MAJOR version, dots as on the contents page; the one shown is inverted */
+.pg ul.vtl{position:relative}
+.pg .vtl:before{content:"";position:absolute;left:8px;top:22px;bottom:22px;width:var(--stroke);background:var(--line)}
+.pg .vtl li{--d:13px;margin:0;padding:0}.pg .vtl li.major{--d:17px}.pg .vtl li.patch{--d:7px}
+.pg .vtl li:before{content:"";box-sizing:border-box;position:absolute;left:calc(9px - var(--d)/2);top:calc(22px - var(--d)/2);width:var(--d);height:var(--d);border-radius:50%;background:var(--panel);border:var(--stroke) solid var(--accent)}
+.pg .vtl li.major:before,.pg .vtl li.patch:before{background:var(--accent)}
+.pg .vtl li.now:before{box-shadow:var(--glow-accent),0 0 0 4px color-mix(in srgb,var(--accent) 30%,transparent)}
+.pg .vtl a{display:inline-flex;align-items:center;min-height:var(--touch);margin-left:24px;text-decoration:none;color:var(--text);font-size:var(--fs-15)}
+.pg .vtl b{padding:0 10px;border-radius:99px}
+.pg .vtl li.cur b{background:var(--accent);color:#000}
+.pg .pager{display:flex;justify-content:space-between;gap:var(--sp-4);padding-top:var(--sp-4);border-top:var(--stroke) solid var(--line);font-size:var(--fs-14)}
+.pg .pager a{display:flex;align-items:center;min-height:var(--touch);text-decoration:none}
+@media(max-width:700px){
+.pg .cols{grid-template-columns:minmax(0,1fr);gap:28px}
+.pg .cols article,.pg .cols aside{grid-column:1;grid-row:auto}
+.pg .only{display:block}.pg .wide{display:none}
+}
+.pg .note-t { font: inherit; color: inherit; text-align: left; background: none; border: 0; cursor: help; padding: var(--sp-2) 0; margin: calc(-1 * var(--sp-2)) 0; text-decoration: underline dotted; text-underline-offset: 4px; }
+.pg .note-t i { font-style: normal; color: var(--accent); }
+.pg .note-tip { position: absolute; inset: auto; margin: 0; max-width: min(20em, calc(100vw - 16px)); padding: var(--sp-3) var(--sp-4); background: var(--panel); color: var(--muted); border: var(--stroke) solid var(--panel-line); border-top: var(--rule) solid var(--accent); border-radius: var(--radius); font-size: var(--fs-15); font-weight: 400; line-height: 1.4; }
+</style>
+</head>
+<body>
+<div class="pg">
+<main class="in">
+<h1>Instrukcja GAMiq</h1>
+<div class="lead"><p>Jak ustawić GAMiq, skonfigurować go i pomóc sobie, gdy coś nie działa. Obsługę w trakcie meczu wyjaśnia <i>Samouczek</i> na Twoim telefonie, tuż obok przycisków.</p></div>
+<div class="sec" id="what-you-need"><div class="sh"><b>Czego potrzebujesz</b></div><div class="bub"><div class="body"><ul><li>Jednego lub kilku paneli GAMiq (najwyżej pięć na mecz). Każdy potrzebuje zasilania: przez USB lub z wbudowanego zasilacza.</li><li>Sieci Wi-Fi, na przykład klubowej, i hasła do niej. Może być też hotspot z telefonu. Potrzebna jest sieć 2,4 GHz, którą ma prawie każdy router.</li><li>Telefonu lub tabletu. Nie trzeba instalować żadnej aplikacji, wystarczy przeglądarka.</li></ul></div></div></div>
+<div class="sec" id="first-start"><div class="sh"><b>Ustaw raz</b></div><div class="bub"><div class="body"><p>Te kroki wykonuje się tylko za pierwszym razem, dla każdego panelu.</p></div></div><div class="list"><div class="it"><b>1. Włącz panel i połącz telefon</b><p>Panel tworzy własną małą sieć Wi-Fi, hotspot. Pokazuje na zmianę nazwę hotspotu i kod QR. Skieruj aparat telefonu na kod QR albo wybierz nazwę w ustawieniach Wi-Fi telefonu. Hasło nie jest potrzebne.</p><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../img/hotspot_text-pl.png" alt="Panel pokazuje nazwę swojego hotspotu" title="Panel pokazuje nazwę swojego hotspotu" loading="lazy"></div><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../img/qr_hotspot-pl.png" alt="Panel pokazuje kod QR swojego hotspotu" title="Panel pokazuje kod QR swojego hotspotu" loading="lazy"></div></div></div><div class="it"><b>2. Wybierz swoją sieć Wi-Fi</b><p>Na telefonie otworzy się strona ustawień. Dotknij <i>Ustaw Wi-Fi</i>, wybierz sieć, wpisz hasło i dotknij <i>Zapisz</i>. Jeśli strona nie otworzy się sama, wpisz w przeglądarce <b>192.168.4.1</b>.</p></div><div class="it"><b>3. Chwilę poczekaj</b><p>Panel uruchomi się ponownie i połączy. Zielony znaczek oznacza, że się udało. Jeśli hotspot pojawi się znowu, sprawdź hasło i powtórz kroki 1 i 2.</p><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../img/connected-pl.png" alt="Zielony znaczek: panel połączony z Wi-Fi" title="Zielony znaczek: panel połączony z Wi-Fi" loading="lazy"></div></div></div></div></div>
+<div class="sec" id="every-start"><div class="sh"><b>Przed każdym meczem</b></div><div class="list"><div class="it"><b>1. Włącz wszystkie panele</b><p>Po około dziesięciu sekundach znajdą się nawzajem. Nic nie trzeba wybierać ani ustawiać.</p></div><div class="it"><b>2. Zeskanuj kod QR</b><p>Połącz telefon z tą samą siecią Wi-Fi co panele. Potem zeskanuj kod QR z panelu: otworzy się sterowanie i telefon może obsługiwać.</p><p>Jeśli skanowanie nie działa, wpisz w przeglądarce cyfry spod kodu QR (w przykładzie 192.168.178.68), a potem sześciocyfrowy kod.</p><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../img/qr_master-pl.png" alt="Kod QR, adres i kod pod spodem (wartości przykładowe)" title="Kod QR, adres i kod pod spodem (wartości przykładowe)" loading="lazy"></div></div></div></div></div>
+<div class="sec" id="update"><div class="sh"><b>Instalacja nowej wersji</b></div><div class="bub"><div class="body"><p>Nowe funkcje i nowe typy gry trafiają na panele przez Wi-Fi. Nie trzeba kabli, narzędzi ani technika.</p></div></div><div class="list"><div class="it"><b>Uruchom aktualizację</b><p>Otwórz sterowanie na telefonie i dotknij <i>Ustawienia</i> (koło zębate). Przy panelu do aktualizacji dotknij <i>Aktualizuj</i>. Wi-Fi musi mieć internet i nie może trwać mecz. Panel pokazuje postęp.</p><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../img/update_load-pl.png" alt="Aktualizacja trwa: pierścień się wypełnia" title="Aktualizacja trwa: pierścień się wypełnia" loading="lazy"></div></div></div><div class="it"><b>Zielony znaczek: gotowe</b><p>Panel ma nową wersję.</p><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../img/update_done-pl.png" alt="Zielony znaczek: aktualizacja się udała" title="Zielony znaczek: aktualizacja się udała" loading="lazy"></div></div></div><div class="it"><b>Czerwony krzyżyk: nie udało się</b><p>Pod krzyżykiem widać przyczynę. Panel działa dalej ze starą wersją. Sprawdź połączenie z internetem i spróbuj ponownie.</p><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../img/update_failed-pl.png" alt="Czerwony krzyżyk z przyczyną błędu" title="Czerwony krzyżyk z przyczyną błędu" loading="lazy"></div></div></div><div class="it"><b>„Powrót do” i numer</b><p>Nowa wersja nie uruchomiła się poprawnie. Panel sam wrócił do starej i działa jak wcześniej.</p><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../img/update_back-pl.png" alt="Panel wrócił do starej wersji" title="Panel wrócił do starej wersji" loading="lazy"></div></div></div></div></div>
+<div class="sec" id="troubleshooting"><div class="sh"><b>Gdy coś nie działa</b></div><div class="list"><div class="it" id="connection"><b>Utracono połączenie</b><p>Jeśli telefon pokazuje „Utracono połączenie” albo czas stoi w miejscu, nie łączy się z panelami. Sprawdź, czy jest w tej samej sieci Wi-Fi. Mecz na panelach trwa dalej.</p></div><div class="it" id="sound"><b>Brak dźwięku</b><p>Panele nie mają głośnika, dźwięk wychodzi z telefonu.</p><ul><li>W razie potrzeby połącz z telefonem głośnik Bluetooth.</li><li>Włącz dźwięk w sterowaniu i po załadowaniu dotknij raz strony.</li><li>Trzymaj sterowanie otwarte na wierzchu. Zablokowany telefon milczy: przed meczem ustaw blokadę ekranu na najdłuższy czas lub ją wyłącz.</li></ul></div><div class="it" id="pairing"><b>Telefon się nie paruje</b><p><b>Kod QR nie jest rozpoznawany:</b> z bliska niektóre aparaty źle czytają punkty świetlne. Trzymaj telefon w odległości od jednego do trzech metrów albo wpisz w przeglądarce cyfry spod kodu QR.</p><p><b>Kod jest odrzucany:</b> użyj kodu widocznego pod kodem QR panelu. Po kilku błędnych próbach wpisywanie jest na chwilę zablokowane; poczekaj, aż skończy się odliczanie na przycisku.</p></div></div></div>
+<div class="sec" id="faq"><div class="sh"><b>Częste pytania</b></div><div class="list"><div class="it" id="own-qr"><b>Dlaczego po aktualizacji panel pokazuje własny kod QR?</b><p>Jego wersja nie pasuje już do pozostałych. Zainstaluj nową wersję także na innych panelach, po kolei, jak opisano w <i>Instalacja nowej wersji</i>.</p></div><div class="it" id="power"><b>Co się dzieje, gdy panel traci zasilanie?</b><p>Pozostałe działają dalej. Może to potrwać około pół minuty. Jeśli mecz był wstrzymany, zamiast meczu może pojawić się kod QR: zeskanuj go raz i mecz wróci.</p></div><div class="it"><b>A jeśli przy włączaniu router nie jest jeszcze gotowy?</b><p>Jeśli skonfigurowany już panel nie znajdzie swojej sieci, znów otwiera hotspot. Dopóki żaden telefon nie jest z nim połączony, sam ponawia próbę co 5 minut.</p></div><div class="it"><b>A jeśli panel w ogóle się nie uruchamia?</b><p>Wtedy trzeba go ponownie zaprogramować przez gniazdo USB. Skontaktuj się z nami.</p></div><div class="it"><b>Kto może obsługiwać?</b><p>Każdy w tej samej sieci Wi-Fi może patrzeć, ale obsługiwać może tylko ten, kto miał kod. Dzięki temu widzowie nie ruszają przycisków, lecz to nie jest pełna ochrona: korzystaj z zaufanej sieci lub własnego hotspotu.</p></div><div class="it"><b>Czy w hali potrzebny jest internet?</b><p>Nie. Podczas gry wszystko działa na panelach, bez serwera i chmury. Wi-Fi potrzebuje internetu tylko do pobrania nowej wersji.</p></div><div class="it"><b>Ile telefonów może obsługiwać naraz?</b><p>Do trzech. Dzielą się pracą, na przykład 24 sekundy, zegar i wynik. Jeden tablet może też robić wszystko sam.</p></div><div class="it"><b>Jakie sporty?</b><p><button type="button" class="note-t" aria-describedby="note-25">Koszykówka według przepisów FIBA <i aria-hidden="true">ⓘ</i></button><span class="note-tip" id="note-25" popover>GAMiq stosuje przepisy FIBA tak dalece, jak potrafi. FIBA nie testowała GAMiq ani go oficjalnie nie akredytowała.</span>, <button type="button" class="note-t" aria-describedby="note-26">judo według przepisów IJF i DJB <i aria-hidden="true">ⓘ</i></button><span class="note-tip" id="note-26" popover>GAMiq stosuje przepisy IJF i DJB tak dalece, jak potrafi. Żadna z federacji nie testowała GAMiq ani go oficjalnie nie akredytowała.</span>, trening obwodowy, stoper i timer interwałowy. Kolejne są planowane i trafią na panele z nową wersją.</p></div><div class="it"><b>Kilka boisk naraz?</b><p>Tak. W tej samej sieci może działać kilka systemów, na przykład po jednym na boisko. Nadaj każdemu nazwę w sterowaniu.</p></div><div class="it"><b>W jakim języku mówi GAMiq?</b><p>Wybierasz go w sterowaniu pod <i>Język</i>; obowiązuje dla sterowania i dla napisów na panelach.</p></div><div class="it"><b>Ile to kosztuje?</b><p>To zależy od potrzeb: zestaw do złożenia, gotowe urządzenia albo coś pomiędzy. <a href="https://smengerl.github.io/gamiq-site/pl/#kontakt">Napisz do nas</a>, a ustalimy to razem.</p></div></div></div>
+<script>
+// An explanation at a term (.note-t, its text in the popover aria-describedby names): a click or tap opens it, a mouse also by
+// hovering; a click elsewhere or Esc closes it. Without popover support the text simply stands in line.
+(function () {
+  document.querySelectorAll(".note-t").forEach(function (b) {
+    var tip = document.getElementById(b.getAttribute("aria-describedby")), timer;
+    if (!tip.showPopover) return;
+    function show() {
+      clearTimeout(timer);
+      if (!tip.matches(":popover-open")) tip.showPopover();
+      var r = b.getBoundingClientRect(), width = document.documentElement.clientWidth;
+      tip.style.top = r.bottom + scrollY + 4 + "px";
+      tip.style.left = Math.max(8, Math.min(r.left, width - tip.offsetWidth - 8)) + scrollX + "px";
+    }
+    function leave(e) {
+      if (e.pointerType === "mouse") timer = setTimeout(function () { if (tip.matches(":popover-open")) tip.hidePopover(); }, 200);
+    }
+    b.addEventListener("click", show);
+    b.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") show(); });
+    b.addEventListener("pointerleave", leave);
+    tip.addEventListener("pointerenter", function () { clearTimeout(timer); });
+    tip.addEventListener("pointerleave", leave);
+  });
+})();
+</script>
+</main></div>
+</body>
+</html>

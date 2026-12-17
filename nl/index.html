@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Handleiding GAMiq</title>
+<style>
+:root {
+  --bg: #000000; --surface: #141414; --raised: #0e0e0e; --line: #5a3d12;   
+  --panel: #0a0a0a; --panel-line: #2a1c08; --rule: 3px; --dot: #1c1c1c;   
+  --text: #ffffff; --muted: #d0d0d0; --accent: #ff9a1a; --on-accent: #000000;
+  --danger: #ff6b6b;
+  --guide: #b48cff; --on-guide: #000000;   
+  --shadow: #5c5c5c; --shadow-size: 4px;   
+  --unit: #ff4d4d;   
+  --font-ui: system-ui, sans-serif;   
+  --font-num: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --num-slant: normal;
+  --radius: 6px; --stroke: 2px; --label-case: uppercase;
+  --glow: 0 0 22px #ffffff55, 0 0 3px #fff; --glow-accent: 0 0 26px #ff9a1a55; --glow-label: 0 0 12px #ff9a1a88;   
+  
+  --status-size: var(--fs-18); --status-weight: 700; --status-tracking: 0.2em; --status-color: var(--accent); --status-font: var(--font-num);
+  
+  --fs-12: 12px; --fs-13: 13px; --fs-14: 14px; --fs-15: 15px; --fs-16: 16px; --fs-18: 18px; --fs-24: 24px; --fs-28: 28px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px;
+  --touch: 44px; --btn: 80px;
+  
+  --bubble-shadow: drop-shadow(var(--shadow-size) var(--shadow-size) 0 var(--shadow));
+}
+html{touch-action:pan-x pan-y}
+body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1px,transparent 1.5px) 0 0/8px 8px}
+.pg{box-sizing:border-box;min-height:100vh;color:var(--text);font:var(--fs-16)/1.6 var(--font-ui)}
+.pg{--ok:#7cff6b}   /* this page's own "checked" green (what was checked); the phone page has none */
+.pg *{box-sizing:border-box}
+.pg .in{max-width:46em;margin:0 auto;padding:var(--sp-4) var(--sp-4) 40px;display:flex;flex-direction:column;gap:var(--sp-4)}
+.pg a{color:var(--accent)}
+.pg code{font-size:var(--fs-13);background:var(--bg);padding:1px 5px;border-radius:var(--radius)}
+.pg h1{margin:var(--sp-4) 0 0;font:800 var(--fs-28)/1.15 var(--font-num)}
+.pg .lead{color:var(--muted);font-size:var(--fs-18)}
+.pg .bub{background:var(--panel);border:var(--stroke) solid var(--panel-line);border-top:var(--rule) solid var(--accent);border-radius:var(--radius);overflow:hidden}
+.pg .ttl{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) var(--sp-4);border-bottom:var(--stroke) solid var(--panel-line)}
+.pg .ttl b{flex:1;font-size:var(--fs-18)}
+.pg .ttl .n{font-size:var(--fs-13);color:var(--muted)}
+.pg .back{display:flex;align-items:center;justify-content:center;width:var(--touch);height:var(--touch);margin:-8px 0 -8px -12px;color:var(--text);text-decoration:none;font-size:var(--fs-24)}
+.pg .meta{padding:var(--sp-3) var(--sp-4);font-size:var(--fs-15);color:var(--muted)}
+.pg .meta+.meta{padding-top:0}
+/* the text of a guide box: one padding, one size and colour for paragraphs, lists and steps */
+.pg .body{padding:var(--sp-4);font-size:var(--fs-15);color:var(--muted)}
+.pg .body>*+*,.pg .it>*+*{margin-top:var(--sp-3)}
+.pg ul,.pg ol{margin:0;padding-left:var(--sp-4)}
+.pg ul{list-style:none;padding:0}
+.pg ul li{position:relative;padding-left:var(--sp-4);margin-bottom:var(--sp-1)}
+.pg ul li:before{content:"\2714";position:absolute;left:0;color:var(--accent);font-size:var(--fs-12)}
+.pg ol li::marker{color:var(--accent);font-weight:700}
+.pg .pics{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--sp-3)}
+.pg .gq{position:relative;width:192px;max-width:45%;aspect-ratio:1}
+.pg .gq svg{position:absolute;inset:0;width:100%;height:100%;fill:var(--raised);stroke:var(--muted);stroke-width:1.25;stroke-linejoin:round}
+.pg .gq img{position:absolute;left:6.5%;top:6.5%;width:87%;height:87%}
+.pg .sec{display:flex;flex-direction:column;gap:var(--sp-3);margin-top:var(--sp-4)}
+.pg .sh{display:flex;align-items:center;gap:var(--sp-3)}
+.pg .sh b{flex:1;font:800 var(--fs-24)/1.2 var(--font-num)}
+.pg .sh .n{font-size:var(--fs-13);color:var(--muted)}
+.pg .list{display:flex;flex-direction:column;gap:var(--sp-2)}
+.pg .it{padding:var(--sp-3) var(--sp-4);background:var(--surface);border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-15);color:var(--muted);overflow-wrap:anywhere}
+.pg .it>b:first-child{display:block;margin-bottom:2px;color:var(--text);font-size:var(--fs-16)}
+.pg .chip{display:inline-block;padding:0 var(--sp-2);border:var(--stroke) solid var(--accent);border-radius:var(--radius);font-size:var(--fs-12);font-weight:600;color:var(--accent)}
+/* the timeline of the contents page: the dot says what a version is (MAJOR large and filled, minor hollow, bugfix small and filled); --d is its size. The newest one glows. */
+.pg .tlx{position:relative;padding:var(--sp-2) 0}
+.pg .tlx:before{content:"";position:absolute;left:27px;top:30px;bottom:34px;width:var(--stroke);background:var(--line)}
+.pg .row{position:relative;display:flex;align-items:center;gap:var(--sp-3);min-height:64px;padding:var(--sp-3) var(--sp-4) var(--sp-3) 52px;color:var(--text);text-decoration:none}
+.pg .row{--d:13px}
+.pg .row.major{--d:17px}
+.pg .row.patch{--d:7px}
+.pg .row:before{content:"";box-sizing:border-box;position:absolute;left:calc(28px - var(--d)/2);top:calc(27px - var(--d)/2);width:var(--d);height:var(--d);border-radius:50%;background:var(--panel);border:var(--stroke) solid var(--accent)}
+.pg .row.major:before,.pg .row.patch:before{background:var(--accent)}
+.pg .row.now:before{box-shadow:var(--glow-accent),0 0 0 4px color-mix(in srgb,var(--accent) 30%,transparent)}
+.pg .row+.row:after{content:"";position:absolute;left:52px;right:var(--sp-4);top:0;border-top:var(--stroke) solid var(--panel-line)}
+.pg .tx{flex:1;min-width:0}
+.pg .tx b{display:flex;align-items:center;gap:var(--sp-2);font-size:var(--fs-16)}
+.pg .tx .date{margin-left:auto;font-weight:400;font-size:var(--fs-13);color:var(--muted)}   /* the release date, right on the line of the version */
+.pg .tx small{display:block;font-size:var(--fs-13);line-height:1.4;color:var(--muted)}
+.pg .op{flex:none;color:var(--muted)}
+.pg .foot{margin:var(--sp-4) 0 0;padding-top:var(--sp-4);border-top:var(--stroke) solid var(--line);font-size:var(--fs-14);color:var(--muted)}
+.pg .tl{position:relative;display:flex;flex-direction:column;gap:var(--sp-2);padding-left:28px}
+.pg .tl:before{content:"";position:absolute;left:5px;top:12px;bottom:12px;width:var(--stroke);background:var(--line)}
+.pg .c{position:relative;display:flex;align-items:flex-start;gap:var(--sp-3);padding:var(--sp-3);background:var(--surface);border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-14);overflow-wrap:anywhere}
+.pg .c:before{content:"";position:absolute;left:-28px;top:16px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:var(--stroke) solid var(--accent)}
+.pg .ty{flex:none;width:76px;padding:0 var(--sp-2);text-align:center;border:var(--stroke) solid var(--line);border-radius:var(--radius);font-size:var(--fs-12);color:var(--muted)}
+.pg .ty.fix{border-color:var(--danger);color:var(--danger)}
+.pg p{margin:0}
+.pg [id]{scroll-margin-top:80px}   /* a jump to an anchor lands below the title bar */
+/* the start page: wider, the manual and the release notes as tiles side by side, the written offer as a third one below */
+.pg .in.home{max-width:1120px;padding-top:var(--sp-4)}
+.pg .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:var(--sp-4)}
+.pg .tile{display:flex;flex-direction:column;gap:var(--sp-3);padding:24px;color:var(--muted);font-size:var(--fs-15);text-decoration:none;overflow-wrap:anywhere}
+.pg .tile b,.pg .tile h2{margin:0;color:var(--text);font-size:var(--fs-18);font-weight:700}
+.pg .tile em{margin-top:auto;color:var(--accent);font-style:normal;font-weight:700}
+.pg a.tile:hover{border-color:var(--accent)}
+.pg .tile.wide{grid-column:1/-1}
+@media(max-width:480px){.pg [id]{scroll-margin-top:104px}}   /* the title bar has two rows there */
+/* the page of one release: the text beside a column with version, checks and the releases it works with; on a phone the column follows the text */
+.pg .in.rel{max-width:1120px;padding-top:40px;gap:40px}
+.pg .cols{display:grid;grid-template-columns:260px minmax(0,1fr);gap:48px;align-items:start}
+.pg .cols article{grid-column:2;grid-row:1;display:flex;flex-direction:column;gap:var(--sp-4)}
+.pg .cols aside{grid-column:1;grid-row:1;display:flex;flex-direction:column;gap:var(--sp-3)}
+.pg article h1{margin:0;font-size:clamp(28px,4.2vw,48px);line-height:1.12;overflow-wrap:anywhere}
+.pg .eyebrow{color:var(--accent);font-size:var(--fs-13);font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.pg .only{display:none}
+.pg .big{font:800 56px/1 var(--font-num);color:var(--accent)}
+.pg .date{color:var(--muted);font-size:var(--fs-18)}
+.pg .card{padding:24px;background:var(--panel);border:var(--stroke) solid var(--panel-line);border-top:var(--rule) solid var(--accent);border-radius:var(--radius);overflow-wrap:anywhere}
+.pg .card h2{margin:0 0 var(--sp-4);font:800 var(--fs-28)/1.2 var(--font-num)}
+.pg .tick li{padding-left:28px;margin-bottom:var(--sp-4);color:var(--muted);font-size:var(--fs-15)}
+.pg .tick li:last-child{margin-bottom:0}
+.pg .tick li:before{top:1px;font-size:var(--fs-15)}
+.pg .tick b{display:block;color:var(--text);font-size:var(--fs-16)}
+.pg ul.chips{display:flex;flex-wrap:wrap;gap:var(--sp-2)}
+.pg .chips li{margin:0;padding:4px 12px;border:var(--stroke) solid var(--ok);border-radius:99px;font-size:var(--fs-14)}
+.pg .chips li:before{content:"\2714";position:static;margin-right:6px;font-size:inherit;color:var(--ok)}
+/* the releases of the same MAJOR version, dots as on the contents page; the one shown is inverted */
+.pg ul.vtl{position:relative}
+.pg .vtl:before{content:"";position:absolute;left:8px;top:22px;bottom:22px;width:var(--stroke);background:var(--line)}
+.pg .vtl li{--d:13px;margin:0;padding:0}.pg .vtl li.major{--d:17px}.pg .vtl li.patch{--d:7px}
+.pg .vtl li:before{content:"";box-sizing:border-box;position:absolute;left:calc(9px - var(--d)/2);top:calc(22px - var(--d)/2);width:var(--d);height:var(--d);border-radius:50%;background:var(--panel);border:var(--stroke) solid var(--accent)}
+.pg .vtl li.major:before,.pg .vtl li.patch:before{background:var(--accent)}
+.pg .vtl li.now:before{box-shadow:var(--glow-accent),0 0 0 4px color-mix(in srgb,var(--accent) 30%,transparent)}
+.pg .vtl a{display:inline-flex;align-items:center;min-height:var(--touch);margin-left:24px;text-decoration:none;color:var(--text);font-size:var(--fs-15)}
+.pg .vtl b{padding:0 10px;border-radius:99px}
+.pg .vtl li.cur b{background:var(--accent);color:#000}
+.pg .pager{display:flex;justify-content:space-between;gap:var(--sp-4);padding-top:var(--sp-4);border-top:var(--stroke) solid var(--line);font-size:var(--fs-14)}
+.pg .pager a{display:flex;align-items:center;min-height:var(--touch);text-decoration:none}
+@media(max-width:700px){
+.pg .cols{grid-template-columns:minmax(0,1fr);gap:28px}
+.pg .cols article,.pg .cols aside{grid-column:1;grid-row:auto}
+.pg .only{display:block}.pg .wide{display:none}
+}
+.pg .note-t { font: inherit; color: inherit; text-align: left; background: none; border: 0; cursor: help; padding: var(--sp-2) 0; margin: calc(-1 * var(--sp-2)) 0; text-decoration: underline dotted; text-underline-offset: 4px; }
+.pg .note-t i { font-style: normal; color: var(--accent); }
+.pg .note-tip { position: absolute; inset: auto; margin: 0; max-width: min(20em, calc(100vw - 16px)); padding: var(--sp-3) var(--sp-4); background: var(--panel); color: var(--muted); border: var(--stroke) solid var(--panel-line); border-top: var(--rule) solid var(--accent); border-radius: var(--radius); font-size: var(--fs-15); font-weight: 400; line-height: 1.4; }
+</style>
+</head>
+<body>
+<div class="pg">
+<main class="in">
+<h1>Handleiding GAMiq</h1>
+<div class="lead"><p>Zo stel je GAMiq op, richt je het in en los je problemen op als iets niet werkt. De bediening tijdens een wedstrijd wordt uitgelegd door de <i>Uitleg</i> op je telefoon, direct naast de knoppen.</p></div>
+<div class="sec" id="what-you-need"><div class="sh"><b>Wat je nodig hebt</b></div><div class="bub"><div class="body"><ul><li>Een of meer GAMiq-panelen (hoogstens vijf per wedstrijd). Elk heeft stroom nodig: via USB of via de ingebouwde voeding.</li><li>Een wifinetwerk, bijvoorbeeld dat van de clubkantine, en het wachtwoord. De hotspot van een telefoon kan ook. Het moet een 2,4 GHz-netwerk zijn; dat biedt bijna elke router.</li><li>Een telefoon of tablet. Je hoeft geen app te installeren, de browser is genoeg.</li></ul></div></div></div>
+<div class="sec" id="first-start"><div class="sh"><b>Eén keer instellen</b></div><div class="bub"><div class="body"><p>Deze stappen doe je alleen de eerste keer, voor elk paneel.</p></div></div><div class="list"><div class="it"><b>1. Zet het paneel aan en verbind je telefoon</b><p>Het paneel maakt een eigen klein wifinetwerk, een hotspot. Het toont afwisselend de naam van de hotspot en een QR-code. Richt de camera van de telefoon op de QR-code, of kies de naam in de wifi-instellingen van de telefoon. Een wachtwoord is niet nodig.</p><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../official/4.10.1/img/hotspot_text-nl.png" alt="Het paneel toont de naam van zijn hotspot" title="Het paneel toont de naam van zijn hotspot" loading="lazy"></div><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../official/4.10.1/img/qr_hotspot-nl.png" alt="Het paneel toont de QR-code van zijn hotspot" title="Het paneel toont de QR-code van zijn hotspot" loading="lazy"></div></div></div><div class="it"><b>2. Kies je wifi</b><p>Op je telefoon opent een instelpagina. Tik op <i>Wifi instellen</i>, kies je wifi, voer het wachtwoord in en tik op <i>Opslaan</i>. Opent de pagina niet vanzelf, typ dan <b>192.168.4.1</b> in de browser.</p></div><div class="it"><b>3. Even wachten</b><p>Het paneel herstart en maakt verbinding. Een groen vinkje betekent dat het gelukt is. Verschijnt de hotspot weer, controleer dan het wachtwoord en doe stap 1 en 2 opnieuw.</p><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../official/4.10.1/img/connected-nl.png" alt="Groen vinkje: het paneel is verbonden met de wifi" title="Groen vinkje: het paneel is verbonden met de wifi" loading="lazy"></div></div></div></div></div>
+<div class="sec" id="every-start"><div class="sh"><b>Voor elke wedstrijd</b></div><div class="list"><div class="it"><b>1. Zet alle panelen aan</b><p>Na ongeveer tien seconden hebben ze elkaar gevonden. Er valt niets te kiezen of in te stellen.</p></div><div class="it"><b>2. Scan de QR-code</b><p>Verbind je telefoon met dezelfde wifi als de panelen. Scan daarna de QR-code op het paneel: de bediening opent en je telefoon kan bedienen.</p><p>Lukt scannen niet, typ dan de cijfers onder de QR-code in de browser (192.168.178.68 in het voorbeeld) en daarna de code van zes cijfers.</p><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../official/4.10.1/img/qr_master-nl.png" alt="QR-code, adres en code eronder (voorbeeldwaarden)" title="QR-code, adres en code eronder (voorbeeldwaarden)" loading="lazy"></div></div></div></div></div>
+<div class="sec" id="update"><div class="sh"><b>Een nieuwe versie installeren</b></div><div class="bub"><div class="body"><p>Nieuwe functies en nieuwe speltypes komen via wifi op je panelen. Je hebt geen kabel, gereedschap of monteur nodig.</p></div></div><div class="list"><div class="it"><b>De update starten</b><p>Open de bediening op je telefoon en tik op <i>Instellingen</i> (het tandwiel). Tik bij het paneel dat je wilt bijwerken op <i>Bijwerken</i>. De wifi moet internet hebben en er mag geen wedstrijd bezig zijn. Het paneel toont de voortgang.</p><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../official/4.10.1/img/update_load-nl.png" alt="De update loopt: de ring vult zich" title="De update loopt: de ring vult zich" loading="lazy"></div></div></div><div class="it"><b>Groen vinkje: klaar</b><p>Het paneel heeft de nieuwe versie.</p><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../official/4.10.1/img/update_done-nl.png" alt="Groen vinkje: de update is gelukt" title="Groen vinkje: de update is gelukt" loading="lazy"></div></div></div><div class="it"><b>Rood kruis: niet gelukt</b><p>Onder het kruis staat de reden. Het paneel werkt verder met de oude versie. Controleer de internetverbinding en probeer het opnieuw.</p><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../official/4.10.1/img/update_failed-nl.png" alt="Rood kruis met de reden van de fout" title="Rood kruis met de reden van de fout" loading="lazy"></div></div></div><div class="it"><b>‘Terug naar’ en een nummer</b><p>De nieuwe versie is niet goed gestart. Het paneel is zelf teruggegaan naar de oude en werkt zoals eerst.</p><div class="pics"><div class="gq"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g transform="rotate(0 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(90 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(180 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g><g transform="rotate(270 50 50)"><path d="M0 17.8V5.1A5.1 5.1 0 0 1 5.1 0H17.8V6.5H6.5V17.8Z"/><rect x="17.8" y="3.4" width="64.4" height="3.1"/></g></svg><img src="../official/4.10.1/img/update_back-nl.png" alt="Het paneel is teruggegaan naar de oude versie" title="Het paneel is teruggegaan naar de oude versie" loading="lazy"></div></div></div></div></div>
+<div class="sec" id="troubleshooting"><div class="sh"><b>Als iets niet werkt</b></div><div class="list"><div class="it" id="connection"><b>Verbinding verbroken</b><p>Toont je telefoon ‘Verbinding verbroken’ of blijft de tijd stilstaan, dan bereikt hij de panelen niet. Controleer of hij op dezelfde wifi zit. De wedstrijd op de panelen loopt door.</p></div><div class="it" id="sound"><b>Geen geluid</b><p>De panelen hebben geen luidspreker, het geluid komt uit je telefoon.</p><ul><li>Koppel zo nodig een Bluetooth-luidspreker aan de telefoon.</li><li>Zet het geluid aan in de bediening en tik na het laden één keer op de pagina.</li><li>Houd de bediening op de voorgrond open. Een vergrendelde telefoon blijft stil: zet voor de wedstrijd de schermvergrendeling op de langste tijd of uit.</li></ul></div><div class="it" id="pairing"><b>De telefoon koppelt niet</b><p><b>De QR-code wordt niet herkend:</b> van dichtbij lezen sommige camera’s de lichtpunten slecht. Houd de telefoon op een tot drie meter afstand, of typ de cijfers onder de QR-code in de browser.</p><p><b>De code wordt geweigerd:</b> gebruik de code die onder de QR-code van het paneel staat. Na meerdere foute pogingen is invoeren even geblokkeerd; wacht tot de teller op de knop klaar is.</p></div></div></div>
+<div class="sec" id="faq"><div class="sh"><b>Veelgestelde vragen</b></div><div class="list"><div class="it" id="own-qr"><b>Waarom toont een paneel na een update een eigen QR-code?</b><p>De versie past niet meer bij de andere. Installeer de nieuwe versie ook op de andere panelen, een voor een, zoals beschreven bij <i>Een nieuwe versie installeren</i>.</p></div><div class="it" id="power"><b>Wat gebeurt er als een paneel geen stroom meer heeft?</b><p>De andere gaan door. Dat kan ongeveer een halve minuut duren. Was de wedstrijd gepauzeerd, dan zie je misschien een QR-code in plaats van de wedstrijd: scan die een keer en de wedstrijd is terug.</p></div><div class="it"><b>En als de router bij het aanzetten nog niet klaar is?</b><p>Vindt een al ingesteld paneel zijn wifi niet, dan opent het zijn hotspot weer. Zolang er geen telefoon op zit, probeert het elke 5 minuten zelf opnieuw.</p></div><div class="it"><b>En als een paneel helemaal niet meer start?</b><p>Dan moet het via de USB-aansluiting opnieuw worden geprogrammeerd. Neem contact met ons op.</p></div><div class="it"><b>Wie kan bedienen?</b><p>Iedereen op dezelfde wifi kan meekijken, maar alleen wie de code had, kan bedienen. Zo blijven toeschouwers van de knoppen af, maar volledige beveiliging is het niet: gebruik een vertrouwde wifi of een eigen hotspot.</p></div><div class="it"><b>Is er internet in de hal nodig?</b><p>Nee. Tijdens het spel draait alles op de panelen, zonder server en zonder cloud. Je wifi heeft alleen internet nodig om een nieuwe versie te laden.</p></div><div class="it"><b>Hoeveel telefoons kunnen tegelijk bedienen?</b><p>Tot drie. Ze verdelen het werk, bijvoorbeeld schotklok, klok en stand. Een tablet kan ook alles alleen.</p></div><div class="it"><b>Welke sporten?</b><p><button type="button" class="note-t" aria-describedby="note-23">Basketbal volgens de FIBA-regels <i aria-hidden="true">ⓘ</i></button><span class="note-tip" id="note-23" popover>GAMiq volgt de FIBA-regels zo goed als het kan. FIBA heeft GAMiq niet getest en niet officieel geaccrediteerd.</span>, <button type="button" class="note-t" aria-describedby="note-24">judo volgens de regels van IJF en DJB <i aria-hidden="true">ⓘ</i></button><span class="note-tip" id="note-24" popover>GAMiq volgt de regels van IJF en DJB zo goed als het kan. Geen van beide bonden heeft GAMiq getest of officieel geaccrediteerd.</span>, circuittraining, stopwatch en intervaltimer. Meer is gepland en komt met een nieuwe versie op je panelen.</p></div><div class="it"><b>Meer velden tegelijk?</b><p>Ja. Op dezelfde wifi kunnen meerdere systemen draaien, bijvoorbeeld een per veld. Geef elk in de bediening een eigen naam.</p></div><div class="it"><b>Welke taal spreekt GAMiq?</b><p>Die kies je in de bediening onder <i>Taal</i>; ze geldt voor de bediening en voor de teksten op de panelen.</p></div><div class="it"><b>Wat kost het?</b><p>Dat hangt af van wat je nodig hebt: een bouwpakket, kant-en-klare apparaten of iets ertussenin. <a href="https://smengerl.github.io/gamiq-site/nl/#kontakt">Schrijf ons</a>, dan kijken we samen.</p></div></div></div>
+<script>
+// An explanation at a term (.note-t, its text in the popover aria-describedby names): a click or tap opens it, a mouse also by
+// hovering; a click elsewhere or Esc closes it. Without popover support the text simply stands in line.
+(function () {
+  document.querySelectorAll(".note-t").forEach(function (b) {
+    var tip = document.getElementById(b.getAttribute("aria-describedby")), timer;
+    if (!tip.showPopover) return;
+    function show() {
+      clearTimeout(timer);
+      if (!tip.matches(":popover-open")) tip.showPopover();
+      var r = b.getBoundingClientRect(), width = document.documentElement.clientWidth;
+      tip.style.top = r.bottom + scrollY + 4 + "px";
+      tip.style.left = Math.max(8, Math.min(r.left, width - tip.offsetWidth - 8)) + scrollX + "px";
+    }
+    function leave(e) {
+      if (e.pointerType === "mouse") timer = setTimeout(function () { if (tip.matches(":popover-open")) tip.hidePopover(); }, 200);
+    }
+    b.addEventListener("click", show);
+    b.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") show(); });
+    b.addEventListener("pointerleave", leave);
+    tip.addEventListener("pointerenter", function () { clearTimeout(timer); });
+    tip.addEventListener("pointerleave", leave);
+  });
+})();
+</script>
+</main></div>
+</body>
+</html>
