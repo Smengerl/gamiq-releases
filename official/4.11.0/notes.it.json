@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "version": "4.11.0",
+ "date": "2026-12-18",
+ "lang": "it",
+ "major": 4,
+ "summary": [
+  "GAMiq mostra il manuale e le novità sul sito web di GAMiq, nella vostra lingua"
+ ],
+ "intro": [
+  [
+   "GAMiq mostra il manuale e le novità sul sito web di GAMiq, nella vostra lingua. Funziona con tutti i pannelli della versione 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Migliorato",
+   "items": [
+    {
+     "title": "Manuale e novità",
+     "text": [
+      "I collegamenti nella pagina sul telefono e nell’avviso di aggiornamento aprono ora il manuale e le novità sul sito web di GAMiq, nella lingua del pannello."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Buono a sapersi",
+   "items": [
+    {
+     "title": "Aggiornate tutti i pannelli",
+     "text": [
+      "I collegamenti funzionano su un pannello solo dopo il suo aggiornamento."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

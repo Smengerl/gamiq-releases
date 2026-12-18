@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "version": "4.11.0",
+ "date": "2026-12-18",
+ "lang": "nl",
+ "major": 4,
+ "summary": [
+  "GAMiq toont de handleiding en het nieuws op de GAMiq-website, in uw taal"
+ ],
+ "intro": [
+  [
+   "GAMiq toont de handleiding en het nieuws op de GAMiq-website, in uw taal. Werkt met alle panelen van versie 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Verbeterd",
+   "items": [
+    {
+     "title": "Handleiding en nieuws",
+     "text": [
+      "De links op de telefoonpagina en in de updatemelding openen nu de handleiding en het nieuws op de GAMiq-website, in de taal van het paneel."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Goed om te weten",
+   "items": [
+    {
+     "title": "Werk alle panelen bij",
+     "text": [
+      "De links werken op een paneel pas nadat dat paneel is bijgewerkt."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

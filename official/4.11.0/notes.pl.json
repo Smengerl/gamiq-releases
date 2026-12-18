@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "version": "4.11.0",
+ "date": "2026-12-18",
+ "lang": "pl",
+ "major": 4,
+ "summary": [
+  "GAMiq pokazuje instrukcję i nowości na stronie internetowej GAMiq, w Państwa języku"
+ ],
+ "intro": [
+  [
+   "GAMiq pokazuje instrukcję i nowości na stronie internetowej GAMiq, w Państwa języku. Działa ze wszystkimi panelami w wersji 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Ulepszenia",
+   "items": [
+    {
+     "title": "Instrukcja i nowości",
+     "text": [
+      "Odnośniki na stronie na telefonie i w informacji o aktualizacji otwierają teraz instrukcję i nowości na stronie internetowej GAMiq, w języku panelu."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Warto wiedzieć",
+   "items": [
+    {
+     "title": "Zaktualizuj wszystkie panele",
+     "text": [
+      "Odnośniki działają na panelu dopiero po jego aktualizacji."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

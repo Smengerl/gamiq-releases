@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "version": "4.11.0",
+ "date": "2026-12-18",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "GAMiq shows its manual and release notes on the GAMiq website, in your language"
+ ],
+ "intro": [
+  [
+   "GAMiq shows its manual and release notes on the GAMiq website, in your language. Works with all version 4 units."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Manual and release notes",
+     "text": [
+      "The links on the phone page and in the update notice now open the manual and the release notes on the GAMiq website, in the language of the display."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Update all displays",
+     "text": [
+      "The links work on a display only after that display has been updated."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

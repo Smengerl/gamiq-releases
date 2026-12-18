@@ -1,15 +1,14 @@
 {
  "format": 1,
  "channel": "official",
- "version": "4.10.1",
+ "version": "4.11.0",
  "images": [
   {
    "hw": "mps3-64",
-   "url": "https://smengerl.github.io/gamiq-releases/official/4.10.1/gamiq-mps3-64-4.10.1.bin",
-   "size": 2488864,
-   "sha256": "cf6c3f7545ade0b96ef911d1c896c9d535176c3853cec0a08f748274373ac80b",
+   "url": "https://smengerl.github.io/gamiq-releases/official/4.11.0/gamiq-mps3-64-4.11.0.bin",
+   "size": 2491008,
+   "sha256": "29022c98a4e2d90feff0d33de349f2fcb28874e292adc6623a924047ef4524df",
    "min_version": "2.0.0-0"
   }
- ],
- "notes_url": "https://smengerl.github.io/gamiq-releases/official/4.10.1/notes.html"
+ ]
 }

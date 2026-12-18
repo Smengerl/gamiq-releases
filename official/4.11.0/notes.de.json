@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "version": "4.11.0",
+ "date": "2026-12-18",
+ "lang": "de",
+ "major": 4,
+ "summary": [
+  "GAMiq zeigt Anleitung und Neuerungen jetzt auf der GAMiq-Webseite, in Ihrer Sprache"
+ ],
+ "intro": [
+  [
+   "GAMiq zeigt Anleitung und Neuerungen jetzt auf der GAMiq-Webseite, in Ihrer Sprache. Funktioniert mit allen Anzeigen der Version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Anleitung und Neuerungen",
+     "text": [
+      "Die Verweise in der Seite am Handy und im Update-Hinweis öffnen Anleitung und Neuerungen jetzt auf der GAMiq-Webseite, in der Sprache der Anzeige."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Alle Anzeigen aktualisieren",
+     "text": [
+      "Die Verweise funktionieren auf einer Anzeige erst, wenn diese aktualisiert ist."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

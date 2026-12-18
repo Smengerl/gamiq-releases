@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "version": "4.11.0",
+ "date": "2026-12-18",
+ "lang": "fr",
+ "major": 4,
+ "summary": [
+  "GAMiq affiche son manuel et ses nouveautés sur le site web de GAMiq, dans votre langue"
+ ],
+ "intro": [
+  [
+   "GAMiq affiche son manuel et ses nouveautés sur le site web de GAMiq, dans votre langue. Compatible avec tous les écrans de la version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Amélioré",
+   "items": [
+    {
+     "title": "Manuel et nouveautés",
+     "text": [
+      "Les liens de la page sur le téléphone et de l’avis de mise à jour ouvrent désormais le manuel et les nouveautés sur le site web de GAMiq, dans la langue de l’écran."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Bon à savoir",
+   "items": [
+    {
+     "title": "Mettez tous les écrans à jour",
+     "text": [
+      "Les liens ne fonctionnent sur un écran qu’après sa mise à jour."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}
