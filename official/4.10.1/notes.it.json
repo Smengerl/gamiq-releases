@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "version": "4.10.1",
+ "date": "2026-12-16",
+ "lang": "it",
+ "major": 4,
+ "summary": [
+  "GAMiq ora parla sette lingue"
+ ],
+ "intro": [
+  [
+   "GAMiq ora parla sette lingue. Funziona con tutti i pannelli della versione 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nuovo",
+   "items": [
+    {
+     "title": "Cinque nuove lingue",
+     "text": [
+      "Pannelli, pagina sul telefono e manuale sono ora disponibili anche in francese, spagnolo, italiano, olandese e polacco."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Migliorato",
+   "items": [
+    {
+     "title": "Menu delle lingue",
+     "text": [
+      "Nelle impostazioni sul telefono, un piccolo pulsante con la sigla della lingua apre l’elenco di tutte le lingue."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Buono a sapersi",
+   "items": [
+    {
+     "title": "Aggiornamento",
+     "text": [
+      "I pannelli della versione 4 si aggiornano via Wi-Fi e conservano impostazioni, calibrazione e abbinamento."
+     ]
+    },
+    {
+     "title": "Aggiornate tutti i pannelli",
+     "text": [
+      "Una nuova lingua compare su un pannello solo dopo il suo aggiornamento."
+     ]
+    },
+    {
+     "title": "Riavvio raro",
+     "text": [
+      "In prove lunghe un pannello si è talvolta riavviato una volta per poca alimentazione."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

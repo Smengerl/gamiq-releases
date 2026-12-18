@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "version": "2.0.0",
+ "date": "2026-11-09",
+ "lang": "de",
+ "major": 2,
+ "summary": [
+  "Update über WLAN, Ihr Vereinslogo auf der Anzeige und eine neue Seite am Handy"
+ ],
+ "intro": [
+  [
+   "Update über WLAN, Ihr Vereinslogo auf der Anzeige und eine neue Seite am Handy. Bitte aktualisieren Sie alle Anzeigen."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Update über WLAN",
+     "text": [
+      "Aktualisieren Sie in den Einstellungen eine Anzeige nach der anderen. Schlägt es fehl, kehrt die Anzeige zur alten Version zurück."
+     ]
+    },
+    {
+     "title": "Vereinslogo",
+     "text": [
+      "Läuft kein Spiel, zeigt die Anzeige Ihr Logo."
+     ]
+    },
+    {
+     "title": "Seite am Handy",
+     "text": [
+      "Neu gestaltet, mit den Anzeigen oben, einem Einstellungsmenü und einer Sprachwahl für alle Anzeigen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Behoben",
+   "items": [
+    {
+     "title": "Ausschalten",
+     "text": [
+      "Eine ausgeschaltete Wurfuhr zeigt keine Zeit mehr an."
+     ]
+    },
+    {
+     "title": "Bild auf dem Kopf",
+     "text": [
+      "Das Bild bleibt nach einem Update nicht mehr auf dem Kopf."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Anzeigen der Version 1",
+     "text": [
+      "Sie spielen nicht mit Version 2 zusammen. Sie werden einmalig per USB-Kabel umgestellt."
+     ]
+    },
+    {
+     "title": "Namen der Anzeigen ändern sich",
+     "text": [
+      "Der Netzwerkname einer Anzeige ändert sich mit dieser Version einmalig."
+     ]
+    },
+    {
+     "title": "Leichtes Flackern",
+     "text": [
+      "Während ein Update lädt, kann die Anzeige etwas flackern."
+     ]
+    },
+    {
+     "title": "QR-Code",
+     "text": [
+      "Der Code auf der Anzeige lässt sich nicht immer beim ersten Versuch scannen. Gehen Sie näher heran oder versuchen Sie es erneut."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

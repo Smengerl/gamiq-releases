@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "version": "4.6.0",
+ "date": "2026-12-07",
+ "lang": "de",
+ "major": 4,
+ "summary": [
+  "Judo kommt als neue Sportart dazu, mit Kampfzeit, Haltezeit und Wertungen"
+ ],
+ "intro": [
+  [
+   "Judo kommt als neue Sportart dazu, mit Kampfzeit, Haltezeit und Wertungen. Bitte aktualisieren Sie alle Anzeigen."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Judo",
+     "text": [
+      "Kampf- und Haltezeit, automatische Wertungen für Haltegriffe, Strafen, Golden Score und Kampfrichterentscheid, verteilt auf Ihre Anzeigen."
+     ]
+    },
+    {
+     "title": "Farbabgleich",
+     "text": [
+      "Die Farben der Anzeigen lassen sich aufeinander abstimmen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Bildqualität",
+     "text": [
+      "Farben werden vor der Darstellung genauer berechnet."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Behoben",
+   "items": [
+    {
+     "title": "Judo-Anzeigen",
+     "text": [
+      "Die unterlegene Seite wird jetzt auch abgedunkelt, wenn keine Anzeige die Kampfzeit zeigt."
+     ]
+    },
+    {
+     "title": "Intervalluhr",
+     "text": [
+      "Die Pausenbilder zeigen jetzt eine einzelne Trinkflasche."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Update von 4.5 per Kabel",
+     "text": [
+      "Lassen Sie Anzeigen mit 4.5 per USB-Kabel aktualisieren. Über WLAN würden sie Farbeinstellungen und Vereinslogo verlieren."
+     ]
+    },
+    {
+     "title": "QR-Code",
+     "text": [
+      "Der Code auf der Anzeige lässt sich nicht immer beim ersten Versuch scannen. Gehen Sie näher heran oder versuchen Sie es erneut."
+     ]
+    },
+    {
+     "title": "Seltener Neustart",
+     "text": [
+      "In einem langen Test startete eine Anzeige einmal wegen zu wenig Strom neu. Das Spiel blieb erhalten."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware"
+ ]
+}

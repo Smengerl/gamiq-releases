@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "version": "2.3.0",
+ "date": "2026-11-12",
+ "lang": "en",
+ "major": 2,
+ "summary": [
+  "A new open licence, with no change to what you see on display and phone"
+ ],
+ "intro": [
+  [
+   "A new open licence, with no change to what you see on display and phone. Works with all units of version 2."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "New licence",
+     "text": [
+      "The software is now under the GNU General Public License, the print files and pictures under CC BY-SA 4.0."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Fixed",
+   "items": [
+    {
+     "title": "Automatic update",
+     "text": [
+      "A unit with a test build is no longer put back to the last official release."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Very old units",
+     "text": [
+      "Units on 2.1.1 and older are updated by USB cable and do not see new release notes."
+     ]
+    },
+    {
+     "title": "QR code",
+     "text": [
+      "The code on the display does not always scan at the first try. Move closer or try again."
+     ]
+    },
+    {
+     "title": "Source code",
+     "text": [
+      "The source code of a release is provided on request."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

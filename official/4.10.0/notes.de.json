@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "version": "4.10.0",
+ "date": "2026-12-16",
+ "lang": "de",
+ "major": 4,
+ "summary": [
+  "Eine Anleitung für den ersten Einsatz und Korrekturen an der Seite am Handy"
+ ],
+ "intro": [
+  [
+   "Eine Anleitung für den ersten Einsatz und Korrekturen an der Seite am Handy. Funktioniert mit allen Anzeigen der Version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Anleitung für Einsteiger",
+     "text": [
+      "Eine neue Anleitung erklärt die ersten Schritte mit Bildern und beantwortet Fragen in einem eigenen Abschnitt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Behoben",
+   "items": [
+    {
+     "title": "Einstellungen",
+     "text": [
+      "Wenn eine Änderung nicht klappt, bleibt die Meldung jetzt stehen, bis Sie etwas anderes tun."
+     ]
+    },
+    {
+     "title": "Schwaches WLAN",
+     "text": [
+      "Eine Ansicht, die nicht geladen hat, zeigt die Verbindung nicht mehr als verloren an. Sie wird von selbst neu geladen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Aktualisieren",
+     "text": [
+      "Anzeigen der Version 4 aktualisieren über WLAN und behalten Einstellungen, Farbabgleich und Koppelung."
+     ]
+    },
+    {
+     "title": "QR-Code",
+     "text": [
+      "Der Code auf der Anzeige lässt sich nicht immer beim ersten Versuch scannen. Gehen Sie näher heran oder versuchen Sie es erneut."
+     ]
+    },
+    {
+     "title": "Seltener Neustart",
+     "text": [
+      "In langen Tests startete eine Anzeige manchmal einmal wegen zu wenig Strom neu."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

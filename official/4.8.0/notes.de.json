@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "version": "4.8.0",
+ "date": "2026-12-12",
+ "lang": "de",
+ "major": 4,
+ "summary": [
+  "Die Anleitung ist überall dort, wo Sie hängen, nur einen Tipp entfernt, und die Seite am Handy ist leichter zu bedienen"
+ ],
+ "intro": [
+  [
+   "Die Anleitung ist überall dort, wo Sie hängen, nur einen Tipp entfernt, und die Seite am Handy ist leichter zu bedienen. Funktioniert mit allen Anzeigen der Version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Hilfe, wo Sie sie brauchen",
+     "text": [
+      "Koppeln, Verbindungsabbruch, fehlgeschlagenes Update, Sperrbildschirm und Einstellungen führen direkt zur passenden Stelle der Anleitung."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Menüs",
+     "text": [
+      "Spielart und Einstellungen der Anzeigen öffnen und bedienen sich jetzt gleich, und das Umbenennen lässt sich abbrechen."
+     ]
+    },
+    {
+     "title": "Versionsseiten",
+     "text": [
+      "Anleitung und Versionshinweise sehen aus wie die GAMiq-Website und sind leichter zu lesen."
+     ]
+    },
+    {
+     "title": "Einem anderen Spiel beitreten",
+     "text": [
+      "Eine einzelne Anzeige fragt jetzt erst nach, weil das Handy danach neu gekoppelt werden muss."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Behoben",
+   "items": [
+    {
+     "title": "Scrollen in Menüs",
+     "text": [
+      "Die Menüs für Spiele und Einstellungen springen nicht mehr zurück, sodass die Knöpfe unten erreichbar sind."
+     ]
+    },
+    {
+     "title": "Testbilder am USB-Strom",
+     "text": [
+      "Helle Testbilder lösen keinen Neustart mehr aus, wenn eine Anzeige nur über USB versorgt wird."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Aktualisieren",
+     "text": [
+      "Anzeigen mit 4.7 aktualisieren über WLAN und behalten Einstellungen, Farbabgleich und Koppelung."
+     ]
+    },
+    {
+     "title": "QR-Code",
+     "text": [
+      "Der Code auf der Anzeige lässt sich nicht immer beim ersten Versuch scannen. Gehen Sie näher heran oder versuchen Sie es erneut."
+     ]
+    },
+    {
+     "title": "Seltener Neustart",
+     "text": [
+      "In einem langen Test startete eine Anzeige einmal wegen zu wenig Strom neu."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

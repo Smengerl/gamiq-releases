@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "version": "3.0.0",
+ "date": "2026-11-13",
+ "lang": "de",
+ "major": 3,
+ "summary": [
+  "Eine zuverlässigere Verbindung zwischen den Anzeigen, bei gleicher Bedienung"
+ ],
+ "intro": [
+  [
+   "Eine zuverlässigere Verbindung zwischen den Anzeigen, bei gleicher Bedienung. Bitte aktualisieren Sie alle Anzeigen."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Verbindung zwischen den Anzeigen",
+     "text": [
+      "Die Anzeigen tauschen den Spielstand zuverlässiger aus und erholen sich, ohne sich neu zu verbinden."
+     ]
+    },
+    {
+     "title": "Später hinzukommen",
+     "text": [
+      "Eine später eingeschaltete Anzeige hat Sprache und Koppelcode sofort."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Alle Anzeigen aktualisieren",
+     "text": [
+      "Anzeigen der Version 2 und 3 spielen nicht zusammen. Beginnen Sie mit den folgenden Anzeigen, dann die führende."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware"
+ ]
+}

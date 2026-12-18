@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "version": "4.10.1",
+ "date": "2026-12-16",
+ "lang": "de",
+ "major": 4,
+ "summary": [
+  "GAMiq spricht jetzt sieben Sprachen"
+ ],
+ "intro": [
+  [
+   "GAMiq spricht jetzt sieben Sprachen. Funktioniert mit allen Anzeigen der Version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Fünf neue Sprachen",
+     "text": [
+      "Anzeigen, Seite am Handy und Anleitung gibt es jetzt auch auf Französisch, Spanisch, Italienisch, Niederländisch und Polnisch."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Sprachmenü",
+     "text": [
+      "In den Einstellungen am Handy öffnet ein kleiner Knopf mit dem Sprachkürzel die Liste aller Sprachen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Aktualisieren",
+     "text": [
+      "Anzeigen der Version 4 aktualisieren über WLAN und behalten Einstellungen, Farbabgleich und Koppelung."
+     ]
+    },
+    {
+     "title": "Alle Anzeigen aktualisieren",
+     "text": [
+      "Eine neue Sprache erscheint auf einer Anzeige erst, wenn diese aktualisiert ist."
+     ]
+    },
+    {
+     "title": "Seltener Neustart",
+     "text": [
+      "In langen Tests startete eine Anzeige manchmal einmal wegen zu wenig Strom neu."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "version": "1.0.0",
+ "date": "2026-11-03",
+ "lang": "en",
+ "major": 1,
+ "summary": [
+  "The first official release of the shot clock system"
+ ],
+ "intro": [
+  [
+   "The first official release of the shot clock system."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "Pairing",
+     "text": [
+      "Each unit shows a code and QR code, and only paired phones can operate it."
+     ]
+    },
+    {
+     "title": "Clock face",
+     "text": [
+      "Large digits, and a blinking ring while the clock is stopped."
+     ]
+    },
+    {
+     "title": "Correction key",
+     "text": [
+      "Add one second even after the time has run out by mistake."
+     ]
+    },
+    {
+     "title": "Reliable in the hall",
+     "text": [
+      "A unit carries on counting if the other one drops out."
+     ]
+    },
+    {
+     "title": "Set-up",
+     "text": [
+      "Set up in German or English, and change the WiFi without a cable to a computer."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Not FIBA approved",
+     "text": [
+      "No tenths of a second, no link to a game clock, one display side."
+     ]
+    },
+    {
+     "title": "Sound",
+     "text": [
+      "The units have no speaker. The signal comes from the phone, ideally through a Bluetooth speaker."
+     ]
+    },
+    {
+     "title": "Keep the phone awake",
+     "text": [
+      "A locked phone gives no signal. Set the screen timeout accordingly."
+     ]
+    },
+    {
+     "title": "Power cut",
+     "text": [
+      "If the leading unit loses power, the other takes over after about 23 seconds."
+     ]
+    },
+    {
+     "title": "Security",
+     "text": [
+      "Pairing keeps bystanders out, but does not protect against attackers on the same WiFi."
+     ]
+    },
+    {
+     "title": "No update over WiFi",
+     "text": [
+      "New software is installed by USB cable."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

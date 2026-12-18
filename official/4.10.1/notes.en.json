@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "version": "4.10.1",
+ "date": "2026-12-16",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "GAMiq now speaks seven languages"
+ ],
+ "intro": [
+  [
+   "GAMiq now speaks seven languages. Works with all version 4 units."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "Five new languages",
+     "text": [
+      "Displays, phone page and manual are now also available in French, Spanish, Italian, Dutch and Polish."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Language menu",
+     "text": [
+      "In the settings on your phone, a small button with the language code opens the list of all languages."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Updating",
+     "text": [
+      "Units on version 4 update over WiFi and keep their settings, calibration and pairing."
+     ]
+    },
+    {
+     "title": "Update all displays",
+     "text": [
+      "A new language appears on a display only after that display has been updated."
+     ]
+    },
+    {
+     "title": "Rare restart",
+     "text": [
+      "In long tests a unit sometimes restarted once because of low power."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

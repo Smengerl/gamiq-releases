@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "version": "4.10.1",
+ "date": "2026-12-16",
+ "lang": "nl",
+ "major": 4,
+ "summary": [
+  "GAMiq spreekt nu zeven talen"
+ ],
+ "intro": [
+  [
+   "GAMiq spreekt nu zeven talen. Werkt met alle panelen van versie 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nieuw",
+   "items": [
+    {
+     "title": "Vijf nieuwe talen",
+     "text": [
+      "Panelen, telefoonpagina en handleiding zijn er nu ook in het Frans, Spaans, Italiaans, Nederlands en Pools."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbeterd",
+   "items": [
+    {
+     "title": "Taalmenu",
+     "text": [
+      "In de instellingen op de telefoon opent een kleine knop met de taalcode de lijst met alle talen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Goed om te weten",
+   "items": [
+    {
+     "title": "Bijwerken",
+     "text": [
+      "Panelen met versie 4 werken bij via wifi en houden instellingen, kalibratie en koppeling."
+     ]
+    },
+    {
+     "title": "Werk alle panelen bij",
+     "text": [
+      "Een nieuwe taal verschijnt pas op een paneel nadat dat paneel is bijgewerkt."
+     ]
+    },
+    {
+     "title": "Zelden een herstart",
+     "text": [
+      "In lange tests herstartte een paneel soms één keer door te weinig stroom."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

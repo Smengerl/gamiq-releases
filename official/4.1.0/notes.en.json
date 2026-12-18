@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "version": "4.1.0",
+ "date": "2026-11-19",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "GAMiq is now a full basketball display: shot clock, game clock and score"
+ ],
+ "intro": [
+  [
+   "GAMiq is now a full basketball display: shot clock, game clock and score. Works with all units of version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "A job for every unit",
+     "text": [
+      "Each unit shows the shot clock, the game clock with period and possession arrow, or the score."
+     ]
+    },
+    {
+     "title": "Run the whole game from the phone",
+     "text": [
+      "Game clock with horn, periods, overtime and scores up to 999. Larger screens show everything side by side."
+     ]
+    },
+    {
+     "title": "New displays",
+     "text": [
+      "Own screens for game clock and score, with a flip effect when the score changes."
+     ]
+    },
+    {
+     "title": "Ready for more sports",
+     "text": [
+      "The system is prepared for further games."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Safe changes",
+     "text": [
+      "Jobs and sport can only be changed while no game is running, and the phone tells you why."
+     ]
+    },
+    {
+     "title": "Several phones",
+     "text": [
+      "The page loads step by step, so three phones do not slow the system down."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "New address of a unit",
+     "text": [
+      "A bookmark with the old name shotclock no longer works. Scan the QR code again."
+     ]
+    },
+    {
+     "title": "Number of phones",
+     "text": [
+      "The system is tested with up to three phones at once."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

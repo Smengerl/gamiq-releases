@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "version": "2.0.0",
+ "date": "2026-11-09",
+ "lang": "en",
+ "major": 2,
+ "summary": [
+  "Update over WiFi, your club logo on the display and a new phone page"
+ ],
+ "intro": [
+  [
+   "Update over WiFi, your club logo on the display and a new phone page. Please update all units."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "Update over WiFi",
+     "text": [
+      "Update one unit at a time from the settings. If it fails, the unit returns to the old version."
+     ]
+    },
+    {
+     "title": "Club logo",
+     "text": [
+      "While no game is running, the display shows your logo."
+     ]
+    },
+    {
+     "title": "Phone page",
+     "text": [
+      "New design with the units at the top, a settings menu and a language choice for all units."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Fixed",
+   "items": [
+    {
+     "title": "Switching off",
+     "text": [
+      "A switched-off shot clock no longer shows a time."
+     ]
+    },
+    {
+     "title": "Upside-down picture",
+     "text": [
+      "The picture no longer stays upside down after an update."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Version 1 units",
+     "text": [
+      "They do not play together with version 2. They are moved to it once by USB cable."
+     ]
+    },
+    {
+     "title": "Unit names change",
+     "text": [
+      "The unit's network name changes once with this version."
+     ]
+    },
+    {
+     "title": "Slight flicker",
+     "text": [
+      "The display may flicker a little while an update is downloading."
+     ]
+    },
+    {
+     "title": "QR code",
+     "text": [
+      "The code on the display does not always scan at the first try. Move closer or try again."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

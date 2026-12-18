@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "version": "4.4.0",
+ "date": "2026-11-29",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "A new, calmer look for the phone page, and a stopwatch that can sound at the end"
+ ],
+ "intro": [
+  [
+   "A new, calmer look for the phone page, and a stopwatch that can sound at the end. Please update all units."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "Stopwatch signal",
+     "text": [
+      "The stopwatch can sound when it reaches the total time."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "New look",
+     "text": [
+      "The phone page now matches the look of the display, with clear panels for every part of the game."
+     ]
+    },
+    {
+     "title": "Keys stay in place",
+     "text": [
+      "Buttons no longer move or touch each other, even on narrow screens."
+     ]
+    },
+    {
+     "title": "Game clock page",
+     "text": [
+      "One status line shows period and state, and all buttons are always visible."
+     ]
+    },
+    {
+     "title": "Stopwatch and intervals",
+     "text": [
+      "Clearer names, ready-made sports, a lead-in step and one common pause look."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Flicker during updates",
+     "text": [
+      "The display flickers while an update is downloading. This is harmless."
+     ]
+    },
+    {
+     "title": "QR code",
+     "text": [
+      "The code on the display does not always scan at the first try. Move closer or try again."
+     ]
+    },
+    {
+     "title": "USB port at the back",
+     "text": [
+      "The port on the back of the housing cannot be used for power or data."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "manual"
+ ]
+}

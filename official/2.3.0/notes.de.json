@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "version": "2.3.0",
+ "date": "2026-11-12",
+ "lang": "de",
+ "major": 2,
+ "summary": [
+  "Eine neue offene Lizenz, ohne Änderung an dem, was Sie auf Anzeige und Handy sehen"
+ ],
+ "intro": [
+  [
+   "Eine neue offene Lizenz, ohne Änderung an dem, was Sie auf Anzeige und Handy sehen. Funktioniert mit allen Anzeigen der Version 2."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Neue Lizenz",
+     "text": [
+      "Die Software steht jetzt unter der GNU General Public License, die Druckdateien und Bilder unter CC BY-SA 4.0."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Behoben",
+   "items": [
+    {
+     "title": "Automatisches Update",
+     "text": [
+      "Eine Anzeige mit Testversion wird nicht mehr auf die letzte offizielle Version zurückgesetzt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Sehr alte Anzeigen",
+     "text": [
+      "Anzeigen mit 2.1.1 und älter werden per USB-Kabel aktualisiert und sehen keine neuen Versionshinweise."
+     ]
+    },
+    {
+     "title": "QR-Code",
+     "text": [
+      "Der Code auf der Anzeige lässt sich nicht immer beim ersten Versuch scannen. Gehen Sie näher heran oder versuchen Sie es erneut."
+     ]
+    },
+    {
+     "title": "Quelltext",
+     "text": [
+      "Den Quelltext einer Version gibt es auf Anfrage."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

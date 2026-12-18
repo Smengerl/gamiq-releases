@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "version": "2.1.0",
+ "date": "2026-11-10",
+ "lang": "en",
+ "major": 2,
+ "summary": [
+  "Units can update themselves, and a guide on the phone shows how everything works"
+ ],
+ "intro": [
+  [
+   "Units can update themselves, and a guide on the phone shows how everything works."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "Automatic update",
+     "text": [
+      "If you switch it on, a unit installs a newer version when it is turned on. Starting a game stops the download."
+     ]
+    },
+    {
+     "title": "Guide on the phone",
+     "text": [
+      "Step-by-step hints for game, settings and update on the lock screen."
+     ]
+    },
+    {
+     "title": "Public release site",
+     "text": [
+      "Updates and release notes are one tap away."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Faster reaction",
+     "text": [
+      "Locking the controls and starting a game change the display at once."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Fixed",
+   "items": [
+    {
+     "title": "Turned picture",
+     "text": [
+      "Automatic rotation now turns the picture the right way."
+     ]
+    },
+    {
+     "title": "Messages",
+     "text": [
+      "A cancelled update shows no error, and a new name appears at once."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Restart during a match",
+     "text": [
+      "A unit waiting at Ready may update once more if the game is taken up late."
+     ]
+    },
+    {
+     "title": "Power cut during an update",
+     "text": [
+      "The unit returns to the old version and does not retry it automatically."
+     ]
+    },
+    {
+     "title": "QR code",
+     "text": [
+      "The code on the display does not always scan at the first try. Move closer or try again."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

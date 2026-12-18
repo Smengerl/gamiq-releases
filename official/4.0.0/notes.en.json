@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "version": "4.0.0",
+ "date": "2026-11-17",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "Up to five units now play one game, on a new basis for further sports"
+ ],
+ "intro": [
+  [
+   "Up to five units now play one game, on a new basis for further sports. Please update all units."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "Five units per game",
+     "text": [
+      "Up to five units can now play together, one more than before."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Ready for more sports",
+     "text": [
+      "The system was rebuilt so that further games can be added. Basketball behaves as before."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Update every unit",
+     "text": [
+      "Units on version 3 and version 4 do not play together."
+     ]
+    },
+    {
+     "title": "Power cut",
+     "text": [
+      "In rare cases it can take longer than usual until the units find each other again."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

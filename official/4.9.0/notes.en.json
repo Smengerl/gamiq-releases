@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "version": "4.9.0",
+ "date": "2026-12-14",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "The phone page runs steadier and says when a change did not happen"
+ ],
+ "intro": [
+  [
+   "The phone page runs steadier and says when a change did not happen. Works with all version 4 units."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Countdowns on the phone",
+     "text": [
+      "In judo, interval timer, stopwatch and colour cycle, a slow network no longer makes the time on the phone jump."
+     ]
+    },
+    {
+     "title": "Weak WiFi",
+     "text": [
+      "A part of the page that fails to load is tried again after a short pause, and a tap tries again at once."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Fixed",
+   "items": [
+    {
+     "title": "Refused changes",
+     "text": [
+      "The settings now say why a new name, an update or a switch did not happen, instead of showing nothing."
+     ]
+    },
+    {
+     "title": "Guide",
+     "text": [
+      "The guide marks the right line in the settings."
+     ]
+    },
+    {
+     "title": "Missing sound",
+     "text": [
+      "A sound that did not load is fetched again, without reloading the page."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Updating",
+     "text": [
+      "Units on version 4 update over WiFi and keep their settings, calibration and pairing."
+     ]
+    },
+    {
+     "title": "QR code",
+     "text": [
+      "The code on the display does not always scan at the first try. Move closer or try again."
+     ]
+    },
+    {
+     "title": "Rare restart",
+     "text": [
+      "In long tests a unit sometimes restarted once because of low power."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

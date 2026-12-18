@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "version": "4.2.0",
+ "date": "2026-11-23",
+ "lang": "de",
+ "major": 4,
+ "summary": [
+  "Zwei Trainingsspiele ergänzen Basketball: Farbwechsel und Zeitbalken"
+ ],
+ "intro": [
+  [
+   "Zwei Trainingsspiele ergänzen Basketball: Farbwechsel und Zeitbalken. Funktioniert mit allen Anzeigen der Version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Zeitbalken",
+     "text": [
+      "Eine Uhr, die bis zur eingestellten Zeit hochzählt und den Fortschritt als Balken zeigt."
+     ]
+    },
+    {
+     "title": "Farbwechsel",
+     "text": [
+      "Farben wandern mit Countdown über alle verbundenen Anzeigen weiter."
+     ]
+    },
+    {
+     "title": "Hilfe für Vereine",
+     "text": [
+      "Ein Hilfekapitel zu Verbindungsabbruch, Stromausfall, Ton, Koppeln und der Frage, wer bedienen darf."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Neuer Name",
+     "text": [
+      "Das System heißt jetzt überall GAMiq."
+     ]
+    },
+    {
+     "title": "Neuer Startbildschirm",
+     "text": [
+      "Ball und Ring neu gezeichnet, während die Anzeige startet."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Einstellungen beginnen neu",
+     "text": [
+      "Das Update auf 4.2 richtet eine Anzeige wie neu ein: WLAN, Koppeln, Name und Einstellungen erneut eingeben."
+     ]
+    },
+    {
+     "title": "Sehr alte Anzeigen",
+     "text": [
+      "Anzeigen mit früherer Software brauchen ein Update per Kabel, um neue Versionen zu bekommen."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

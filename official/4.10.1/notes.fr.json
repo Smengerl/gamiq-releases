@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "version": "4.10.1",
+ "date": "2026-12-16",
+ "lang": "fr",
+ "major": 4,
+ "summary": [
+  "GAMiq parle désormais sept langues"
+ ],
+ "intro": [
+  [
+   "GAMiq parle désormais sept langues. Compatible avec tous les écrans de la version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nouveau",
+   "items": [
+    {
+     "title": "Cinq nouvelles langues",
+     "text": [
+      "Les écrans, la page sur le téléphone et le manuel existent aussi en français, espagnol, italien, néerlandais et polonais."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Amélioré",
+   "items": [
+    {
+     "title": "Menu des langues",
+     "text": [
+      "Dans les réglages sur le téléphone, un petit bouton avec le code de la langue ouvre la liste de toutes les langues."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Bon à savoir",
+   "items": [
+    {
+     "title": "Mise à jour",
+     "text": [
+      "Les écrans de la version 4 se mettent à jour par le Wi-Fi et gardent réglages, calibrage et association."
+     ]
+    },
+    {
+     "title": "Mettez tous les écrans à jour",
+     "text": [
+      "Une nouvelle langue n’apparaît sur un écran qu’après sa mise à jour."
+     ]
+    },
+    {
+     "title": "Redémarrage rare",
+     "text": [
+      "Lors de longs tests, un écran a parfois redémarré une fois faute d’alimentation suffisante."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

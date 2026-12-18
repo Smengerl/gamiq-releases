@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "version": "4.7.0",
+ "date": "2026-12-11",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "Finer colours, a calmer WiFi connection and no more flashing during updates"
+ ],
+ "intro": [
+  [
+   "Finer colours, a calmer WiFi connection and no more flashing during updates. Please update all units."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Picture quality",
+     "text": [
+      "Dark greys and soft colour transitions look finer on the display."
+     ]
+    },
+    {
+     "title": "Calmer updates",
+     "text": [
+      "The display no longer flashes while an update is running, and the WiFi connection stays clean."
+     ]
+    },
+    {
+     "title": "Restarts during a game",
+     "text": [
+      "A restarted unit keeps a time you changed before the start, and takes over the running game."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Fixed",
+   "items": [
+    {
+     "title": "Lost key presses",
+     "text": [
+      "If a command cannot be delivered, the phone now tells you instead of ignoring it."
+     ]
+    },
+    {
+     "title": "Judo",
+     "text": [
+      "A pure timer now waits at time-up so that Golden Score can follow."
+     ]
+    },
+    {
+     "title": "Team sports timers",
+     "text": [
+      "The colour and time displays on a second unit now follow all changes correctly."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Colour calibration is reset",
+     "text": [
+      "Units updated from 4.6 show the standard colours until they are calibrated again. Contact us if you need this."
+     ]
+    },
+    {
+     "title": "Turning the picture",
+     "text": [
+      "The orientation can no longer be changed on the web page. It is set when the unit is delivered."
+     ]
+    },
+    {
+     "title": "Mixed versions",
+     "text": [
+      "Units on 4.6 and 4.7 still play together, but please update all of them."
+     ]
+    },
+    {
+     "title": "QR code",
+     "text": [
+      "The code on the display does not always scan at the first try. Move closer or try again."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "version": "4.1.0",
+ "date": "2026-11-19",
+ "lang": "de",
+ "major": 4,
+ "summary": [
+  "GAMiq ist jetzt eine vollständige Basketball-Anzeige: Wurfuhr, Spielzeit und Spielstand"
+ ],
+ "intro": [
+  [
+   "GAMiq ist jetzt eine vollständige Basketball-Anzeige: Wurfuhr, Spielzeit und Spielstand. Funktioniert mit allen Anzeigen der Version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Eine Aufgabe für jede Anzeige",
+     "text": [
+      "Jede Anzeige zeigt die Wurfuhr, die Spielzeit mit Viertel und Ballbesitzpfeil oder den Spielstand."
+     ]
+    },
+    {
+     "title": "Das ganze Spiel vom Handy",
+     "text": [
+      "Spielzeit mit Signal, Viertel, Verlängerung und Punkte bis 999. Größere Bildschirme zeigen alles nebeneinander."
+     ]
+    },
+    {
+     "title": "Neue Darstellungen",
+     "text": [
+      "Eigene Bilder für Spielzeit und Spielstand, mit einem Klappeffekt, wenn sich der Stand ändert."
+     ]
+    },
+    {
+     "title": "Bereit für weitere Sportarten",
+     "text": [
+      "Das System ist für weitere Spiele vorbereitet."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Sichere Änderungen",
+     "text": [
+      "Aufgaben und Sportart lassen sich nur ändern, wenn kein Spiel läuft, und das Handy sagt, warum."
+     ]
+    },
+    {
+     "title": "Mehrere Handys",
+     "text": [
+      "Die Seite lädt Schritt für Schritt, damit drei Handys das System nicht bremsen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Neue Adresse einer Anzeige",
+     "text": [
+      "Ein Lesezeichen mit dem alten Namen shotclock funktioniert nicht mehr. Scannen Sie den QR-Code erneut."
+     ]
+    },
+    {
+     "title": "Anzahl der Handys",
+     "text": [
+      "Das System ist mit bis zu drei Handys gleichzeitig getestet."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

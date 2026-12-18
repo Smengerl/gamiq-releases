@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "version": "2.1.0",
+ "date": "2026-11-10",
+ "lang": "de",
+ "major": 2,
+ "summary": [
+  "Anzeigen können sich selbst aktualisieren, und eine Anleitung am Handy zeigt, wie alles funktioniert"
+ ],
+ "intro": [
+  [
+   "Anzeigen können sich selbst aktualisieren, und eine Anleitung am Handy zeigt, wie alles funktioniert."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Automatisches Update",
+     "text": [
+      "Wenn Sie es einschalten, installiert eine Anzeige beim Einschalten eine neuere Version. Ein Spielstart bricht den Download ab."
+     ]
+    },
+    {
+     "title": "Anleitung am Handy",
+     "text": [
+      "Schritt-für-Schritt-Hinweise zu Spiel, Einstellungen und Update auf dem Sperrbildschirm."
+     ]
+    },
+    {
+     "title": "Öffentliche Versionsseite",
+     "text": [
+      "Updates und Versionshinweise sind nur einen Tipp entfernt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Schnellere Reaktion",
+     "text": [
+      "Die Bedienung sperren und ein Spiel starten ändert die Anzeige sofort."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Behoben",
+   "items": [
+    {
+     "title": "Gedrehtes Bild",
+     "text": [
+      "Die automatische Drehung dreht das Bild jetzt richtig herum."
+     ]
+    },
+    {
+     "title": "Meldungen",
+     "text": [
+      "Ein abgebrochenes Update zeigt keinen Fehler, und ein neuer Name erscheint sofort."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Neustart während eines Spiels",
+     "text": [
+      "Eine Anzeige, die auf „Bereit“ wartet, kann sich noch einmal aktualisieren, wenn das Spiel spät aufgenommen wird."
+     ]
+    },
+    {
+     "title": "Stromausfall während eines Updates",
+     "text": [
+      "Die Anzeige kehrt zur alten Version zurück und versucht es nicht von selbst erneut."
+     ]
+    },
+    {
+     "title": "QR-Code",
+     "text": [
+      "Der Code auf der Anzeige lässt sich nicht immer beim ersten Versuch scannen. Gehen Sie näher heran oder versuchen Sie es erneut."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

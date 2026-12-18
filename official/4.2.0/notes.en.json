@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "version": "4.2.0",
+ "date": "2026-11-23",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "Two training games join basketball: colour cycle and time bar"
+ ],
+ "intro": [
+  [
+   "Two training games join basketball: colour cycle and time bar. Works with all units of version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "Time bar",
+     "text": [
+      "A timer that counts up to a set time and shows the progress as a bar."
+     ]
+    },
+    {
+     "title": "Colour cycle",
+     "text": [
+      "Colours move on across all connected units, with a countdown."
+     ]
+    },
+    {
+     "title": "Help for clubs",
+     "text": [
+      "A help chapter covers lost connection, power cut, sound, pairing and who may operate."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "New name",
+     "text": [
+      "The system is now called GAMiq everywhere."
+     ]
+    },
+    {
+     "title": "New start screen",
+     "text": [
+      "A redrawn ball and ring while the unit starts."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Settings start fresh",
+     "text": [
+      "Updating to 4.2 sets up a unit like new: enter WiFi, pairing, name and settings again."
+     ]
+    },
+    {
+     "title": "Very old units",
+     "text": [
+      "Units with earlier software need one update by cable to receive new versions."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

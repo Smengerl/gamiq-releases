@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "version": "2.2.0",
+ "date": "2026-11-11",
+ "lang": "en",
+ "major": 2,
+ "summary": [
+  "Clearer release notes, and automatic updates always pick the newest official version"
+ ],
+ "intro": [
+  [
+   "Clearer release notes, and automatic updates always pick the newest official version."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "Release notes",
+     "text": [
+      "One page per version with a timeline, opened from the unit's card on the phone."
+     ]
+    },
+    {
+     "title": "Test versions",
+     "text": [
+      "In engineering mode a unit can try the newest test version and return to the official one."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Fixed",
+   "items": [
+    {
+     "title": "Double tap",
+     "text": [
+      "The web page no longer zooms on a double tap."
+     ]
+    },
+    {
+     "title": "Settings on iPhone",
+     "text": [
+      "The page behind the settings no longer scrolls away."
+     ]
+    },
+    {
+     "title": "Unit cards",
+     "text": [
+      "The details arrow now stays inside the menu."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Very old units",
+     "text": [
+      "Units on 2.1.1 and older take this release by USB cable."
+     ]
+    },
+    {
+     "title": "QR code",
+     "text": [
+      "The code on the display does not always scan at the first try. Move closer or try again."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

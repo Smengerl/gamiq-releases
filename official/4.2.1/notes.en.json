@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "version": "4.2.1",
+ "date": "2026-11-24",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "An illustrated manual, separate settings per sport and a clearer update screen"
+ ],
+ "intro": [
+  [
+   "An illustrated manual, separate settings per sport and a clearer update screen. Works with all units of version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "Illustrated manual",
+     "text": [
+      "A manual with pictures of the display, one for every release. The lock screen of the phone page links to it."
+     ]
+    },
+    {
+     "title": "Settings per sport",
+     "text": [
+      "Each sport now remembers its own settings."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Update screen",
+     "text": [
+      "Steady digits during the download, a green tick when it worked and a red cross when it did not."
+     ]
+    },
+    {
+     "title": "Faster page",
+     "text": [
+      "The phone page loads quickly, however many sports are added."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Settings start fresh",
+     "text": [
+      "After updating from 4.2.0, every sport starts once with its standard settings."
+     ]
+    },
+    {
+     "title": "Manual on the unit's own WiFi",
+     "text": [
+      "The unit's hotspot has no internet, so the manual cannot be opened from it."
+     ]
+    },
+    {
+     "title": "Flicker during updates",
+     "text": [
+      "The display flickers while an update is downloading. This is harmless."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware"
+ ]
+}

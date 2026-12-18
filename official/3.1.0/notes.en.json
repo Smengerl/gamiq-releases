@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "version": "3.1.0",
+ "date": "2026-11-15",
+ "lang": "en",
+ "major": 3,
+ "summary": [
+  "Run several games on one WiFi, for example two courts in one hall"
+ ],
+ "intro": [
+  [
+   "Run several games on one WiFi, for example two courts in one hall. Works with all units of version 3."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "Several games",
+     "text": [
+      "Each game has its own name, shot clocks and phones."
+     ]
+    },
+    {
+     "title": "Move a unit",
+     "text": [
+      "Move a shot clock to another game, or let it start a new one, right from the phone."
+     ]
+    },
+    {
+     "title": "Guide",
+     "text": [
+      "A new chapter explains how to run several games."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Menus",
+     "text": [
+      "Settings and games no longer overlap, and a tap beside them closes them."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Update first",
+     "text": [
+      "Bring units on 3.0.0 to 3.0.1 or later before adding a unit with this version."
+     ]
+    },
+    {
+     "title": "Not during a game",
+     "text": [
+      "Units can only be moved while no game is running."
+     ]
+    },
+    {
+     "title": "Up to four shot clocks",
+     "text": [
+      "A game can have at most four shot clocks. The leading unit of a game cannot be moved while others follow it."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware",
+  "manual"
+ ]
+}

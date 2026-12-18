@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "version": "2.1.1",
+ "date": "2026-11-10",
+ "lang": "de",
+ "major": 2,
+ "summary": [
+  "Updates über WLAN werden jetzt vollständig geladen"
+ ],
+ "intro": [
+  [
+   "Updates über WLAN werden jetzt vollständig geladen. Funktioniert mit allen Anzeigen der Version 2."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "fixed",
+   "title": "Behoben",
+   "items": [
+    {
+     "title": "Update über WLAN",
+     "text": [
+      "Der Download eines Updates bricht nicht mehr nach wenigen Sekunden ab."
+     ]
+    },
+    {
+     "title": "Kurzbeschreibung",
+     "text": [
+      "Die Kurzbeschreibung eines Updates ist ein vollständiger Satz."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Einmalig per Kabel",
+     "text": [
+      "Anzeigen mit 2.0.0 und 2.1.0 brauchen dieses Update per USB-Kabel oder von einem lokalen Server."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

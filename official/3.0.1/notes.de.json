@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "version": "3.0.1",
+ "date": "2026-11-15",
+ "lang": "de",
+ "major": 3,
+ "summary": [
+  "Bereitet Ihre Anzeigen darauf vor, mehrere Spiele in einem WLAN laufen zu lassen"
+ ],
+ "intro": [
+  [
+   "Bereitet Ihre Anzeigen darauf vor, mehrere Spiele in einem WLAN laufen zu lassen. Funktioniert mit allen Anzeigen der Version 3."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Bereit für mehrere Spiele",
+     "text": [
+      "Anzeigen verwechseln die führende Anzeige eines anderen Spiels nicht mehr mit ihrer eigenen."
+     ]
+    },
+    {
+     "title": "Stabile Verbindung",
+     "text": [
+      "Eine Anzeige bleibt verbunden, auch wenn eine neuere Informationen sendet, die sie noch nicht kennt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Vor 3.1 aktualisieren",
+     "text": [
+      "Bringen Sie alle Anzeigen mit 3.0.0 auf diese Version, bevor Sie eine mit 3.1 dazunehmen."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware"
+ ]
+}

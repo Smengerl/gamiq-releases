@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "version": "2.2.0",
+ "date": "2026-11-11",
+ "lang": "de",
+ "major": 2,
+ "summary": [
+  "Übersichtlichere Versionshinweise, und automatische Updates wählen immer die neueste offizielle Version"
+ ],
+ "intro": [
+  [
+   "Übersichtlichere Versionshinweise, und automatische Updates wählen immer die neueste offizielle Version."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Versionshinweise",
+     "text": [
+      "Eine Seite pro Version mit Zeitleiste, zu öffnen über die Karte der Anzeige am Handy."
+     ]
+    },
+    {
+     "title": "Testversionen",
+     "text": [
+      "Im Engineering-Modus kann eine Anzeige die neueste Testversion ausprobieren und zur offiziellen zurückkehren."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Behoben",
+   "items": [
+    {
+     "title": "Doppeltippen",
+     "text": [
+      "Die Seite zoomt beim Doppeltippen nicht mehr."
+     ]
+    },
+    {
+     "title": "Einstellungen auf dem iPhone",
+     "text": [
+      "Die Seite hinter den Einstellungen scrollt nicht mehr weg."
+     ]
+    },
+    {
+     "title": "Karten der Anzeigen",
+     "text": [
+      "Der Pfeil für die Details bleibt jetzt im Menü."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Sehr alte Anzeigen",
+     "text": [
+      "Anzeigen mit 2.1.1 und älter bekommen diese Version per USB-Kabel."
+     ]
+    },
+    {
+     "title": "QR-Code",
+     "text": [
+      "Der Code auf der Anzeige lässt sich nicht immer beim ersten Versuch scannen. Gehen Sie näher heran oder versuchen Sie es erneut."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

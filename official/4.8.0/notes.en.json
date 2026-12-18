@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "version": "4.8.0",
+ "date": "2026-12-12",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "The manual is one tap away wherever you are stuck, and the web page is easier to use"
+ ],
+ "intro": [
+  [
+   "The manual is one tap away wherever you are stuck, and the web page is easier to use. Works with all units of version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "Help where you need it",
+     "text": [
+      "Pairing, a lost connection, a failed update, the lock screen and the settings lead straight to the matching part of the manual."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Menus",
+     "text": [
+      "Game type and unit settings now open and work the same way, and renaming a unit can be cancelled."
+     ]
+    },
+    {
+     "title": "Release pages",
+     "text": [
+      "The manual and release notes look like the GAMiq website and are easier to read."
+     ]
+    },
+    {
+     "title": "Joining another game",
+     "text": [
+      "A unit on its own now asks first, because the phone has to be paired again afterwards."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Fixed",
+   "items": [
+    {
+     "title": "Scrolling in menus",
+     "text": [
+      "The games and settings menus no longer jump back, so the buttons at the bottom can be reached."
+     ]
+    },
+    {
+     "title": "Test pictures on USB power",
+     "text": [
+      "Bright test pictures no longer make a unit restart when it runs on USB power only."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Updating",
+     "text": [
+      "Units on 4.7 update over WiFi and keep their settings, calibration and pairing."
+     ]
+    },
+    {
+     "title": "QR code",
+     "text": [
+      "The code on the display does not always scan at the first try. Move closer or try again."
+     ]
+    },
+    {
+     "title": "Rare restart",
+     "text": [
+      "In one long test a unit restarted once because of low power."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

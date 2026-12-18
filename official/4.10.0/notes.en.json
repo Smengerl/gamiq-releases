@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "version": "4.10.0",
+ "date": "2026-12-16",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "A manual for first-time users and fixes on the phone page"
+ ],
+ "intro": [
+  [
+   "A manual for first-time users and fixes on the phone page. Works with all version 4 units."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "Manual for first-time users",
+     "text": [
+      "A new manual explains the first steps with pictures, with a separate section for questions."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Fixed",
+   "items": [
+    {
+     "title": "Settings",
+     "text": [
+      "When a change fails, the message now stays until you do something else."
+     ]
+    },
+    {
+     "title": "Weak WiFi",
+     "text": [
+      "A view that did not load no longer shows the connection as lost. It is loaded again by itself."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Updating",
+     "text": [
+      "Units on version 4 update over WiFi and keep their settings, calibration and pairing."
+     ]
+    },
+    {
+     "title": "QR code",
+     "text": [
+      "The code on the display does not always scan at the first try. Move closer or try again."
+     ]
+    },
+    {
+     "title": "Rare restart",
+     "text": [
+      "In long tests a unit sometimes restarted once because of low power."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

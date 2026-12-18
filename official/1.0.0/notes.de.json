@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "version": "1.0.0",
+ "date": "2026-11-03",
+ "lang": "de",
+ "major": 1,
+ "summary": [
+  "Die erste offizielle Version des Anzeigesystems für die Wurfuhr"
+ ],
+ "intro": [
+  [
+   "Die erste offizielle Version des Anzeigesystems für die Wurfuhr."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Koppeln",
+     "text": [
+      "Jede Anzeige zeigt einen Code und einen QR-Code; nur gekoppelte Handys können sie bedienen."
+     ]
+    },
+    {
+     "title": "Uhr",
+     "text": [
+      "Große Ziffern und ein blinkender Ring, solange die Uhr steht."
+     ]
+    },
+    {
+     "title": "Korrekturtaste",
+     "text": [
+      "Eine Sekunde hinzufügen, auch wenn die Zeit versehentlich abgelaufen ist."
+     ]
+    },
+    {
+     "title": "Zuverlässig in der Halle",
+     "text": [
+      "Eine Anzeige zählt weiter, wenn die andere ausfällt."
+     ]
+    },
+    {
+     "title": "Einrichten",
+     "text": [
+      "Einrichten auf Deutsch oder Englisch, und das WLAN ohne Kabel zum Computer wechseln."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Keine FIBA-Zulassung",
+     "text": [
+      "Keine Zehntelsekunden, keine Verbindung zur Spieluhr, eine Anzeigeseite."
+     ]
+    },
+    {
+     "title": "Ton",
+     "text": [
+      "Die Anzeigen haben keinen Lautsprecher. Das Signal kommt vom Handy, am besten über einen Bluetooth-Lautsprecher."
+     ]
+    },
+    {
+     "title": "Handy wach halten",
+     "text": [
+      "Ein gesperrtes Handy gibt kein Signal. Stellen Sie die Bildschirmsperre entsprechend ein."
+     ]
+    },
+    {
+     "title": "Stromausfall",
+     "text": [
+      "Verliert die führende Anzeige den Strom, übernimmt die andere nach etwa 23 Sekunden."
+     ]
+    },
+    {
+     "title": "Sicherheit",
+     "text": [
+      "Das Koppeln hält Zuschauer fern, schützt aber nicht vor Angreifern im selben WLAN."
+     ]
+    },
+    {
+     "title": "Kein Update über WLAN",
+     "text": [
+      "Neue Software wird per USB-Kabel installiert."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

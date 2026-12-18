@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "version": "2.1.1",
+ "date": "2026-11-10",
+ "lang": "en",
+ "major": 2,
+ "summary": [
+  "Updates over WiFi from the release site now finish"
+ ],
+ "intro": [
+  [
+   "Updates over WiFi from the release site now finish. Works with all units of version 2."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "fixed",
+   "title": "Fixed",
+   "items": [
+    {
+     "title": "Update over WiFi",
+     "text": [
+      "Downloading an update no longer stops after a few seconds."
+     ]
+    },
+    {
+     "title": "Update summary",
+     "text": [
+      "The short description of an update is a complete sentence."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Once by cable",
+     "text": [
+      "Units on 2.0.0 and 2.1.0 need this update by USB cable or from a local server."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

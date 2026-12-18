@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "version": "3.0.0",
+ "date": "2026-11-13",
+ "lang": "en",
+ "major": 3,
+ "summary": [
+  "A more reliable connection between the units, with the same operation as before"
+ ],
+ "intro": [
+  [
+   "A more reliable connection between the units, with the same operation as before. Please update all units."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Connection between units",
+     "text": [
+      "Units exchange the game state more reliably and recover without reconnecting."
+     ]
+    },
+    {
+     "title": "Late joiners",
+     "text": [
+      "A unit that joins late has language and pairing code at once."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Update every unit",
+     "text": [
+      "Units on version 2 and version 3 do not play together. Start with the following units, then the leading one."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "version": "3.0.1",
+ "date": "2026-11-15",
+ "lang": "en",
+ "major": 3,
+ "summary": [
+  "Prepares your units for running several games on one WiFi"
+ ],
+ "intro": [
+  [
+   "Prepares your units for running several games on one WiFi. Works with all units of version 3."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Ready for several games",
+     "text": [
+      "Units no longer confuse the leading unit of another game with their own."
+     ]
+    },
+    {
+     "title": "Stable connection",
+     "text": [
+      "A unit stays connected even when a newer unit sends information it does not know yet."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Update before 3.1",
+     "text": [
+      "Update every unit on 3.0.0 to this version before adding a unit with 3.1."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware"
+ ]
+}

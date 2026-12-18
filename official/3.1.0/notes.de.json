@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "version": "3.1.0",
+ "date": "2026-11-15",
+ "lang": "de",
+ "major": 3,
+ "summary": [
+  "Mehrere Spiele in einem WLAN, zum Beispiel zwei Spielfelder in einer Halle"
+ ],
+ "intro": [
+  [
+   "Mehrere Spiele in einem WLAN, zum Beispiel zwei Spielfelder in einer Halle. Funktioniert mit allen Anzeigen der Version 3."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Mehrere Spiele",
+     "text": [
+      "Jedes Spiel hat seinen eigenen Namen, seine Wurfuhren und Handys."
+     ]
+    },
+    {
+     "title": "Anzeige verschieben",
+     "text": [
+      "Verschieben Sie eine Wurfuhr direkt am Handy in ein anderes Spiel oder lassen Sie sie ein neues beginnen."
+     ]
+    },
+    {
+     "title": "Anleitung",
+     "text": [
+      "Ein neues Kapitel erklärt, wie man mehrere Spiele laufen lässt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Menüs",
+     "text": [
+      "Einstellungen und Spiele überlappen sich nicht mehr, und ein Tipp daneben schließt sie."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Zuerst aktualisieren",
+     "text": [
+      "Bringen Sie Anzeigen mit 3.0.0 auf 3.0.1 oder neuer, bevor Sie eine mit dieser Version dazunehmen."
+     ]
+    },
+    {
+     "title": "Nicht während eines Spiels",
+     "text": [
+      "Anzeigen lassen sich nur verschieben, wenn kein Spiel läuft."
+     ]
+    },
+    {
+     "title": "Bis zu vier Wurfuhren",
+     "text": [
+      "Ein Spiel kann höchstens vier Wurfuhren haben. Die führende Anzeige lässt sich nicht verschieben, solange andere ihr folgen."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware",
+  "manual"
+ ]
+}

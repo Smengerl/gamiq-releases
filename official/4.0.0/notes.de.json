@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "version": "4.0.0",
+ "date": "2026-11-17",
+ "lang": "de",
+ "major": 4,
+ "summary": [
+  "Bis zu fünf Anzeigen spielen jetzt ein Spiel, auf neuer Grundlage für weitere Sportarten"
+ ],
+ "intro": [
+  [
+   "Bis zu fünf Anzeigen spielen jetzt ein Spiel, auf neuer Grundlage für weitere Sportarten. Bitte aktualisieren Sie alle Anzeigen."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Fünf Anzeigen pro Spiel",
+     "text": [
+      "Jetzt spielen bis zu fünf Anzeigen zusammen, eine mehr als bisher."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Bereit für weitere Sportarten",
+     "text": [
+      "Das System wurde neu aufgebaut, damit weitere Spiele hinzukommen können. Basketball verhält sich wie bisher."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Alle Anzeigen aktualisieren",
+     "text": [
+      "Anzeigen der Version 3 und 4 spielen nicht zusammen."
+     ]
+    },
+    {
+     "title": "Stromausfall",
+     "text": [
+      "In seltenen Fällen dauert es länger als üblich, bis sich die Anzeigen wiederfinden."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

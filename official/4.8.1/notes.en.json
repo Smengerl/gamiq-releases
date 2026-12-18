@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "version": "4.8.1",
+ "date": "2026-12-13",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "The score keys react at once to a new job, and switching to basketball runs smoothly"
+ ],
+ "intro": [
+  [
+   "The score keys react at once to a new job, and switching to basketball runs smoothly. Works with all units of version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "fixed",
+   "title": "Fixed",
+   "items": [
+    {
+     "title": "Switching to basketball",
+     "text": [
+      "A unit no longer restarts when it is switched from another sport to basketball."
+     ]
+    },
+    {
+     "title": "Score keys",
+     "text": [
+      "After a display gets a new job, its score keys work right away, without reloading the page."
+     ]
+    },
+    {
+     "title": "Paused games",
+     "text": [
+      "The time shown after a pause now behaves the same on every unit."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Updating",
+     "text": [
+      "Units on 4.8.0 update over WiFi and keep their settings, calibration and pairing."
+     ]
+    },
+    {
+     "title": "QR code",
+     "text": [
+      "The code on the display does not always scan at the first try. Move closer or try again."
+     ]
+    },
+    {
+     "title": "Rare restart",
+     "text": [
+      "In one long test a unit restarted once because of low power."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware"
+ ]
+}

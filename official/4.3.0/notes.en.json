@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "version": "4.3.0",
+ "date": "2026-11-27",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "A new interval timer for work, rest and rounds, and more options for training"
+ ],
+ "intro": [
+  [
+   "A new interval timer for work, rest and rounds, and more options for training. Please update all units."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "Interval timer",
+     "text": [
+      "Train with work, rest and rounds, for example HIIT, Tabata or EMOM."
+     ]
+    },
+    {
+     "title": "Colour wheel",
+     "text": [
+      "Circuit training now offers a colour wheel."
+     ]
+    },
+    {
+     "title": "Countdown for the time bar",
+     "text": [
+      "One display of the time bar can now count down."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Easier to read",
+     "text": [
+      "Cleaner clocks, titles and German letters on the display."
+     ]
+    },
+    {
+     "title": "Time bar choices",
+     "text": [
+      "Totals from 1 to 10 minutes can be selected."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Fixed",
+   "items": [
+    {
+     "title": "Sport names",
+     "text": [
+      "The games menu no longer calls every sport Basketball."
+     ]
+    },
+    {
+     "title": "Circuit training",
+     "text": [
+      "The settings menu and the tutorial work correctly."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Update all units",
+     "text": [
+      "A unit on 4.2.1 does not take part in an interval training run by a newer unit."
+     ]
+    },
+    {
+     "title": "Flicker during updates",
+     "text": [
+      "The display flickers while an update is downloading. This is harmless."
+     ]
+    },
+    {
+     "title": "QR code",
+     "text": [
+      "The code on the display does not always scan at the first try. Move closer or try again."
+     ]
+    },
+    {
+     "title": "USB port at the back",
+     "text": [
+      "The port on the back of the housing cannot be used for power or data."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

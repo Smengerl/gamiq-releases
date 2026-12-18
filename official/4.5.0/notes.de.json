@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "version": "4.5.0",
+ "date": "2026-11-30",
+ "lang": "de",
+ "major": 4,
+ "summary": [
+  "Das Bild einer montierten Anzeige vom Handy aus drehen und klarere Worte auf jeder Seite"
+ ],
+ "intro": [
+  [
+   "Das Bild einer montierten Anzeige vom Handy aus drehen und klarere Worte auf jeder Seite. Bitte aktualisieren Sie alle Anzeigen."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Bild drehen",
+     "text": [
+      "Hängt eine Anzeige gedreht, können Sie das im Engineering-Modus auf der Seite korrigieren. Die Einstellung bleibt bei Updates erhalten."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Überall dieselben Worte",
+     "text": [
+      "Pause, Fortsetzen und Zurücksetzen heißen in jeder Sportart gleich."
+     ]
+    },
+    {
+     "title": "Lesbarkeit",
+     "text": [
+      "Zifferngrößen und Farbkontraste wurden für das Ablesen aus der Entfernung überprüft."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Flackern beim Update",
+     "text": [
+      "Während ein Update lädt, flackert die Anzeige. Das ist harmlos."
+     ]
+    },
+    {
+     "title": "QR-Code",
+     "text": [
+      "Der Code auf der Anzeige lässt sich nicht immer beim ersten Versuch scannen. Gehen Sie näher heran oder versuchen Sie es erneut."
+     ]
+    },
+    {
+     "title": "USB-Anschluss hinten",
+     "text": [
+      "Der Anschluss an der Rückseite des Gehäuses lässt sich weder für Strom noch für Daten nutzen."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "manual"
+ ]
+}

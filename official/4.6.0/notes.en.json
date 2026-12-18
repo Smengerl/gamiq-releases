@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "version": "4.6.0",
+ "date": "2026-12-07",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "Judo joins as a new sport, with contest clock, hold-down clock and scores"
+ ],
+ "intro": [
+  [
+   "Judo joins as a new sport, with contest clock, hold-down clock and scores. Please update all units."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "Judo",
+     "text": [
+      "Contest and hold-down clocks, automatic points for holds, penalties, Golden Score and referee decision, shared across your displays."
+     ]
+    },
+    {
+     "title": "Colour calibration",
+     "text": [
+      "The colours of each display can be matched to each other."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Picture quality",
+     "text": [
+      "Colours are calculated more precisely before they are shown."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Fixed",
+   "items": [
+    {
+     "title": "Judo displays",
+     "text": [
+      "The losing side is now dimmed even when no unit shows the contest clock."
+     ]
+    },
+    {
+     "title": "Interval timer",
+     "text": [
+      "The rest screens now show a single drinking bottle."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Update from 4.5 by cable",
+     "text": [
+      "Please have units on 4.5 updated by USB cable. Over WiFi they would lose their colour settings and club logo."
+     ]
+    },
+    {
+     "title": "QR code",
+     "text": [
+      "The code on the display does not always scan at the first try. Move closer or try again."
+     ]
+    },
+    {
+     "title": "Rare restart",
+     "text": [
+      "In one long test a unit restarted once because of low power. The game was kept."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware"
+ ]
+}

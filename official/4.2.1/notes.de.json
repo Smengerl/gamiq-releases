@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "version": "4.2.1",
+ "date": "2026-11-24",
+ "lang": "de",
+ "major": 4,
+ "summary": [
+  "Eine bebilderte Anleitung, eigene Einstellungen pro Sportart und ein klarerer Update-Bildschirm"
+ ],
+ "intro": [
+  [
+   "Eine bebilderte Anleitung, eigene Einstellungen pro Sportart und ein klarerer Update-Bildschirm. Funktioniert mit allen Anzeigen der Version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Bebilderte Anleitung",
+     "text": [
+      "Eine Anleitung mit Bildern der Anzeige, für jede Version. Der Sperrbildschirm am Handy verlinkt darauf."
+     ]
+    },
+    {
+     "title": "Einstellungen pro Sportart",
+     "text": [
+      "Jede Sportart merkt sich jetzt ihre eigenen Einstellungen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Update-Bildschirm",
+     "text": [
+      "Ruhige Ziffern beim Download, ein grüner Haken bei Erfolg und ein rotes Kreuz, wenn es nicht geklappt hat."
+     ]
+    },
+    {
+     "title": "Schnellere Seite",
+     "text": [
+      "Die Seite am Handy lädt schnell, egal wie viele Sportarten hinzukommen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Einstellungen beginnen neu",
+     "text": [
+      "Nach dem Update von 4.2.0 startet jede Sportart einmal mit den Standardeinstellungen."
+     ]
+    },
+    {
+     "title": "Anleitung im WLAN der Anzeige",
+     "text": [
+      "Der Hotspot der Anzeige hat kein Internet, darüber lässt sich die Anleitung nicht öffnen."
+     ]
+    },
+    {
+     "title": "Flackern beim Update",
+     "text": [
+      "Während ein Update lädt, flackert die Anzeige. Das ist harmlos."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware"
+ ]
+}

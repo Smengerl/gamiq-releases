@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "version": "4.4.0",
+ "date": "2026-11-29",
+ "lang": "de",
+ "major": 4,
+ "summary": [
+  "Ein neues, ruhigeres Aussehen der Seite am Handy und eine Stoppuhr, die am Ende ein Signal geben kann"
+ ],
+ "intro": [
+  [
+   "Ein neues, ruhigeres Aussehen der Seite am Handy und eine Stoppuhr, die am Ende ein Signal geben kann. Bitte aktualisieren Sie alle Anzeigen."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Signal der Stoppuhr",
+     "text": [
+      "Die Stoppuhr kann ein Signal geben, wenn die Gesamtzeit erreicht ist."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Neues Aussehen",
+     "text": [
+      "Die Seite am Handy passt jetzt zum Aussehen der Anzeige, mit klaren Feldern für jeden Teil des Spiels."
+     ]
+    },
+    {
+     "title": "Tasten bleiben an ihrem Platz",
+     "text": [
+      "Knöpfe verschieben und berühren sich nicht mehr, auch auf schmalen Bildschirmen."
+     ]
+    },
+    {
+     "title": "Seite für die Spielzeit",
+     "text": [
+      "Eine Statuszeile zeigt Viertel und Zustand, alle Knöpfe sind immer sichtbar."
+     ]
+    },
+    {
+     "title": "Stoppuhr und Intervall",
+     "text": [
+      "Klarere Namen, fertige Sportarten, ein Vorlauf und ein einheitliches Pausenbild."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Flackern beim Update",
+     "text": [
+      "Während ein Update lädt, flackert die Anzeige. Das ist harmlos."
+     ]
+    },
+    {
+     "title": "QR-Code",
+     "text": [
+      "Der Code auf der Anzeige lässt sich nicht immer beim ersten Versuch scannen. Gehen Sie näher heran oder versuchen Sie es erneut."
+     ]
+    },
+    {
+     "title": "USB-Anschluss hinten",
+     "text": [
+      "Der Anschluss an der Rückseite des Gehäuses lässt sich weder für Strom noch für Daten nutzen."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "manual"
+ ]
+}

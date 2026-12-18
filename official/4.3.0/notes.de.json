@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "version": "4.3.0",
+ "date": "2026-11-27",
+ "lang": "de",
+ "major": 4,
+ "summary": [
+  "Eine neue Intervalluhr für Arbeit, Pause und Runden und mehr Möglichkeiten fürs Training"
+ ],
+ "intro": [
+  [
+   "Eine neue Intervalluhr für Arbeit, Pause und Runden und mehr Möglichkeiten fürs Training. Bitte aktualisieren Sie alle Anzeigen."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Intervalluhr",
+     "text": [
+      "Trainieren mit Arbeit, Pause und Runden, zum Beispiel HIIT, Tabata oder EMOM."
+     ]
+    },
+    {
+     "title": "Farbrad",
+     "text": [
+      "Das Zirkeltraining hat jetzt ein Farbrad."
+     ]
+    },
+    {
+     "title": "Countdown beim Zeitbalken",
+     "text": [
+      "Eine Anzeige des Zeitbalkens kann jetzt herunterzählen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Besser lesbar",
+     "text": [
+      "Klarere Uhren, Titel und deutsche Buchstaben auf der Anzeige."
+     ]
+    },
+    {
+     "title": "Auswahl beim Zeitbalken",
+     "text": [
+      "Gesamtzeiten von 1 bis 10 Minuten sind wählbar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Behoben",
+   "items": [
+    {
+     "title": "Namen der Sportarten",
+     "text": [
+      "Das Spielemenü nennt nicht mehr jede Sportart Basketball."
+     ]
+    },
+    {
+     "title": "Zirkeltraining",
+     "text": [
+      "Einstellungsmenü und Tutorial funktionieren richtig."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Alle Anzeigen aktualisieren",
+     "text": [
+      "Eine Anzeige mit 4.2.1 macht bei einem Intervalltraining einer neueren Anzeige nicht mit."
+     ]
+    },
+    {
+     "title": "Flackern beim Update",
+     "text": [
+      "Während ein Update lädt, flackert die Anzeige. Das ist harmlos."
+     ]
+    },
+    {
+     "title": "QR-Code",
+     "text": [
+      "Der Code auf der Anzeige lässt sich nicht immer beim ersten Versuch scannen. Gehen Sie näher heran oder versuchen Sie es erneut."
+     ]
+    },
+    {
+     "title": "USB-Anschluss hinten",
+     "text": [
+      "Der Anschluss an der Rückseite des Gehäuses lässt sich weder für Strom noch für Daten nutzen."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "version": "4.7.0",
+ "date": "2026-12-11",
+ "lang": "de",
+ "major": 4,
+ "summary": [
+  "Feinere Farben, eine ruhigere WLAN-Verbindung und kein Blitzen mehr beim Update"
+ ],
+ "intro": [
+  [
+   "Feinere Farben, eine ruhigere WLAN-Verbindung und kein Blitzen mehr beim Update. Bitte aktualisieren Sie alle Anzeigen."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Bildqualität",
+     "text": [
+      "Dunkle Grautöne und weiche Farbverläufe sehen auf der Anzeige feiner aus."
+     ]
+    },
+    {
+     "title": "Ruhigere Updates",
+     "text": [
+      "Die Anzeige blitzt während eines Updates nicht mehr, und die WLAN-Verbindung bleibt sauber."
+     ]
+    },
+    {
+     "title": "Neustart während eines Spiels",
+     "text": [
+      "Eine neu gestartete Anzeige behält eine vor dem Start geänderte Zeit und steigt in das laufende Spiel ein."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Behoben",
+   "items": [
+    {
+     "title": "Verlorene Tastendrücke",
+     "text": [
+      "Kommt ein Befehl nicht an, sagt das Handy es jetzt, statt ihn zu übergehen."
+     ]
+    },
+    {
+     "title": "Judo",
+     "text": [
+      "Eine reine Zeitanzeige wartet jetzt am Ende der Zeit, damit Golden Score folgen kann."
+     ]
+    },
+    {
+     "title": "Uhren für Mannschaftssport",
+     "text": [
+      "Farb- und Zeitanzeigen auf einer zweiten Anzeige folgen jetzt allen Änderungen richtig."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Farbabgleich wird zurückgesetzt",
+     "text": [
+      "Von 4.6 aktualisierte Anzeigen zeigen die Standardfarben, bis sie neu abgeglichen werden. Melden Sie sich, wenn Sie das brauchen."
+     ]
+    },
+    {
+     "title": "Bild drehen",
+     "text": [
+      "Die Ausrichtung lässt sich nicht mehr auf der Seite ändern. Sie wird bei der Lieferung eingestellt."
+     ]
+    },
+    {
+     "title": "Gemischte Versionen",
+     "text": [
+      "Anzeigen mit 4.6 und 4.7 spielen noch zusammen; aktualisieren Sie trotzdem alle."
+     ]
+    },
+    {
+     "title": "QR-Code",
+     "text": [
+      "Der Code auf der Anzeige lässt sich nicht immer beim ersten Versuch scannen. Gehen Sie näher heran oder versuchen Sie es erneut."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "hardware",
+  "manual"
+ ]
+}

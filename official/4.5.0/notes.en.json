@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "version": "4.5.0",
+ "date": "2026-11-30",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "Turn the picture of a mounted unit from your phone, with clearer words on every page"
+ ],
+ "intro": [
+  [
+   "Turn the picture of a mounted unit from your phone, with clearer words on every page. Please update all units."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "Turn the picture",
+     "text": [
+      "If a unit hangs rotated, you can correct it on the web page in engineering mode. The setting survives updates."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Same words everywhere",
+     "text": [
+      "Pause, resume and reset are called the same in every sport."
+     ]
+    },
+    {
+     "title": "Readability",
+     "text": [
+      "Digit sizes and colour contrast were reviewed for reading from a distance."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Flicker during updates",
+     "text": [
+      "The display flickers while an update is downloading. This is harmless."
+     ]
+    },
+    {
+     "title": "QR code",
+     "text": [
+      "The code on the display does not always scan at the first try. Move closer or try again."
+     ]
+    },
+    {
+     "title": "USB port at the back",
+     "text": [
+      "The port on the back of the housing cannot be used for power or data."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "manual"
+ ]
+}
