@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "version": "4.11.1",
+ "date": "2026-12-21",
+ "lang": "nl",
+ "major": 4,
+ "summary": [
+  "GAMiq heeft twee nieuwe paneelkleuren en gaat beter om met verloren wifi"
+ ],
+ "intro": [
+  [
+   "GAMiq heeft twee nieuwe paneelkleuren en gaat beter om met verloren wifi. Werkt met alle panelen van versie 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nieuw",
+   "items": [
+    {
+     "title": "Gele en witte panelen",
+     "text": [
+      "Een paneel kan nu geel of wit zijn. Beide kleuren hebben een naam in alle zeven talen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbeterd",
+   "items": [
+    {
+     "title": "Beleefdheidsvorm",
+     "text": [
+      "In het Duits, Italiaans, Nederlands en Pools spreken de panelen en de telefoonpagina u nu beleefd aan, zoals de handleiding."
+     ]
+    },
+    {
+     "title": "Handleiding",
+     "text": [
+      "Een nieuw onderdeel helpt als een paneel alleen rood toont: meestal krijgt het paneel dan geen stroom."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Opgelost",
+   "items": [
+    {
+     "title": "Verloren wifi op de telefoonpagina",
+     "text": [
+      "Als de wifi wegvalt, eindigt een opdracht na enkele seconden met de foutmelding in plaats van te wachten."
+     ]
+    },
+    {
+     "title": "Opdrachten van sommige browsers",
+     "text": [
+      "Verzoeken van sommige browsers en apps komen nu volledig aan. Foutieve verzoeken worden geweigerd in plaats van afgekapt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Goed om te weten",
+   "items": [
+    {
+     "title": "Werk alle panelen bij",
+     "text": [
+      "De nieuwe kleuren verschijnen pas op een paneel nadat het is bijgewerkt; tot dan toont het grijs."
+     ]
+    },
+    {
+     "title": "Bijwerken",
+     "text": [
+      "Panelen met versie 4 werken bij via wifi en houden instellingen, kalibratie en koppeling."
+     ]
+    },
+    {
+     "title": "Zelden een herstart",
+     "text": [
+      "In lange tests herstartte een paneel soms één keer door te weinig stroom. De oorzaak wordt nog onderzocht."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

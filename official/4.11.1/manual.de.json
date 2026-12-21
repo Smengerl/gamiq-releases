@@ -1,0 +1,395 @@
+{
+ "schema": 1,
+ "version": "4.11.1",
+ "lang": "de",
+ "title": "GAMiq Handbuch",
+ "intro": [
+  {
+   "p": [
+    "So bauen Sie GAMiq auf, richten es ein und helfen sich selbst, wenn etwas nicht klappt. Wie Sie während des Spiels bedienen, zeigt Ihnen das ",
+    {
+     "i": "Tutorial"
+    },
+    " auf Ihrem Handy, direkt an den Knöpfen."
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "id": "what-you-need",
+   "title": "Das brauchen Sie",
+   "blocks": [
+    {
+     "ul": [
+      [
+       "Eine oder mehrere GAMiq-Anzeigen (bis zu fünf pro Spiel). Jede braucht Strom: über USB oder das eingebaute Netzteil."
+      ],
+      [
+       "Ein WLAN, zum Beispiel das im Vereinsheim, und sein Passwort. Ein Hotspot vom Handy geht auch. Es muss ein 2,4-GHz-Netz sein, das bietet fast jeder Router."
+      ],
+      [
+       "Ein Handy oder Tablet. Sie müssen keine App installieren, der Browser reicht."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "first-start",
+   "title": "Einmal einrichten",
+   "blocks": [
+    {
+     "p": [
+      "Diese Schritte machen Sie nur beim ersten Mal, für jede Anzeige einzeln."
+     ]
+    },
+    {
+     "h3": "1. Anzeige einschalten und Handy verbinden"
+    },
+    {
+     "p": [
+      "Die Anzeige erzeugt ein eigenes kleines WLAN, einen Hotspot. Sie zeigt abwechselnd dessen Namen und einen QR-Code. Richten Sie die Kamera Ihres Handys auf den QR-Code, oder wählen Sie den Namen in den WLAN-Einstellungen des Handys aus. Ein Passwort brauchen Sie dafür nicht."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/hotspot_text-de.png",
+      "alt": "Die Anzeige zeigt den Namen ihres Hotspots"
+     }
+    },
+    {
+     "img": {
+      "src": "img/qr_hotspot-de.png",
+      "alt": "Die Anzeige zeigt den QR-Code für ihren Hotspot"
+     }
+    },
+    {
+     "h3": "2. Ihr WLAN auswählen"
+    },
+    {
+     "p": [
+      "Auf dem Handy öffnet sich eine Seite zum Einrichten. Tippen Sie auf ",
+      {
+       "i": "WLAN einrichten"
+      },
+      ", wählen Sie Ihr WLAN, geben Sie das Passwort ein und tippen Sie auf ",
+      {
+       "i": "Speichern"
+      },
+      ". Öffnet sich die Seite nicht von selbst, geben Sie im Browser ",
+      {
+       "b": "192.168.4.1"
+      },
+      " ein."
+     ]
+    },
+    {
+     "h3": "3. Kurz warten"
+    },
+    {
+     "p": [
+      "Die Anzeige startet neu und verbindet sich. Ein grüner Haken heißt: Es hat geklappt. Erscheint stattdessen wieder der Hotspot, prüfen Sie das Passwort und wiederholen Sie Schritt 1 und 2."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/connected-de.png",
+      "alt": "Grüner Haken: Die Anzeige ist mit dem WLAN verbunden"
+     }
+    }
+   ]
+  },
+  {
+   "id": "every-start",
+   "title": "Vor jedem Spiel",
+   "blocks": [
+    {
+     "h3": "1. Alle Anzeigen einschalten"
+    },
+    {
+     "p": [
+      "Nach etwa zehn Sekunden haben sie sich gefunden. Sie müssen nichts auswählen oder einstellen."
+     ]
+    },
+    {
+     "h3": "2. QR-Code scannen"
+    },
+    {
+     "p": [
+      "Verbinden Sie Ihr Handy mit demselben WLAN wie die Anzeigen. Scannen Sie dann den QR-Code auf der Anzeige: Die Bedienung öffnet sich und Ihr Handy darf steuern."
+     ]
+    },
+    {
+     "p": [
+      "Klappt das Scannen nicht, tippen Sie die Zahlen unter dem QR-Code (im Beispiel 192.168.178.68) in den Browser ein und danach den sechsstelligen Code."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/qr_master-de.png",
+      "alt": "QR-Code, darunter Adresse und Code (Beispielwerte)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "update",
+   "title": "Neue Version installieren",
+   "blocks": [
+    {
+     "p": [
+      "Neue Funktionen und Spielarten kommen über das WLAN auf Ihre Anzeigen. Sie brauchen kein Kabel, kein Werkzeug und keinen Techniker."
+     ]
+    },
+    {
+     "h3": "So starten Sie das Update"
+    },
+    {
+     "p": [
+      "Öffnen Sie die Bedienung auf Ihrem Handy und tippen Sie auf ",
+      {
+       "i": "Einstellungen"
+      },
+      " (Zahnrad). Tippen Sie bei der Anzeige, die Sie erneuern wollen, auf ",
+      {
+       "i": "Aktualisieren"
+      },
+      ". Das WLAN braucht dafür Internet, und es darf kein Spiel laufen. Auf der Anzeige sehen Sie den Fortschritt."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_load-de.png",
+      "alt": "Das Update läuft: Der Ring füllt sich"
+     }
+    },
+    {
+     "h3": "Grüner Haken: fertig"
+    },
+    {
+     "p": [
+      "Die Anzeige hat die neue Version."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_done-de.png",
+      "alt": "Grüner Haken: Das Update hat geklappt"
+     }
+    },
+    {
+     "h3": "Rotes Kreuz: nicht geklappt"
+    },
+    {
+     "p": [
+      "Unter dem Kreuz steht der Grund. Die Anzeige läuft mit der alten Version weiter. Prüfen Sie das Internet und versuchen Sie es noch einmal."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_failed-de.png",
+      "alt": "Rotes Kreuz mit dem Grund des Fehlers"
+     }
+    },
+    {
+     "h3": "„Zurück auf“ und eine Nummer"
+    },
+    {
+     "p": [
+      "Die neue Version ist nicht richtig gestartet. Die Anzeige ist von selbst zur alten zurückgekehrt und funktioniert wie vorher."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_back-de.png",
+      "alt": "Die Anzeige ist zur alten Version zurückgekehrt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "troubleshooting",
+   "title": "Wenn etwas nicht klappt",
+   "blocks": [
+    {
+     "h3": "Verbindung unterbrochen",
+     "id": "connection"
+    },
+    {
+     "p": [
+      "Steht auf dem Handy „Verbindung unterbrochen“ oder bleibt die Zeit stehen, erreicht Ihr Handy die Anzeigen nicht. Prüfen Sie, ob es im selben WLAN ist wie sie. Das Spiel auf den Anzeigen läuft weiter."
+     ]
+    },
+    {
+     "h3": "Kein Ton",
+     "id": "sound"
+    },
+    {
+     "p": [
+      "Die Anzeigen haben keinen Lautsprecher, der Ton kommt vom Handy."
+     ]
+    },
+    {
+     "ul": [
+      [
+       "Verbinden Sie bei Bedarf einen Bluetooth-Lautsprecher mit dem Handy."
+      ],
+      [
+       "Schalten Sie den Ton in der Bedienung ein und tippen Sie einmal auf die Seite, nachdem sie geladen ist."
+      ],
+      [
+       "Lassen Sie die Bedienung geöffnet und im Vordergrund. Ein gesperrtes Handy bleibt stumm: Stellen Sie die Bildschirmsperre vor dem Spiel auf die längste Zeit oder schalten Sie sie aus."
+      ]
+     ]
+    },
+    {
+     "h3": "Handy lässt sich nicht koppeln",
+     "id": "pairing"
+    },
+    {
+     "p": [
+      {
+       "b": "Der QR-Code wird nicht erkannt:"
+      },
+      " Aus der Nähe können manche Kameras die leuchtenden Punkte schwer lesen. Halten Sie das Handy ein bis drei Meter entfernt, oder tippen Sie die Zahlen unter dem QR-Code in den Browser ein."
+     ]
+    },
+    {
+     "p": [
+      {
+       "b": "Der Code wird abgelehnt:"
+      },
+      " Nehmen Sie den Code, der unter dem QR-Code der Anzeige steht. Nach mehreren falschen Versuchen ist die Eingabe kurz gesperrt; warten Sie, bis der Zähler auf dem Knopf abgelaufen ist."
+     ]
+    },
+    {
+     "h3": "Die Anzeige leuchtet nur rot",
+     "id": "only-red"
+    },
+    {
+     "p": [
+      "Das Bild ist ganz rot, Grün und Blau fehlen, auch auf dem Logo und auf den Testbildern. Dann bekommt die Anzeige nicht genug Strom: Im Gerät ist nur das Flachbandkabel angeschlossen, das Stromkabel nicht. Das Stromkabel im Inneren des Geräts muss mit den Schraubklemmen des Matrix Portal verbunden sein. Trennen Sie das Gerät vom Netz, schließen Sie das Kabel dort an und starten Sie die Anzeige neu. Bleibt das Bild rot, melden Sie sich bei uns."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faq",
+   "title": "Häufige Fragen",
+   "blocks": [
+    {
+     "h3": "Warum zeigt eine Anzeige nach einem Update einen eigenen QR-Code?",
+     "id": "own-qr"
+    },
+    {
+     "p": [
+      "Ihre Version passt nicht mehr zu den anderen. Installieren Sie die neue Version auch auf den anderen Anzeigen, eine nach der anderen, wie unter ",
+      {
+       "i": "Neue Version installieren"
+      },
+      " beschrieben."
+     ]
+    },
+    {
+     "h3": "Was passiert, wenn eine Anzeige keinen Strom mehr hat?",
+     "id": "power"
+    },
+    {
+     "p": [
+      "Die anderen machen weiter. Das kann etwa eine halbe Minute dauern. War das Spiel pausiert, sehen Sie danach vielleicht einen QR-Code statt des Spiels: Scannen Sie ihn einmal, dann ist das Spiel wieder da."
+     ]
+    },
+    {
+     "h3": "Was, wenn der Router beim Einschalten noch nicht bereit ist?"
+    },
+    {
+     "p": [
+      "Findet eine eingerichtete Anzeige ihr WLAN nicht, öffnet sie wieder ihren Hotspot. Solange kein Handy damit verbunden ist, versucht sie alle 5 Minuten von selbst, ins WLAN zu kommen."
+     ]
+    },
+    {
+     "h3": "Was, wenn eine Anzeige gar nicht mehr startet?"
+    },
+    {
+     "p": [
+      "Dann muss sie über den USB-Anschluss neu bespielt werden. Melden Sie sich bei uns."
+     ]
+    },
+    {
+     "h3": "Wer darf steuern?"
+    },
+    {
+     "p": [
+      "Zuschauen kann jeder im selben WLAN, steuern nur, wer den Code hatte. Das hält Zuschauer von den Knöpfen fern, ist aber kein vollständiger Schutz: Nutzen Sie ein WLAN, dem Sie vertrauen, oder einen eigenen Hotspot."
+     ]
+    },
+    {
+     "h3": "Brauchen wir Internet in der Halle?"
+    },
+    {
+     "p": [
+      "Nein. Beim Spielen läuft alles auf den Anzeigen, ohne Server und ohne Cloud. Nur um eine neue Version zu laden, braucht Ihr WLAN Internet."
+     ]
+    },
+    {
+     "h3": "Wie viele Handys können gleichzeitig bedienen?"
+    },
+    {
+     "p": [
+      "Bis zu drei. Sie teilen sich die Arbeit, zum Beispiel Wurfuhr, Spielzeit und Punkte. Ein Tablet kann auch alles allein bedienen."
+     ]
+    },
+    {
+     "h3": "Welche Sportarten gibt es?"
+    },
+    {
+     "p": [
+      {
+       "term": "Basketball nach FIBA-Regeln",
+       "note": "GAMiq setzt die Regeln der FIBA um, so weit es geht. Die FIBA hat GAMiq aber weder geprüft noch offiziell akkreditiert."
+      },
+      ", ",
+      {
+       "term": "Judo nach IJF- und DJB-Regeln",
+       "note": "GAMiq setzt die Regeln von IJF und DJB um, so weit es geht. Keiner der beiden Verbände hat GAMiq geprüft oder offiziell akkreditiert."
+      },
+      ", Zirkeltraining, Stoppuhr und Intervall. Weitere sind geplant und kommen dann als neue Version auf Ihre Anzeigen."
+     ]
+    },
+    {
+     "h3": "Geht das auf mehreren Spielfeldern gleichzeitig?"
+    },
+    {
+     "p": [
+      "Ja. Mehrere Systeme können im selben WLAN laufen, zum Beispiel eines pro Spielfeld. Geben Sie jedem in der Bedienung einen eigenen Namen."
+     ]
+    },
+    {
+     "h3": "Welche Sprache spricht GAMiq?"
+    },
+    {
+     "p": [
+      "Die wählen Sie in der Bedienung unter ",
+      {
+       "i": "Sprache"
+      },
+      "; sie gilt für die Bedienung und für die Texte auf den Anzeigen."
+     ]
+    },
+    {
+     "h3": "Was kostet es?"
+    },
+    {
+     "p": [
+      "Das hängt davon ab, was Sie brauchen: Bausatz, fertige Geräte oder etwas dazwischen. ",
+      {
+       "site": "kontakt",
+       "label": "Schreiben Sie uns"
+      },
+      ", dann klären wir das gemeinsam."
+     ]
+    }
+   ]
+  }
+ ]
+}

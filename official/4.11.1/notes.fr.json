@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "version": "4.11.1",
+ "date": "2026-12-21",
+ "lang": "fr",
+ "major": 4,
+ "summary": [
+  "GAMiq a deux nouvelles couleurs d’écran et gère mieux la perte du Wi-Fi"
+ ],
+ "intro": [
+  [
+   "GAMiq a deux nouvelles couleurs d’écran et gère mieux la perte du Wi-Fi. Compatible avec tous les écrans de la version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nouveau",
+   "items": [
+    {
+     "title": "Écrans jaunes et blancs",
+     "text": [
+      "Un écran peut désormais être jaune ou blanc. Les deux couleurs ont un nom dans les sept langues."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Amélioré",
+   "items": [
+    {
+     "title": "Vouvoiement",
+     "text": [
+      "En allemand, italien, néerlandais et polonais, les écrans et la page sur le téléphone vous vouvoient désormais, comme le manuel."
+     ]
+    },
+    {
+     "title": "Manuel",
+     "text": [
+      "Une nouvelle entrée aide quand un écran n’affiche que du rouge : en général, le panneau n’est pas alimenté."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Corrigé",
+   "items": [
+    {
+     "title": "Wi-Fi perdu sur la page du téléphone",
+     "text": [
+      "Si le Wi-Fi est perdu, une commande se termine après quelques secondes par le message d’erreur au lieu d’attendre."
+     ]
+    },
+    {
+     "title": "Commandes de certains navigateurs",
+     "text": [
+      "Les requêtes de certains navigateurs et applications arrivent désormais complètes. Les requêtes défectueuses sont refusées au lieu d’être coupées."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Bon à savoir",
+   "items": [
+    {
+     "title": "Mettez tous les écrans à jour",
+     "text": [
+      "Les nouvelles couleurs n’apparaissent sur un écran qu’après sa mise à jour ; d’ici là, il affiche du gris."
+     ]
+    },
+    {
+     "title": "Mise à jour",
+     "text": [
+      "Les écrans de la version 4 se mettent à jour par le Wi-Fi et gardent réglages, calibrage et association."
+     ]
+    },
+    {
+     "title": "Redémarrage rare",
+     "text": [
+      "Lors de longs tests, un écran a parfois redémarré une fois faute d’alimentation suffisante. La cause est encore à l’étude."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

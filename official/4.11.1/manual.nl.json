@@ -1,0 +1,395 @@
+{
+ "schema": 1,
+ "version": "4.11.1",
+ "lang": "nl",
+ "title": "Handleiding GAMiq",
+ "intro": [
+  {
+   "p": [
+    "Zo stelt u GAMiq op, richt u het in en lost u problemen op als iets niet werkt. De bediening tijdens een wedstrijd wordt uitgelegd door de ",
+    {
+     "i": "Uitleg"
+    },
+    " op uw telefoon, direct naast de knoppen."
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "id": "what-you-need",
+   "title": "Wat u nodig hebt",
+   "blocks": [
+    {
+     "ul": [
+      [
+       "Een of meer GAMiq-panelen (hoogstens vijf per wedstrijd). Elk heeft stroom nodig: via USB of via de ingebouwde voeding."
+      ],
+      [
+       "Een wifinetwerk, bijvoorbeeld dat van de clubkantine, en het wachtwoord. De hotspot van een telefoon kan ook. Het moet een 2,4 GHz-netwerk zijn; dat biedt bijna elke router."
+      ],
+      [
+       "Een telefoon of tablet. U hoeft geen app te installeren, de browser is genoeg."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "first-start",
+   "title": "Eén keer instellen",
+   "blocks": [
+    {
+     "p": [
+      "Deze stappen doet u alleen de eerste keer, voor elk paneel."
+     ]
+    },
+    {
+     "h3": "1. Zet het paneel aan en verbind uw telefoon"
+    },
+    {
+     "p": [
+      "Het paneel maakt een eigen klein wifinetwerk, een hotspot. Het toont afwisselend de naam van de hotspot en een QR-code. Richt de camera van de telefoon op de QR-code, of kies de naam in de wifi-instellingen van de telefoon. Een wachtwoord is niet nodig."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/hotspot_text-nl.png",
+      "alt": "Het paneel toont de naam van zijn hotspot"
+     }
+    },
+    {
+     "img": {
+      "src": "img/qr_hotspot-nl.png",
+      "alt": "Het paneel toont de QR-code van zijn hotspot"
+     }
+    },
+    {
+     "h3": "2. Kies uw wifi"
+    },
+    {
+     "p": [
+      "Op uw telefoon opent een instelpagina. Tik op ",
+      {
+       "i": "Wifi instellen"
+      },
+      ", kies uw wifi, voer het wachtwoord in en tik op ",
+      {
+       "i": "Opslaan"
+      },
+      ". Opent de pagina niet vanzelf, typ dan ",
+      {
+       "b": "192.168.4.1"
+      },
+      " in de browser."
+     ]
+    },
+    {
+     "h3": "3. Even wachten"
+    },
+    {
+     "p": [
+      "Het paneel herstart en maakt verbinding. Een groen vinkje betekent dat het gelukt is. Verschijnt de hotspot weer, controleer dan het wachtwoord en doe stap 1 en 2 opnieuw."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/connected-nl.png",
+      "alt": "Groen vinkje: het paneel is verbonden met de wifi"
+     }
+    }
+   ]
+  },
+  {
+   "id": "every-start",
+   "title": "Voor elke wedstrijd",
+   "blocks": [
+    {
+     "h3": "1. Zet alle panelen aan"
+    },
+    {
+     "p": [
+      "Na ongeveer tien seconden hebben ze elkaar gevonden. Er valt niets te kiezen of in te stellen."
+     ]
+    },
+    {
+     "h3": "2. Scan de QR-code"
+    },
+    {
+     "p": [
+      "Verbind uw telefoon met dezelfde wifi als de panelen. Scan daarna de QR-code op het paneel: de bediening opent en uw telefoon kan bedienen."
+     ]
+    },
+    {
+     "p": [
+      "Lukt scannen niet, typ dan de cijfers onder de QR-code in de browser (192.168.178.68 in het voorbeeld) en daarna de code van zes cijfers."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/qr_master-nl.png",
+      "alt": "QR-code, adres en code eronder (voorbeeldwaarden)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "update",
+   "title": "Een nieuwe versie installeren",
+   "blocks": [
+    {
+     "p": [
+      "Nieuwe functies en nieuwe speltypes komen via wifi op uw panelen. U hebt geen kabel, gereedschap of monteur nodig."
+     ]
+    },
+    {
+     "h3": "De update starten"
+    },
+    {
+     "p": [
+      "Open de bediening op uw telefoon en tik op ",
+      {
+       "i": "Instellingen"
+      },
+      " (het tandwiel). Tik bij het paneel dat u wilt bijwerken op ",
+      {
+       "i": "Bijwerken"
+      },
+      ". De wifi moet internet hebben en er mag geen wedstrijd bezig zijn. Het paneel toont de voortgang."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_load-nl.png",
+      "alt": "De update loopt: de ring vult zich"
+     }
+    },
+    {
+     "h3": "Groen vinkje: klaar"
+    },
+    {
+     "p": [
+      "Het paneel heeft de nieuwe versie."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_done-nl.png",
+      "alt": "Groen vinkje: de update is gelukt"
+     }
+    },
+    {
+     "h3": "Rood kruis: niet gelukt"
+    },
+    {
+     "p": [
+      "Onder het kruis staat de reden. Het paneel werkt verder met de oude versie. Controleer de internetverbinding en probeer het opnieuw."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_failed-nl.png",
+      "alt": "Rood kruis met de reden van de fout"
+     }
+    },
+    {
+     "h3": "‘Terug naar’ en een nummer"
+    },
+    {
+     "p": [
+      "De nieuwe versie is niet goed gestart. Het paneel is zelf teruggegaan naar de oude en werkt zoals eerst."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_back-nl.png",
+      "alt": "Het paneel is teruggegaan naar de oude versie"
+     }
+    }
+   ]
+  },
+  {
+   "id": "troubleshooting",
+   "title": "Als iets niet werkt",
+   "blocks": [
+    {
+     "h3": "Verbinding verbroken",
+     "id": "connection"
+    },
+    {
+     "p": [
+      "Toont uw telefoon ‘Verbinding verbroken’ of blijft de tijd stilstaan, dan bereikt hij de panelen niet. Controleer of hij op dezelfde wifi zit. De wedstrijd op de panelen loopt door."
+     ]
+    },
+    {
+     "h3": "Geen geluid",
+     "id": "sound"
+    },
+    {
+     "p": [
+      "De panelen hebben geen luidspreker, het geluid komt uit uw telefoon."
+     ]
+    },
+    {
+     "ul": [
+      [
+       "Koppel zo nodig een Bluetooth-luidspreker aan de telefoon."
+      ],
+      [
+       "Zet het geluid aan in de bediening en tik na het laden één keer op de pagina."
+      ],
+      [
+       "Houd de bediening op de voorgrond open. Een vergrendelde telefoon blijft stil: zet voor de wedstrijd de schermvergrendeling op de langste tijd of uit."
+      ]
+     ]
+    },
+    {
+     "h3": "De telefoon koppelt niet",
+     "id": "pairing"
+    },
+    {
+     "p": [
+      {
+       "b": "De QR-code wordt niet herkend:"
+      },
+      " van dichtbij lezen sommige camera’s de lichtpunten slecht. Houd de telefoon op een tot drie meter afstand, of typ de cijfers onder de QR-code in de browser."
+     ]
+    },
+    {
+     "p": [
+      {
+       "b": "De code wordt geweigerd:"
+      },
+      " gebruik de code die onder de QR-code van het paneel staat. Na meerdere foute pogingen is invoeren even geblokkeerd; wacht tot de teller op de knop klaar is."
+     ]
+    },
+    {
+     "h3": "Het display toont alleen rood",
+     "id": "only-red"
+    },
+    {
+     "p": [
+      "Het beeld is helemaal rood, groen en blauw ontbreken, ook op het logo en de testbeelden. Dan krijgt het display niet genoeg stroom: in het apparaat zit alleen de flatkabel aangesloten, niet de stroomkabel. De stroomkabel in het apparaat moet met de schroefklemmen van de Matrix Portal verbonden zijn. Haal het apparaat van het lichtnet, sluit de kabel daar aan en start het display opnieuw op. Blijft het beeld rood, neem dan contact met ons op."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faq",
+   "title": "Veelgestelde vragen",
+   "blocks": [
+    {
+     "h3": "Waarom toont een paneel na een update een eigen QR-code?",
+     "id": "own-qr"
+    },
+    {
+     "p": [
+      "De versie past niet meer bij de andere. Installeer de nieuwe versie ook op de andere panelen, een voor een, zoals beschreven bij ",
+      {
+       "i": "Een nieuwe versie installeren"
+      },
+      "."
+     ]
+    },
+    {
+     "h3": "Wat gebeurt er als een paneel geen stroom meer heeft?",
+     "id": "power"
+    },
+    {
+     "p": [
+      "De andere gaan door. Dat kan ongeveer een halve minuut duren. Was de wedstrijd gepauzeerd, dan ziet u misschien een QR-code in plaats van de wedstrijd: scan die een keer en de wedstrijd is terug."
+     ]
+    },
+    {
+     "h3": "En als de router bij het aanzetten nog niet klaar is?"
+    },
+    {
+     "p": [
+      "Vindt een al ingesteld paneel zijn wifi niet, dan opent het zijn hotspot weer. Zolang er geen telefoon op zit, probeert het elke 5 minuten zelf opnieuw."
+     ]
+    },
+    {
+     "h3": "En als een paneel helemaal niet meer start?"
+    },
+    {
+     "p": [
+      "Dan moet het via de USB-aansluiting opnieuw worden geprogrammeerd. Neem contact met ons op."
+     ]
+    },
+    {
+     "h3": "Wie kan bedienen?"
+    },
+    {
+     "p": [
+      "Iedereen op dezelfde wifi kan meekijken, maar alleen wie de code had, kan bedienen. Zo blijven toeschouwers van de knoppen af, maar volledige beveiliging is het niet: gebruik een vertrouwde wifi of een eigen hotspot."
+     ]
+    },
+    {
+     "h3": "Is er internet in de hal nodig?"
+    },
+    {
+     "p": [
+      "Nee. Tijdens het spel draait alles op de panelen, zonder server en zonder cloud. Uw wifi heeft alleen internet nodig om een nieuwe versie te laden."
+     ]
+    },
+    {
+     "h3": "Hoeveel telefoons kunnen tegelijk bedienen?"
+    },
+    {
+     "p": [
+      "Tot drie. Ze verdelen het werk, bijvoorbeeld schotklok, klok en stand. Een tablet kan ook alles alleen."
+     ]
+    },
+    {
+     "h3": "Welke sporten?"
+    },
+    {
+     "p": [
+      {
+       "term": "Basketbal volgens de FIBA-regels",
+       "note": "GAMiq volgt de FIBA-regels zo goed als het kan. FIBA heeft GAMiq niet getest en niet officieel geaccrediteerd."
+      },
+      ", ",
+      {
+       "term": "judo volgens de regels van IJF en DJB",
+       "note": "GAMiq volgt de regels van IJF en DJB zo goed als het kan. Geen van beide bonden heeft GAMiq getest of officieel geaccrediteerd."
+      },
+      ", circuittraining, stopwatch en intervaltimer. Meer is gepland en komt met een nieuwe versie op uw panelen."
+     ]
+    },
+    {
+     "h3": "Meer velden tegelijk?"
+    },
+    {
+     "p": [
+      "Ja. Op dezelfde wifi kunnen meerdere systemen draaien, bijvoorbeeld een per veld. Geef elk in de bediening een eigen naam."
+     ]
+    },
+    {
+     "h3": "Welke taal spreekt GAMiq?"
+    },
+    {
+     "p": [
+      "Die kiest u in de bediening onder ",
+      {
+       "i": "Taal"
+      },
+      "; ze geldt voor de bediening en voor de teksten op de panelen."
+     ]
+    },
+    {
+     "h3": "Wat kost het?"
+    },
+    {
+     "p": [
+      "Dat hangt af van wat u nodig hebt: een bouwpakket, kant-en-klare apparaten of iets ertussenin. ",
+      {
+       "site": "kontakt",
+       "label": "Schrijf ons"
+      },
+      ", dan kijken we samen."
+     ]
+    }
+   ]
+  }
+ ]
+}

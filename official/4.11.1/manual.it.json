@@ -1,0 +1,395 @@
+{
+ "schema": 1,
+ "version": "4.11.1",
+ "lang": "it",
+ "title": "Manuale GAMiq",
+ "intro": [
+  {
+   "p": [
+    "Come installare GAMiq, configurarlo e risolvere i problemi quando qualcosa non va. I comandi durante una gara sono spiegati dal ",
+    {
+     "i": "Tutorial"
+    },
+    " sul suo telefono, proprio accanto ai pulsanti."
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "id": "what-you-need",
+   "title": "Cosa serve",
+   "blocks": [
+    {
+     "ul": [
+      [
+       "Uno o più pannelli GAMiq (fino a cinque per gara). Ognuno ha bisogno di corrente: via USB o dall’alimentatore integrato."
+      ],
+      [
+       "Una rete Wi-Fi, per esempio quella della sede della società, e la sua password. Va bene anche l’hotspot di un telefono. Serve una rete a 2,4 GHz, offerta da quasi tutti i router."
+      ],
+      [
+       "Un telefono o un tablet. Non c’è nessuna app da installare, basta il browser."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "first-start",
+   "title": "Installare una volta",
+   "blocks": [
+    {
+     "p": [
+      "Questi passi servono solo la prima volta, per ogni pannello."
+     ]
+    },
+    {
+     "h3": "1. Accenda il pannello e colleghi il telefono"
+    },
+    {
+     "p": [
+      "Il pannello crea una sua piccola rete Wi-Fi, un hotspot. Mostra a turno il nome dell’hotspot e un codice QR. Inquadri il codice QR con la fotocamera del telefono, oppure scelga il nome nelle impostazioni Wi-Fi del telefono. Non serve password."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/hotspot_text-it.png",
+      "alt": "Il pannello mostra il nome del suo hotspot"
+     }
+    },
+    {
+     "img": {
+      "src": "img/qr_hotspot-it.png",
+      "alt": "Il pannello mostra il codice QR del suo hotspot"
+     }
+    },
+    {
+     "h3": "2. Scelga il suo Wi-Fi"
+    },
+    {
+     "p": [
+      "Sul telefono si apre una pagina di installazione. Tocchi ",
+      {
+       "i": "Configura il Wi-Fi"
+      },
+      ", scelga il suo Wi-Fi, scriva la password e tocchi ",
+      {
+       "i": "Salva"
+      },
+      ". Se la pagina non si apre da sola, scriva ",
+      {
+       "b": "192.168.4.1"
+      },
+      " nel browser."
+     ]
+    },
+    {
+     "h3": "3. Attenda un momento"
+    },
+    {
+     "p": [
+      "Il pannello si riavvia e si collega. Un segno di spunta verde significa che è riuscito. Se ricompare l’hotspot, controlli la password e ripeta i passi 1 e 2."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/connected-it.png",
+      "alt": "Spunta verde: il pannello è collegato al Wi-Fi"
+     }
+    }
+   ]
+  },
+  {
+   "id": "every-start",
+   "title": "Prima di ogni gara",
+   "blocks": [
+    {
+     "h3": "1. Accenda tutti i pannelli"
+    },
+    {
+     "p": [
+      "Dopo circa dieci secondi si sono trovati. Non c’è niente da scegliere né da impostare."
+     ]
+    },
+    {
+     "h3": "2. Scansioni il codice QR"
+    },
+    {
+     "p": [
+      "Colleghi il telefono allo stesso Wi-Fi dei pannelli. Poi scansioni il codice QR del pannello: si aprono i comandi e il suo telefono può comandare."
+     ]
+    },
+    {
+     "p": [
+      "Se la scansione non funziona, scriva nel browser i numeri sotto il codice QR (192.168.178.68 nell’esempio) e poi il codice di sei cifre."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/qr_master-it.png",
+      "alt": "Codice QR, indirizzo e codice sotto (valori di esempio)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "update",
+   "title": "Installare una nuova versione",
+   "blocks": [
+    {
+     "p": [
+      "Nuove funzioni e nuovi tipi di gioco arrivano sui pannelli via Wi-Fi. Non servono cavi, attrezzi né tecnici."
+     ]
+    },
+    {
+     "h3": "Avvia l’aggiornamento"
+    },
+    {
+     "p": [
+      "Apra i comandi sul telefono e tocchi ",
+      {
+       "i": "Impostazioni"
+      },
+      " (la rotella). Per il pannello da aggiornare tocchi ",
+      {
+       "i": "Aggiorna"
+      },
+      ". Il Wi-Fi deve avere internet e non ci deve essere una gara in corso. Il pannello mostra l’avanzamento."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_load-it.png",
+      "alt": "Aggiornamento in corso: l’anello si riempie"
+     }
+    },
+    {
+     "h3": "Spunta verde: fatto"
+    },
+    {
+     "p": [
+      "Il pannello ha la nuova versione."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_done-it.png",
+      "alt": "Spunta verde: l’aggiornamento è riuscito"
+     }
+    },
+    {
+     "h3": "Croce rossa: non riuscito"
+    },
+    {
+     "p": [
+      "Sotto la croce c’è il motivo. Il pannello continua con la versione precedente. Controlli la connessione a internet e riprovi."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_failed-it.png",
+      "alt": "Croce rossa con il motivo dell’errore"
+     }
+    },
+    {
+     "h3": "«Torna a» e un numero"
+    },
+    {
+     "p": [
+      "La nuova versione non si è avviata bene. Il pannello è tornato da solo a quella precedente e funziona come prima."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_back-it.png",
+      "alt": "Il pannello è tornato alla versione precedente"
+     }
+    }
+   ]
+  },
+  {
+   "id": "troubleshooting",
+   "title": "Quando qualcosa non va",
+   "blocks": [
+    {
+     "h3": "Connessione persa",
+     "id": "connection"
+    },
+    {
+     "p": [
+      "Se il telefono mostra «Connessione persa» o il tempo resta fermo, non raggiunge i pannelli. Controlli che sia sullo stesso Wi-Fi. La gara sui pannelli continua."
+     ]
+    },
+    {
+     "h3": "Niente suono",
+     "id": "sound"
+    },
+    {
+     "p": [
+      "I pannelli non hanno altoparlante, il suono esce dal suo telefono."
+     ]
+    },
+    {
+     "ul": [
+      [
+       "Se serve, abbini al telefono un altoparlante Bluetooth."
+      ],
+      [
+       "Attivi il suono nei comandi e tocchi la pagina una volta dopo il caricamento."
+      ],
+      [
+       "Tenga i comandi aperti in primo piano. Un telefono bloccato non suona: prima della gara imposti il blocco schermo sul tempo più lungo o lo disattivi."
+      ]
+     ]
+    },
+    {
+     "h3": "Il telefono non si abbina",
+     "id": "pairing"
+    },
+    {
+     "p": [
+      {
+       "b": "Il codice QR non viene riconosciuto:"
+      },
+      " da vicino alcune fotocamere leggono male i punti luminosi. Tenga il telefono a una distanza da uno a tre metri, oppure scriva nel browser i numeri sotto il codice QR."
+     ]
+    },
+    {
+     "p": [
+      {
+       "b": "Il codice viene rifiutato:"
+      },
+      " usi il codice mostrato sotto il codice QR del pannello. Dopo diversi tentativi errati l’inserimento si blocca per un po’; attenda la fine del conteggio sul pulsante."
+     ]
+    },
+    {
+     "h3": "Il display mostra solo rosso",
+     "id": "only-red"
+    },
+    {
+     "p": [
+      "L’immagine è tutta rossa, mancano verde e blu, anche sul logo e sulle immagini di prova. Allora il display non riceve abbastanza corrente: all’interno dell’apparecchio è collegato solo il cavo piatto, non il cavo di alimentazione. Il cavo di alimentazione all’interno dell’apparecchio deve essere collegato ai morsetti a vite del Matrix Portal. Scolleghi l’apparecchio dalla rete, colleghi lì il cavo e riavvii il display. Se l’immagine resta rossa, ci contatti."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faq",
+   "title": "Domande frequenti",
+   "blocks": [
+    {
+     "h3": "Perché dopo un aggiornamento un pannello mostra un suo codice QR?",
+     "id": "own-qr"
+    },
+    {
+     "p": [
+      "La sua versione non corrisponde più alle altre. Installi la nuova versione anche sugli altri pannelli, uno alla volta, come descritto in ",
+      {
+       "i": "Installare una nuova versione"
+      },
+      "."
+     ]
+    },
+    {
+     "h3": "Cosa succede se un pannello resta senza corrente?",
+     "id": "power"
+    },
+    {
+     "p": [
+      "Gli altri continuano. Può volerci circa mezzo minuto. Se la gara era in pausa, potrebbe vedere un codice QR al posto della gara: lo scansioni una volta e la gara torna."
+     ]
+    },
+    {
+     "h3": "E se il router non è pronto all’accensione?"
+    },
+    {
+     "p": [
+      "Se un pannello già installato non trova il suo Wi-Fi, riapre il suo hotspot. Finché nessun telefono è collegato, riprova da solo ogni 5 minuti."
+     ]
+    },
+    {
+     "h3": "E se un pannello non si avvia più?"
+    },
+    {
+     "p": [
+      "Allora va riprogrammato dalla presa USB. Contattaci."
+     ]
+    },
+    {
+     "h3": "Chi può comandare?"
+    },
+    {
+     "p": [
+      "Chiunque sia sullo stesso Wi-Fi può guardare, ma comanda solo chi ha avuto il codice. Così gli spettatori restano lontani dai pulsanti, ma non è una protezione completa: usi un Wi-Fi di fiducia o un proprio hotspot."
+     ]
+    },
+    {
+     "h3": "Serve internet in palestra?"
+    },
+    {
+     "p": [
+      "No. Durante il gioco tutto gira sui pannelli, senza server né cloud. Il Wi-Fi ha bisogno di internet solo per caricare una nuova versione."
+     ]
+    },
+    {
+     "h3": "Quanti telefoni possono comandare insieme?"
+    },
+    {
+     "p": [
+      "Fino a tre. Si dividono il lavoro, per esempio i 24 secondi, il cronometro e il punteggio. Un tablet può anche fare tutto da solo."
+     ]
+    },
+    {
+     "h3": "Quali sport?"
+    },
+    {
+     "p": [
+      {
+       "term": "Basket secondo le regole FIBA",
+       "note": "GAMiq segue le regole FIBA per quanto possibile. La FIBA non ha né provato né accreditato ufficialmente GAMiq."
+      },
+      ", ",
+      {
+       "term": "judo secondo le regole IJF e DJB",
+       "note": "GAMiq segue le regole IJF e DJB per quanto possibile. Nessuna delle due federazioni ha provato né accreditato ufficialmente GAMiq."
+      },
+      ", circuit training, cronometro e timer a intervalli. Altri sono previsti e arriveranno sui pannelli con una nuova versione."
+     ]
+    },
+    {
+     "h3": "Più campi insieme?"
+    },
+    {
+     "p": [
+      "Sì. Sullo stesso Wi-Fi possono funzionare più sistemi, per esempio uno per campo. Dia a ognuno il suo nome nei comandi."
+     ]
+    },
+    {
+     "h3": "Che lingua parla GAMiq?"
+    },
+    {
+     "p": [
+      "La sceglie nei comandi alla voce ",
+      {
+       "i": "Lingua"
+      },
+      "; vale per i comandi e per i testi dei pannelli."
+     ]
+    },
+    {
+     "h3": "Quanto costa?"
+    },
+    {
+     "p": [
+      "Dipende da cosa Le serve: un kit, apparecchi pronti o una via di mezzo. ",
+      {
+       "site": "kontakt",
+       "label": "Ci scriva"
+      },
+      " e lo vediamo insieme."
+     ]
+    }
+   ]
+  }
+ ]
+}

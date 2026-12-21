@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "version": "4.11.1",
+ "date": "2026-12-21",
+ "lang": "pl",
+ "major": 4,
+ "summary": [
+  "GAMiq ma dwa nowe kolory paneli i lepiej radzi sobie z utratą Wi-Fi"
+ ],
+ "intro": [
+  [
+   "GAMiq ma dwa nowe kolory paneli i lepiej radzi sobie z utratą Wi-Fi. Działa ze wszystkimi panelami w wersji 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nowości",
+   "items": [
+    {
+     "title": "Żółte i białe panele",
+     "text": [
+      "Panel może być teraz żółty lub biały. Oba kolory mają nazwy we wszystkich siedmiu językach."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Ulepszenia",
+   "items": [
+    {
+     "title": "Forma grzecznościowa",
+     "text": [
+      "W języku niemieckim, włoskim, niderlandzkim i polskim panele i strona na telefonie używają teraz formy grzecznościowej, tak jak instrukcja."
+     ]
+    },
+    {
+     "title": "Instrukcja",
+     "text": [
+      "Nowy wpis pomaga, gdy panel pokazuje tylko czerwień: zwykle panel nie ma wtedy zasilania."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Poprawki",
+   "items": [
+    {
+     "title": "Utrata Wi-Fi na stronie telefonu",
+     "text": [
+      "Gdy Wi-Fi zniknie, polecenie kończy się po kilku sekundach komunikatem o błędzie zamiast czekać."
+     ]
+    },
+    {
+     "title": "Polecenia z niektórych przeglądarek",
+     "text": [
+      "Żądania z niektórych przeglądarek i aplikacji docierają teraz w całości. Błędne żądania są odrzucane zamiast być ucinane."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Warto wiedzieć",
+   "items": [
+    {
+     "title": "Zaktualizuj wszystkie panele",
+     "text": [
+      "Nowe kolory pojawiają się na panelu dopiero po jego aktualizacji; wcześniej pokazuje szarość."
+     ]
+    },
+    {
+     "title": "Aktualizacja",
+     "text": [
+      "Panele w wersji 4 aktualizują się przez Wi-Fi i zachowują ustawienia, kalibrację i parowanie."
+     ]
+    },
+    {
+     "title": "Rzadki restart",
+     "text": [
+      "W długich testach panel czasem raz uruchomił się ponownie z powodu zbyt słabego zasilania. Przyczyna jest nadal badana."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

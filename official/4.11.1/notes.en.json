@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "version": "4.11.1",
+ "date": "2026-12-21",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "GAMiq has two new unit colours and handles a lost WiFi better"
+ ],
+ "intro": [
+  [
+   "GAMiq has two new unit colours and handles a lost WiFi better. Works with all version 4 units."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "Yellow and white units",
+     "text": [
+      "A unit can now be yellow or white. Both colours have names in all seven languages."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Formal address",
+     "text": [
+      "In German, Italian, Dutch and Polish the displays and the phone page now address you formally, as the manual does."
+     ]
+    },
+    {
+     "title": "Manual",
+     "text": [
+      "A new entry helps when a display shows only red: usually the panel has no power supply."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Fixed",
+   "items": [
+    {
+     "title": "Lost WiFi on the phone page",
+     "text": [
+      "When the WiFi is lost, a command now ends with the failure notice after a few seconds instead of waiting."
+     ]
+    },
+    {
+     "title": "Commands from some browsers",
+     "text": [
+      "Requests from some browsers and apps now arrive complete. Faulty requests are refused instead of being cut off."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Update all displays",
+     "text": [
+      "The new colours appear on a display only after it was updated; until then it shows grey."
+     ]
+    },
+    {
+     "title": "Updating",
+     "text": [
+      "Units on version 4 update over WiFi and keep their settings, calibration and pairing."
+     ]
+    },
+    {
+     "title": "Rare restart",
+     "text": [
+      "In long tests a unit sometimes restarted once because of low power. The cause is still being investigated."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "version": "4.11.1",
+ "date": "2026-12-21",
+ "lang": "es",
+ "major": 4,
+ "summary": [
+  "GAMiq tiene dos colores de pantalla nuevos y maneja mejor la pérdida del Wi-Fi"
+ ],
+ "intro": [
+  [
+   "GAMiq tiene dos colores de pantalla nuevos y maneja mejor la pérdida del Wi-Fi. Funciona con todas las pantallas de la versión 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nuevo",
+   "items": [
+    {
+     "title": "Pantallas amarillas y blancas",
+     "text": [
+      "Una pantalla ahora puede ser amarilla o blanca. Ambos colores tienen nombre en los siete idiomas."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Mejorado",
+   "items": [
+    {
+     "title": "Trato de usted",
+     "text": [
+      "En alemán, italiano, neerlandés y polaco, las pantallas y la página del teléfono ahora tratan de usted, como el manual."
+     ]
+    },
+    {
+     "title": "Manual",
+     "text": [
+      "Una entrada nueva ayuda cuando una pantalla solo muestra rojo: normalmente al panel le falta la alimentación."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Corregido",
+   "items": [
+    {
+     "title": "Wi-Fi perdido en la página del teléfono",
+     "text": [
+      "Si se pierde el Wi-Fi, un comando termina a los pocos segundos con el aviso de error en lugar de esperar."
+     ]
+    },
+    {
+     "title": "Comandos de algunos navegadores",
+     "text": [
+      "Las solicitudes de algunos navegadores y aplicaciones ahora llegan completas. Las solicitudes defectuosas se rechazan en lugar de cortarse."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Conviene saber",
+   "items": [
+    {
+     "title": "Actualice todas las pantallas",
+     "text": [
+      "Los colores nuevos aparecen en una pantalla solo después de actualizarla; hasta entonces muestra gris."
+     ]
+    },
+    {
+     "title": "Actualizar",
+     "text": [
+      "Las pantallas de la versión 4 se actualizan por Wi-Fi y conservan ajustes, calibración y vinculación."
+     ]
+    },
+    {
+     "title": "Reinicio poco frecuente",
+     "text": [
+      "En pruebas largas, una pantalla se reinició alguna vez por falta de corriente. La causa aún se está investigando."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

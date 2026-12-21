@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "version": "4.11.1",
+ "date": "2026-12-21",
+ "lang": "it",
+ "major": 4,
+ "summary": [
+  "GAMiq ha due nuovi colori per i pannelli e gestisce meglio la perdita del Wi-Fi"
+ ],
+ "intro": [
+  [
+   "GAMiq ha due nuovi colori per i pannelli e gestisce meglio la perdita del Wi-Fi. Funziona con tutti i pannelli della versione 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nuovo",
+   "items": [
+    {
+     "title": "Pannelli gialli e bianchi",
+     "text": [
+      "Un pannello può ora essere giallo o bianco. Entrambi i colori hanno un nome in tutte e sette le lingue."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Migliorato",
+   "items": [
+    {
+     "title": "Forma di cortesia",
+     "text": [
+      "In tedesco, italiano, olandese e polacco i pannelli e la pagina sul telefono usano ora la forma di cortesia, come il manuale."
+     ]
+    },
+    {
+     "title": "Manuale",
+     "text": [
+      "Una nuova voce aiuta quando un pannello mostra solo rosso: di solito al pannello manca l’alimentazione."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Corretto",
+   "items": [
+    {
+     "title": "Wi-Fi perso sulla pagina del telefono",
+     "text": [
+      "Se il Wi-Fi si perde, un comando termina dopo pochi secondi con l’avviso di errore invece di attendere."
+     ]
+    },
+    {
+     "title": "Comandi da alcuni browser",
+     "text": [
+      "Le richieste di alcuni browser e app ora arrivano complete. Le richieste difettose vengono rifiutate invece di essere troncate."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Buono a sapersi",
+   "items": [
+    {
+     "title": "Aggiornate tutti i pannelli",
+     "text": [
+      "I nuovi colori compaiono su un pannello solo dopo il suo aggiornamento; fino ad allora mostra il grigio."
+     ]
+    },
+    {
+     "title": "Aggiornamento",
+     "text": [
+      "I pannelli della versione 4 si aggiornano via Wi-Fi e conservano impostazioni, calibrazione e abbinamento."
+     ]
+    },
+    {
+     "title": "Riavvio raro",
+     "text": [
+      "In prove lunghe un pannello si è talvolta riavviato una volta per poca alimentazione. La causa è ancora in esame."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

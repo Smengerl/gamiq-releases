@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "version": "4.11.1",
+ "date": "2026-12-21",
+ "lang": "de",
+ "major": 4,
+ "summary": [
+  "GAMiq hat zwei neue Gerätefarben und geht besser mit einem verlorenen WLAN um"
+ ],
+ "intro": [
+  [
+   "GAMiq hat zwei neue Gerätefarben und geht besser mit einem verlorenen WLAN um. Funktioniert mit allen Anzeigen der Version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Gelbe und weiße Anzeigen",
+     "text": [
+      "Eine Anzeige kann jetzt gelb oder weiß sein. Beide Farben haben Namen in allen sieben Sprachen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Ansprache mit Sie",
+     "text": [
+      "Auf Deutsch, Italienisch, Niederländisch und Polnisch sprechen Anzeigen und Seite am Handy Sie jetzt förmlich an, wie die Anleitung."
+     ]
+    },
+    {
+     "title": "Anleitung",
+     "text": [
+      "Ein neuer Eintrag hilft, wenn eine Anzeige nur Rot zeigt: Meist fehlt dem Panel dann die Stromversorgung."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Behoben",
+   "items": [
+    {
+     "title": "Verlorenes WLAN auf der Handyseite",
+     "text": [
+      "Geht das WLAN verloren, endet ein Befehl nach wenigen Sekunden mit der Fehlermeldung, statt zu warten."
+     ]
+    },
+    {
+     "title": "Befehle von manchen Browsern",
+     "text": [
+      "Anfragen mancher Browser und Apps kommen jetzt vollständig an. Fehlerhafte Anfragen werden abgewiesen, statt abgeschnitten zu werden."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Alle Anzeigen aktualisieren",
+     "text": [
+      "Die neuen Farben erscheinen auf einer Anzeige erst nach deren Aktualisierung; bis dahin zeigt sie Grau."
+     ]
+    },
+    {
+     "title": "Aktualisieren",
+     "text": [
+      "Anzeigen der Version 4 aktualisieren über WLAN und behalten Einstellungen, Farbabgleich und Koppelung."
+     ]
+    },
+    {
+     "title": "Seltener Neustart",
+     "text": [
+      "In langen Tests startete eine Anzeige manchmal einmal wegen zu wenig Strom neu. Die Ursache wird noch untersucht."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}
