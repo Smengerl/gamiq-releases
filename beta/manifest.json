@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "channel": "beta",
+ "version": "4.12.0-beta.16",
+ "images": [
+  {
+   "hw": "mps3-64",
+   "url": "https://smengerl.github.io/gamiq-releases/beta/4.12.0-beta.16/gamiq-mps3-64-4.12.0-beta.16.bin",
+   "size": 2478288,
+   "sha256": "4c8baf921776ea9d606225f3cb639b2db44ec90a9de22d7cff8bd4c083303bd1",
+   "min_version": "2.0.0-0"
+  }
+ ]
+}
