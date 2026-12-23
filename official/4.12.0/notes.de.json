@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "version": "4.12.0",
+ "date": "2026-12-23",
+ "lang": "de",
+ "major": 4,
+ "summary": [
+  "Mit GAMiq läuft das Spiel weiter, wenn eine Anzeige ausfällt, der Einrichtungs-Hotspot ist geschützt, und die Seiten sehen einheitlich aus"
+ ],
+ "intro": [
+  [
+   "Mit GAMiq läuft das Spiel weiter, wenn eine Anzeige ausfällt, der Einrichtungs-Hotspot ist geschützt, und die Seiten sehen einheitlich aus. Funktioniert mit allen Anzeigen der Version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Spiel läuft bei einem Ausfall weiter",
+     "text": [
+      "Fällt eine Anzeige aus, übernimmt eine andere automatisch das Spiel, und das Handy wechselt bei Bedarf zu ihr. Kommt die ausgefallene zurück, steigt sie selbstständig wieder ein."
+     ]
+    },
+    {
+     "title": "Geschützter Einrichtungs-Hotspot",
+     "text": [
+      "Der Hotspot hat jetzt ein Passwort. Die Anzeige zeigt es, und der QR-Code verbindet das Handy direkt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Ein Aussehen",
+     "text": [
+      "Handyseite und Einrichtungsseite sehen jetzt gleich aus. Die Einrichtungsseite ist einfacher zu bedienen und in der Sprache Ihrer Anzeige verfügbar."
+     ]
+    },
+    {
+     "title": "Sicherere Einrichtungsseite",
+     "text": [
+      "Die Einrichtungsseite bietet das Hochladen von Firmware und das Löschen der Anzeige nicht mehr an."
+     ]
+    },
+    {
+     "title": "Klarere Hilfe beim Ausfall einer Anzeige",
+     "text": [
+      "Verliert das Handy die Verbindung, erklärt die Seite das und was zu tun ist. Zeiten bleiben stehen, Spieltasten sind gesperrt, Signale ertönen weiter."
+     ]
+    },
+    {
+     "title": "Anleitung",
+     "text": [
+      "Kleinere Korrekturen, und die Ersteinrichtung des WLANs ist nun auch dokumentiert."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Behoben",
+   "items": [
+    {
+     "title": "Führung wird richtig übernommen",
+     "text": [
+      "Ab drei Anzeigen folgen die übrigen jetzt dem neuen Master, statt dass eine von ihnen selbst übernimmt."
+     ]
+    },
+    {
+     "title": "Keine verspätete Hupe",
+     "text": [
+      "Nach dem Entsperren des Handys ertönt kein Signal mehr nachträglich."
+     ]
+    },
+    {
+     "title": "Keine falsche Update-Meldung",
+     "text": [
+      "Beim Öffnen der Details steht nicht mehr, dass ein Update läuft, während die Anzeige nur danach sucht."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Aktualisieren",
+     "text": [
+      "Aktualisieren Sie alle Anzeigen. Version 4 aktualisiert über WLAN und behält Einstellungen, Farbabgleich und Koppelung."
+     ]
+    },
+    {
+     "title": "Falls das Handy nicht folgt",
+     "text": [
+      "Scannen Sie den QR-Code an einer Anzeige neu."
+     ]
+    },
+    {
+     "title": "Passwort beim Einrichten",
+     "text": [
+      "Jeder Start der Anzeige erzeugt ein neues Passwort für das Einrichtungs-WLAN. Haben Sie das alte WLAN gespeichert, entfernen Sie es und verbinden Sie sich neu mit dem gezeigten Passwort."
+     ]
+    },
+    {
+     "title": "Seltener Neustart",
+     "text": [
+      "In langen Tests startete eine Anzeige manchmal einmal wegen zu wenig Strom neu. Die Ursache wird noch untersucht."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "version": "4.12.0",
+ "date": "2026-12-23",
+ "lang": "pl",
+ "major": 4,
+ "summary": [
+  "Z GAMiq gra trwa dalej, gdy panel ulegnie awarii, sieć do konfiguracji jest zabezpieczona, a strony mają wspólny wygląd"
+ ],
+ "intro": [
+  [
+   "Z GAMiq gra trwa dalej, gdy panel ulegnie awarii, sieć do konfiguracji jest zabezpieczona, a strony mają wspólny wygląd. Działa ze wszystkimi panelami w wersji 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nowości",
+   "items": [
+    {
+     "title": "Gra trwa mimo awarii panelu",
+     "text": [
+      "Inny panel automatycznie przejmuje grę, a telefon w razie potrzeby przełącza się na niego. Gdy uszkodzony panel wróci, sam dołącza z powrotem do gry."
+     ]
+    },
+    {
+     "title": "Zabezpieczona sieć konfiguracji",
+     "text": [
+      "Hotspot ma teraz hasło. Panel je wyświetla, a kod QR od razu łączy telefon."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Ulepszenia",
+   "items": [
+    {
+     "title": "Jeden wygląd",
+     "text": [
+      "Strona na telefonie i strona konfiguracji wyglądają teraz tak samo. Konfiguracja jest prostsza i dostępna w języku panelu."
+     ]
+    },
+    {
+     "title": "Bezpieczniejsza konfiguracja",
+     "text": [
+      "Strona konfiguracji nie pozwala już wgrywać oprogramowania ani czyścić panelu."
+     ]
+    },
+    {
+     "title": "Jaśniejsza pomoc przy awarii panelu",
+     "text": [
+      "Gdy telefon straci połączenie, strona to wyjaśnia i podpowiada, co zrobić. Czasy stoją, przyciski gry są zablokowane, sygnały brzmią."
+     ]
+    },
+    {
+     "title": "Instrukcja",
+     "text": [
+      "Drobne poprawki, a pierwsza konfiguracja Wi-Fi jest teraz także opisana."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Poprawki",
+   "items": [
+    {
+     "title": "Prowadzenie przejmowane poprawnie",
+     "text": [
+      "Przy trzech lub więcej panelach pozostałe idą teraz za nowym Masterem, zamiast aby któryś sam przejmował prowadzenie."
+     ]
+    },
+    {
+     "title": "Bez spóźnionej syreny",
+     "text": [
+      "Po odblokowaniu telefonu żaden sygnał nie rozlega się już z opóźnieniem."
+     ]
+    },
+    {
+     "title": "Bez fałszywej informacji o aktualizacji",
+     "text": [
+      "Otwarcie szczegółów nie pokazuje już trwającej aktualizacji, gdy panel tylko jej szuka."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Warto wiedzieć",
+   "items": [
+    {
+     "title": "Aktualizacja",
+     "text": [
+      "Zaktualizuj wszystkie panele. Wersja 4 aktualizuje się przez Wi-Fi i zachowuje ustawienia, kalibrację i parowanie."
+     ]
+    },
+    {
+     "title": "Gdy telefon się nie przełączy",
+     "text": [
+      "Zeskanuj ponownie kod QR na panelu."
+     ]
+    },
+    {
+     "title": "Hasło do konfiguracji",
+     "text": [
+      "Każde uruchomienie panelu tworzy nowe hasło do sieci konfiguracji. Jeśli telefon zapamiętał starą sieć, usuń ją i połącz się ponownie z hasłem pokazanym na panelu."
+     ]
+    },
+    {
+     "title": "Rzadki restart",
+     "text": [
+      "W długich testach panel czasem raz uruchomił się ponownie z powodu zbyt słabego zasilania. Przyczyna jest nadal badana."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

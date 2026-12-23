@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "version": "4.12.0",
+ "date": "2026-12-23",
+ "lang": "es",
+ "major": 4,
+ "summary": [
+  "Con GAMiq el partido sigue si falla una pantalla, la red de configuración está protegida y las páginas tienen un mismo aspecto"
+ ],
+ "intro": [
+  [
+   "Con GAMiq el partido sigue si falla una pantalla, la red de configuración está protegida y las páginas tienen un mismo aspecto. Funciona con todas las pantallas de la versión 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nuevo",
+   "items": [
+    {
+     "title": "El partido sigue si falla una pantalla",
+     "text": [
+      "Otra pantalla toma el partido automáticamente y el teléfono pasa a ella si hace falta. Cuando la pantalla averiada vuelve, se une de nuevo al partido por sí sola."
+     ]
+    },
+    {
+     "title": "Red de configuración protegida",
+     "text": [
+      "El hotspot tiene ahora una clave. La pantalla la muestra y el código QR conecta el teléfono directamente."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Mejorado",
+   "items": [
+    {
+     "title": "Un mismo aspecto",
+     "text": [
+      "La página del teléfono y la de configuración se ven iguales. La de configuración es más fácil de usar y está en el idioma de su pantalla."
+     ]
+    },
+    {
+     "title": "Configuración más segura",
+     "text": [
+      "La página de configuración ya no ofrece cargar firmware ni borrar la pantalla."
+     ]
+    },
+    {
+     "title": "Ayuda más clara si falla una pantalla",
+     "text": [
+      "Si el teléfono pierde la conexión, la página lo explica y dice qué hacer. Los tiempos se detienen, los botones se bloquean y las señales suenan."
+     ]
+    },
+    {
+     "title": "Manual",
+     "text": [
+      "Pequeñas correcciones, y la primera configuración Wi-Fi ahora también está documentada."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Corregido",
+   "items": [
+    {
+     "title": "El mando se toma correctamente",
+     "text": [
+      "Con tres o más pantallas, las demás siguen ahora al nuevo Master en lugar de que una de ellas tome el mando por su cuenta."
+     ]
+    },
+    {
+     "title": "Sin bocina con retraso",
+     "text": [
+      "Al desbloquear el teléfono ya no suena ninguna señal con retraso."
+     ]
+    },
+    {
+     "title": "Sin falso aviso de actualización",
+     "text": [
+      "Al abrir los detalles ya no se indica que hay una actualización en curso cuando solo se está buscando."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Conviene saber",
+   "items": [
+    {
+     "title": "Actualizar",
+     "text": [
+      "Actualice todas las pantallas. La versión 4 se actualiza por Wi-Fi y conserva ajustes, calibración y vinculación."
+     ]
+    },
+    {
+     "title": "Si el teléfono no sigue",
+     "text": [
+      "Escanee de nuevo el código QR de una pantalla."
+     ]
+    },
+    {
+     "title": "Clave de configuración",
+     "text": [
+      "Cada arranque de la pantalla crea una clave nueva para su red de configuración. Si guardó la red anterior, bórrela y conéctese de nuevo con la clave que muestra la pantalla."
+     ]
+    },
+    {
+     "title": "Reinicio poco frecuente",
+     "text": [
+      "En pruebas largas, una pantalla se reinició alguna vez por falta de corriente. La causa aún se está investigando."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

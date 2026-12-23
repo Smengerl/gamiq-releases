@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "version": "4.12.0",
+ "date": "2026-12-23",
+ "lang": "it",
+ "major": 4,
+ "summary": [
+  "Con GAMiq la partita continua se un pannello si guasta, la rete di configurazione è protetta e le pagine hanno lo stesso aspetto"
+ ],
+ "intro": [
+  [
+   "Con GAMiq la partita continua se un pannello si guasta, la rete di configurazione è protetta e le pagine hanno lo stesso aspetto. Funziona con tutti i pannelli della versione 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nuovo",
+   "items": [
+    {
+     "title": "La partita continua anche con un guasto",
+     "text": [
+      "Un altro pannello prende automaticamente la partita e il telefono passa a quello se serve. Quando il pannello guasto ritorna, rientra in partita da solo."
+     ]
+    },
+    {
+     "title": "Rete di configurazione protetta",
+     "text": [
+      "L’hotspot ora ha una password. Il pannello la mostra e il codice QR collega subito il telefono."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Migliorato",
+   "items": [
+    {
+     "title": "Un unico aspetto",
+     "text": [
+      "La pagina del telefono e quella di configurazione sono ora uguali. La configurazione è più semplice e nella lingua del vostro pannello."
+     ]
+    },
+    {
+     "title": "Configurazione più sicura",
+     "text": [
+      "La pagina di configurazione non offre più di caricare firmware né di cancellare il pannello."
+     ]
+    },
+    {
+     "title": "Aiuto più chiaro se un pannello si guasta",
+     "text": [
+      "Se il telefono perde la connessione, la pagina lo spiega e dice cosa fare. I tempi si fermano, i tasti di gioco sono bloccati, i segnali suonano."
+     ]
+    },
+    {
+     "title": "Manuale",
+     "text": [
+      "Piccole correzioni, e ora è descritta anche la prima configurazione Wi-Fi."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Corretto",
+   "items": [
+    {
+     "title": "Il comando passa correttamente",
+     "text": [
+      "Con tre o più pannelli, gli altri ora seguono il nuovo Master invece che uno di loro prenda il comando da solo."
+     ]
+    },
+    {
+     "title": "Nessuna sirena in ritardo",
+     "text": [
+      "Allo sblocco del telefono non suona più alcun segnale a posteriori."
+     ]
+    },
+    {
+     "title": "Nessun falso avviso di aggiornamento",
+     "text": [
+      "Aprendo i dettagli non compare più che un aggiornamento è in corso quando il pannello lo sta solo cercando."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Buono a sapersi",
+   "items": [
+    {
+     "title": "Aggiornamento",
+     "text": [
+      "Aggiornate tutti i pannelli. La versione 4 si aggiorna via Wi-Fi e conserva impostazioni, calibrazione e abbinamento."
+     ]
+    },
+    {
+     "title": "Se il telefono non segue",
+     "text": [
+      "Scansionate di nuovo il codice QR di un pannello."
+     ]
+    },
+    {
+     "title": "Password di configurazione",
+     "text": [
+      "Ogni avvio del pannello crea una nuova password per la sua rete. Se avete salvato la rete precedente, eliminatela e ricollegatevi con la password mostrata sul pannello."
+     ]
+    },
+    {
+     "title": "Riavvio raro",
+     "text": [
+      "In prove lunghe un pannello si è talvolta riavviato una volta per poca alimentazione. La causa è ancora in esame."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

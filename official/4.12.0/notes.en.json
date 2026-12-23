@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "version": "4.12.0",
+ "date": "2026-12-23",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "With GAMiq the game goes on when a display fails, protects its set-up WiFi and gets one common look"
+ ],
+ "intro": [
+  [
+   "With GAMiq the game goes on when a display fails, protects its set-up WiFi and gets one common look. Works with all version 4 units."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "The game goes on if a display fails",
+     "text": [
+      "Another display takes over the game by itself, and the phone switches to it if needed. When the failed display comes back, it joins the game again on its own."
+     ]
+    },
+    {
+     "title": "Protected set-up WiFi",
+     "text": [
+      "The set-up hotspot now has a password. The display shows it, and the QR code connects the phone straight away."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "One look",
+     "text": [
+      "The phone page and the set-up page now look alike. The set-up page is easier to use and comes in the language of your display."
+     ]
+    },
+    {
+     "title": "Safer set-up page",
+     "text": [
+      "The set-up page no longer offers to upload firmware or to erase the display."
+     ]
+    },
+    {
+     "title": "Clearer help when a display fails",
+     "text": [
+      "If the phone loses the connection, the page explains it and what to do. Times stop, the game buttons are locked, the signals still sound."
+     ]
+    },
+    {
+     "title": "Manual",
+     "text": [
+      "Small corrections, and the first WiFi set-up is now documented too."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Fixed",
+   "items": [
+    {
+     "title": "Lead taken over correctly",
+     "text": [
+      "With three or more displays, the others now follow the new Master instead of one of them taking over on its own."
+     ]
+    },
+    {
+     "title": "No late horn",
+     "text": [
+      "When the phone is unlocked, no signal sounds after the fact any more."
+     ]
+    },
+    {
+     "title": "No false update message",
+     "text": [
+      "Opening a display's details no longer says that an update is running while it only looks for one."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Updating",
+     "text": [
+      "Update all displays. Units on version 4 update over WiFi and keep their settings, calibration and pairing."
+     ]
+    },
+    {
+     "title": "If the phone does not follow",
+     "text": [
+      "Scan the QR code on a display again."
+     ]
+    },
+    {
+     "title": "Set-up password",
+     "text": [
+      "Every start of the display creates a new password for its set-up WiFi. If your phone saved the old network, remove it and connect again with the password on the display."
+     ]
+    },
+    {
+     "title": "Rare restart",
+     "text": [
+      "In long tests a unit sometimes restarted once because of low power. The cause is still being investigated."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

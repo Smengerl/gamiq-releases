@@ -1,0 +1,407 @@
+{
+ "schema": 1,
+ "version": "4.12.0",
+ "lang": "pl",
+ "title": "Instrukcja GAMiq",
+ "intro": [
+  {
+   "p": [
+    "Jak ustawić GAMiq, skonfigurować go i pomóc sobie, gdy coś nie działa. Obsługę w trakcie meczu wyjaśnia ",
+    {
+     "i": "Samouczek"
+    },
+    " na telefonie, tuż obok przycisków."
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "id": "what-you-need",
+   "title": "Co jest potrzebne",
+   "blocks": [
+    {
+     "ul": [
+      [
+       "Jednego lub kilku paneli GAMiq (najwyżej pięć na mecz). Każdy potrzebuje zasilania: przez USB lub z wbudowanego zasilacza."
+      ],
+      [
+       "Sieci Wi-Fi, na przykład klubowej, i hasła do niej. Może być też hotspot z telefonu. Potrzebna jest sieć 2,4 GHz, którą ma prawie każdy router."
+      ],
+      [
+       "Telefonu lub tabletu. Nie trzeba instalować żadnej aplikacji, wystarczy przeglądarka."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "first-start",
+   "title": "Ustaw raz",
+   "blocks": [
+    {
+     "p": [
+      "Te kroki wykonuje się tylko za pierwszym razem, dla każdego panelu."
+     ]
+    },
+    {
+     "h3": "1. Proszę włączyć panel i połączyć telefon"
+    },
+    {
+     "p": [
+      "Panel tworzy własną małą sieć Wi-Fi, hotspot. Pokazuje na zmianę nazwę hotspotu i kod QR. Proszę skierować aparat telefonu na kod QR albo wybrać nazwę w ustawieniach Wi-Fi telefonu. Po zeskanowaniu kodu QR telefon łączy się od razu. Jeśli wybierają Państwo nazwę ręcznie, proszę wpisać hasło pokazane pod nią na panelu. Po każdym włączeniu jest nowe: jeśli telefon przestaje się łączyć, proszę usunąć na nim zapisaną sieć i zeskanować kod ponownie."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/hotspot_text-pl.png",
+      "alt": "Panel pokazuje nazwę swojego hotspotu"
+     }
+    },
+    {
+     "img": {
+      "src": "img/qr_hotspot-pl.png",
+      "alt": "Panel pokazuje kod QR swojego hotspotu"
+     }
+    },
+    {
+     "h3": "2. Proszę wybrać swoją sieć Wi-Fi"
+    },
+    {
+     "p": [
+      "Na telefonie otworzy się strona ustawień. Proszę dotknąć ",
+      {
+       "i": "Ustaw Wi-Fi"
+      },
+      ", wybrać sieć, wpisać hasło i dotknąć ",
+      {
+       "i": "Zapisz"
+      },
+      ". Jeśli strona nie otworzy się sama, proszę wpisać w przeglądarce ",
+      {
+       "b": "192.168.4.1"
+      },
+      "."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/portal_menu-pl.png",
+      "alt": "Strona konfiguracji na telefonie"
+     }
+    },
+    {
+     "img": {
+      "src": "img/portal_wifi-pl.png",
+      "alt": "Lista sieci Wi-Fi, a pod nią nazwa, hasło i zapis"
+     }
+    },
+    {
+     "h3": "3. Proszę chwilę poczekać"
+    },
+    {
+     "p": [
+      "Panel uruchomi się ponownie i połączy. Zielony znaczek oznacza, że się udało. Jeśli hotspot pojawi się znowu, proszę sprawdzić hasło i powtórzyć kroki 1 i 2."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/connected-pl.png",
+      "alt": "Zielony znaczek: panel połączony z Wi-Fi"
+     }
+    }
+   ]
+  },
+  {
+   "id": "every-start",
+   "title": "Przed każdym meczem",
+   "blocks": [
+    {
+     "h3": "1. Proszę włączyć wszystkie panele"
+    },
+    {
+     "p": [
+      "Po około dziesięciu sekundach znajdą się nawzajem. Nic nie trzeba wybierać ani ustawiać."
+     ]
+    },
+    {
+     "h3": "2. Proszę zeskanować kod QR"
+    },
+    {
+     "p": [
+      "Proszę połączyć telefon z tą samą siecią Wi-Fi co panele. Potem zeskanować kod QR z panelu: otworzy się sterowanie i telefon może obsługiwać."
+     ]
+    },
+    {
+     "p": [
+      "Jeśli skanowanie nie działa, proszę wpisać w przeglądarce cyfry spod kodu QR (w przykładzie 192.168.178.68), a potem sześciocyfrowy kod."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/qr_master-pl.png",
+      "alt": "Kod QR, adres i kod pod spodem (wartości przykładowe)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "update",
+   "title": "Instalacja nowej wersji",
+   "blocks": [
+    {
+     "p": [
+      "Nowe funkcje i nowe typy gry trafiają na panele przez Wi-Fi. Nie trzeba kabli, narzędzi ani technika."
+     ]
+    },
+    {
+     "h3": "Uruchomienie aktualizacji"
+    },
+    {
+     "p": [
+      "Proszę otworzyć sterowanie na telefonie i dotknąć ",
+      {
+       "i": "Ustawienia"
+      },
+      " (koło zębate). Przy panelu do aktualizacji proszę dotknąć ",
+      {
+       "i": "Aktualizuj"
+      },
+      ". Wi-Fi musi mieć internet i nie może trwać mecz. Panel pokazuje postęp."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_load-pl.png",
+      "alt": "Aktualizacja trwa: pierścień się wypełnia"
+     }
+    },
+    {
+     "h3": "Zielony znaczek: gotowe"
+    },
+    {
+     "p": [
+      "Panel ma nową wersję."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_done-pl.png",
+      "alt": "Zielony znaczek: aktualizacja się udała"
+     }
+    },
+    {
+     "h3": "Czerwony krzyżyk: nie udało się"
+    },
+    {
+     "p": [
+      "Pod krzyżykiem widać przyczynę. Panel działa dalej ze starą wersją. Proszę sprawdzić połączenie z internetem i spróbować ponownie."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_failed-pl.png",
+      "alt": "Czerwony krzyżyk z przyczyną błędu"
+     }
+    },
+    {
+     "h3": "„Powrót do” i numer"
+    },
+    {
+     "p": [
+      "Nowa wersja nie uruchomiła się poprawnie. Panel sam wrócił do starej i działa jak wcześniej."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_back-pl.png",
+      "alt": "Panel wrócił do starej wersji"
+     }
+    }
+   ]
+  },
+  {
+   "id": "troubleshooting",
+   "title": "Gdy coś nie działa",
+   "blocks": [
+    {
+     "h3": "Utracono połączenie",
+     "id": "connection"
+    },
+    {
+     "p": [
+      "Jeśli telefon pokazuje „Utracono połączenie” albo czas stoi w miejscu, nie łączy się z panelami. Proszę sprawdzić, czy jest w tej samej sieci Wi-Fi. Mecz na panelach trwa dalej."
+     ]
+    },
+    {
+     "h3": "Brak dźwięku",
+     "id": "sound"
+    },
+    {
+     "p": [
+      "Panele nie mają głośnika, dźwięk wychodzi z telefonu."
+     ]
+    },
+    {
+     "ul": [
+      [
+       "W razie potrzeby proszę połączyć z telefonem głośnik Bluetooth."
+      ],
+      [
+       "Proszę włączyć dźwięk w sterowaniu i po załadowaniu raz dotknąć strony."
+      ],
+      [
+       "Proszę trzymać sterowanie otwarte na wierzchu. Zablokowany telefon milczy: przed meczem proszę ustawić blokadę ekranu na najdłuższy czas lub ją wyłączyć."
+      ]
+     ]
+    },
+    {
+     "h3": "Telefon się nie paruje",
+     "id": "pairing"
+    },
+    {
+     "p": [
+      {
+       "b": "Kod QR nie jest rozpoznawany:"
+      },
+      " z bliska niektóre aparaty źle czytają punkty świetlne. Proszę trzymać telefon w odległości od jednego do trzech metrów albo wpisać w przeglądarce cyfry spod kodu QR."
+     ]
+    },
+    {
+     "p": [
+      {
+       "b": "Kod jest odrzucany:"
+      },
+      " proszę użyć kodu widocznego pod kodem QR panelu. Po kilku błędnych próbach wpisywanie jest na chwilę zablokowane; proszę poczekać, aż skończy się odliczanie na przycisku."
+     ]
+    },
+    {
+     "h3": "Wyświetlacz pokazuje tylko czerwień",
+     "id": "only-red"
+    },
+    {
+     "p": [
+      "Obraz jest cały czerwony, brakuje zieleni i błękitu, także na logo i obrazach testowych. Wyświetlacz nie dostaje wtedy dość prądu: wewnątrz urządzenia podłączona jest tylko taśma, a kabel zasilający nie. Kabel zasilający wewnątrz urządzenia musi być połączony ze złączami śrubowymi Matrix Portal. Odłącz urządzenie od sieci, podłącz tam kabel i uruchom wyświetlacz ponownie. Jeśli obraz pozostaje czerwony, skontaktuj się z nami."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faq",
+   "title": "Częste pytania",
+   "blocks": [
+    {
+     "h3": "Dlaczego po aktualizacji panel pokazuje własny kod QR?",
+     "id": "own-qr"
+    },
+    {
+     "p": [
+      "Jego wersja nie pasuje już do pozostałych. Proszę zainstalować nową wersję także na innych panelach, po kolei, jak opisano w ",
+      {
+       "i": "Instalacja nowej wersji"
+      },
+      "."
+     ]
+    },
+    {
+     "h3": "Co się dzieje, gdy panel traci zasilanie?",
+     "id": "power"
+    },
+    {
+     "p": [
+      "Pozostałe działają dalej. Może to potrwać około pół minuty. Jeśli mecz był wstrzymany, zamiast meczu może pojawić się kod QR: proszę zeskanować go raz, a mecz wróci."
+     ]
+    },
+    {
+     "h3": "A jeśli przy włączaniu router nie jest jeszcze gotowy?"
+    },
+    {
+     "p": [
+      "Jeśli skonfigurowany już panel nie znajdzie swojej sieci, znów otwiera hotspot. Dopóki żaden telefon nie jest z nim połączony, sam ponawia próbę co 5 minut."
+     ]
+    },
+    {
+     "h3": "A jeśli panel w ogóle się nie uruchamia?"
+    },
+    {
+     "p": [
+      "Wtedy trzeba go ponownie zaprogramować przez gniazdo USB. Proszę się z nami skontaktować."
+     ]
+    },
+    {
+     "h3": "Kto może obsługiwać?"
+    },
+    {
+     "p": [
+      "Każdy w tej samej sieci Wi-Fi może patrzeć, ale obsługiwać może tylko ten, kto miał kod. Dzięki temu widzowie nie ruszają przycisków, lecz to nie jest pełna ochrona: proszę korzystać z zaufanej sieci lub własnego hotspotu."
+     ]
+    },
+    {
+     "h3": "Czy w hali potrzebny jest internet?"
+    },
+    {
+     "p": [
+      "Nie. Podczas gry wszystko działa na panelach, bez serwera i chmury. Wi-Fi potrzebuje internetu tylko do pobrania nowej wersji."
+     ]
+    },
+    {
+     "h3": "Ile telefonów może obsługiwać naraz?"
+    },
+    {
+     "p": [
+      "Do trzech. Dzielą się pracą, na przykład 24 sekundy, zegar i wynik. Jeden tablet może też robić wszystko sam."
+     ]
+    },
+    {
+     "h3": "Jakie sporty?"
+    },
+    {
+     "p": [
+      {
+       "term": "Koszykówka według przepisów FIBA",
+       "note": "GAMiq stosuje przepisy FIBA tak dalece, jak potrafi. FIBA nie testowała GAMiq ani go oficjalnie nie akredytowała."
+      },
+      ", ",
+      {
+       "term": "judo według przepisów IJF i DJB",
+       "note": "GAMiq stosuje przepisy IJF i DJB tak dalece, jak potrafi. Żadna z federacji nie testowała GAMiq ani go oficjalnie nie akredytowała."
+      },
+      ", trening obwodowy, stoper i timer interwałowy. Kolejne są planowane i trafią na panele z nową wersją."
+     ]
+    },
+    {
+     "h3": "Kilka boisk naraz?"
+    },
+    {
+     "p": [
+      "Tak. W tej samej sieci może działać kilka systemów, na przykład po jednym na boisko. Proszę nadać każdemu nazwę w sterowaniu."
+     ]
+    },
+    {
+     "h3": "W jakim języku mówi GAMiq?"
+    },
+    {
+     "p": [
+      "Wybiera się go w sterowaniu pod ",
+      {
+       "i": "Język"
+      },
+      "; obowiązuje dla sterowania i dla napisów na panelach."
+     ]
+    },
+    {
+     "h3": "Ile to kosztuje?"
+    },
+    {
+     "p": [
+      "To zależy od potrzeb: zestaw do złożenia, gotowe urządzenia albo coś pomiędzy. ",
+      {
+       "site": "kontakt",
+       "label": "Proszę do nas napisać"
+      },
+      ", a ustalimy to razem."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "version": "4.12.0",
+ "date": "2026-12-23",
+ "lang": "fr",
+ "major": 4,
+ "summary": [
+  "Avec GAMiq, le match continue si un écran tombe en panne, le réseau de configuration est protégé et les pages ont le même style"
+ ],
+ "intro": [
+  [
+   "Avec GAMiq, le match continue si un écran tombe en panne, le réseau de configuration est protégé et les pages ont le même style. Fonctionne avec tous les écrans de la version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nouveau",
+   "items": [
+    {
+     "title": "Le match continue en cas de panne",
+     "text": [
+      "Un autre écran reprend automatiquement le match et le téléphone passe à lui si besoin. Quand l’écran en panne revient, il rejoint le match tout seul."
+     ]
+    },
+    {
+     "title": "Réseau de configuration protégé",
+     "text": [
+      "Le hotspot a désormais un mot de passe. L’écran l’affiche et le code QR connecte directement le téléphone."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Amélioré",
+   "items": [
+    {
+     "title": "Un même style",
+     "text": [
+      "La page du téléphone et la page de configuration se ressemblent. La configuration est plus simple et s’affiche dans la langue de votre écran."
+     ]
+    },
+    {
+     "title": "Configuration plus sûre",
+     "text": [
+      "La page de configuration ne propose plus de charger un micrologiciel ni d’effacer l’écran."
+     ]
+    },
+    {
+     "title": "Une aide plus claire si un écran tombe en panne",
+     "text": [
+      "Si le téléphone perd la connexion, la page l’explique et dit quoi faire. Les temps s’arrêtent, les touches sont bloquées, les signaux retentissent."
+     ]
+    },
+    {
+     "title": "Mode d’emploi",
+     "text": [
+      "Petites corrections, et la première configuration Wi-Fi est désormais décrite."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Corrigé",
+   "items": [
+    {
+     "title": "La tête est reprise correctement",
+     "text": [
+      "À partir de trois écrans, les autres suivent désormais le nouveau Master au lieu que l’un d’eux prenne la tête seul."
+     ]
+    },
+    {
+     "title": "Plus de klaxon en retard",
+     "text": [
+      "Au déverrouillage du téléphone, aucun signal ne retentit plus après coup."
+     ]
+    },
+    {
+     "title": "Plus de fausse annonce de mise à jour",
+     "text": [
+      "L’ouverture des détails n’indique plus qu’une mise à jour est en cours quand l’écran ne fait que la chercher."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Bon à savoir",
+   "items": [
+    {
+     "title": "Mise à jour",
+     "text": [
+      "Mettez à jour tous les écrans. La version 4 se met à jour par Wi-Fi et garde réglages, calibrage et association."
+     ]
+    },
+    {
+     "title": "Si le téléphone ne suit pas",
+     "text": [
+      "Scannez à nouveau le code QR d’un écran."
+     ]
+    },
+    {
+     "title": "Mot de passe de configuration",
+     "text": [
+      "Chaque démarrage de l’écran crée un nouveau mot de passe pour son réseau. Si vous aviez enregistré l’ancien, oubliez-le et reconnectez-vous avec le mot de passe affiché."
+     ]
+    },
+    {
+     "title": "Redémarrage rare",
+     "text": [
+      "Lors de longs tests, un écran a parfois redémarré une fois faute d’alimentation suffisante. La cause est encore à l’étude."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

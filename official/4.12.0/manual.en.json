@@ -1,0 +1,412 @@
+{
+ "schema": 1,
+ "version": "4.12.0",
+ "lang": "en",
+ "title": "GAMiq manual",
+ "intro": [
+  {
+   "p": [
+    "How to put up GAMiq, set it up and help yourself when something does not work. How to operate during a game is shown by the ",
+    {
+     "i": "Tutorial"
+    },
+    " on your phone, right at the buttons."
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "id": "what-you-need",
+   "title": "What you need",
+   "blocks": [
+    {
+     "ul": [
+      [
+       "One or more GAMiq displays (up to five per game). Each needs power: over USB or the built-in supply."
+      ],
+      [
+       "A WiFi network, for example the one in your clubhouse, and its password. A phone hotspot works too. It has to be a 2.4 GHz network, which almost every router offers."
+      ],
+      [
+       "A phone or tablet. You install no app, the browser is enough."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "first-start",
+   "title": "Set up once",
+   "blocks": [
+    {
+     "p": [
+      "You do these steps only the first time, for each display."
+     ]
+    },
+    {
+     "h3": "1. Switch on the display and connect your phone"
+    },
+    {
+     "p": [
+      "The display creates a small WiFi network of its own, a hotspot. It shows the name of the hotspot and a QR code in turn. Point your phone's camera at the QR code, or choose the name in the phone's WiFi settings. With the QR code the phone connects straight away. If you choose the name by hand, enter the password the display shows below it. It is new every time the display is switched on: if a phone no longer connects, remove the saved network on the phone and scan again."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/hotspot_text-en.png",
+      "alt": "The display shows the name of its hotspot"
+     }
+    },
+    {
+     "img": {
+      "src": "img/qr_hotspot-en.png",
+      "alt": "The display shows the QR code for its hotspot"
+     }
+    },
+    {
+     "h3": "2. Choose your WiFi"
+    },
+    {
+     "p": [
+      "A set-up page opens on your phone. Tap ",
+      {
+       "i": "Set up WiFi"
+      },
+      ", choose your WiFi, enter the password and tap ",
+      {
+       "i": "Save"
+      },
+      ". If the page does not open by itself, type ",
+      {
+       "b": "192.168.4.1"
+      },
+      " into the browser."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/portal_menu-en.png",
+      "alt": "The set-up page on the phone"
+     }
+    },
+    {
+     "img": {
+      "src": "img/portal_wifi-en.png",
+      "alt": "The list of WiFi networks with name, password and save below"
+     }
+    },
+    {
+     "h3": "3. Wait a moment"
+    },
+    {
+     "p": [
+      "The display restarts and connects. A green check mark means it worked. If the hotspot appears again instead, check the password and repeat steps 1 and 2."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/connected-en.png",
+      "alt": "Green check mark: the display is connected to the WiFi"
+     }
+    }
+   ]
+  },
+  {
+   "id": "every-start",
+   "title": "Before every game",
+   "blocks": [
+    {
+     "h3": "1. Switch on all displays"
+    },
+    {
+     "p": [
+      "After about ten seconds they have found each other. There is nothing to choose or set."
+     ]
+    },
+    {
+     "h3": "2. Scan the QR code"
+    },
+    {
+     "p": [
+      "Connect your phone to the same WiFi as the displays. Then scan the QR code on the display: the controls open and your phone may operate."
+     ]
+    },
+    {
+     "p": [
+      "If scanning does not work, type the numbers below the QR code (192.168.178.68 in the example) into the browser, then the six-digit code."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/qr_master-en.png",
+      "alt": "QR code, address and code below it (example values)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "update",
+   "title": "Install a new version",
+   "blocks": [
+    {
+     "p": [
+      "New features and game types reach your displays over WiFi. You need no cable, no tools and no technician."
+     ]
+    },
+    {
+     "h3": "How to start the update"
+    },
+    {
+     "p": [
+      "Open the controls on your phone and tap ",
+      {
+       "i": "Settings"
+      },
+      " (gear). At the display you want to update, tap ",
+      {
+       "i": "Update"
+      },
+      ". The WiFi needs internet for this, and no game may be running. The display shows the progress."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_load-en.png",
+      "alt": "The update is running: the ring fills"
+     }
+    },
+    {
+     "h3": "Green check mark: done"
+    },
+    {
+     "p": [
+      "The display has the new version."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_done-en.png",
+      "alt": "Green check mark: the update worked"
+     }
+    },
+    {
+     "h3": "Red cross: it did not work"
+    },
+    {
+     "p": [
+      "The reason stands below the cross. The display goes on with the old version. Check the internet connection and try again."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_failed-en.png",
+      "alt": "Red cross with the reason for the failure"
+     }
+    },
+    {
+     "h3": "“Back to” and a number"
+    },
+    {
+     "p": [
+      "The new version did not start properly. The display has returned to the old one by itself and works as before."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_back-en.png",
+      "alt": "The display has returned to the old version"
+     }
+    }
+   ]
+  },
+  {
+   "id": "troubleshooting",
+   "title": "When something does not work",
+   "blocks": [
+    {
+     "h3": "Connection lost",
+     "id": "connection"
+    },
+    {
+     "p": [
+      "If your phone says “Connection lost” or the time stands still, it cannot reach the displays. Check that it is on the same WiFi as they are. The game on the displays goes on."
+     ]
+    },
+    {
+     "h3": "No sound",
+     "id": "sound"
+    },
+    {
+     "p": [
+      "The displays have no speaker, the sound comes from your phone."
+     ]
+    },
+    {
+     "ul": [
+      [
+       "If needed, pair a Bluetooth speaker with the phone."
+      ],
+      [
+       "Switch the sound on in the controls and tap the page once after it has loaded."
+      ],
+      [
+       "Keep the controls open and in front. A locked phone stays silent: set the screen lock to the longest time or off before the game."
+      ]
+     ]
+    },
+    {
+     "h3": "The phone does not pair",
+     "id": "pairing"
+    },
+    {
+     "p": [
+      {
+       "b": "The QR code is not recognised:"
+      },
+      " At close range some cameras find the glowing dots hard to read. Hold the phone one to three metres away, or type the numbers below the QR code into the browser."
+     ]
+    },
+    {
+     "p": [
+      {
+       "b": "The code is rejected:"
+      },
+      " Use the code shown below the QR code on the display. After several wrong tries the entry is locked for a moment; wait until the counter on the button has run out."
+     ]
+    },
+    {
+     "h3": "The display shows only red",
+     "id": "only-red"
+    },
+    {
+     "p": [
+      "The picture is all red, green and blue are missing, also on the logo and the test pictures. Then the display does not get enough power: inside the device only the ribbon cable is connected, not the power cable. The power cable inside the device must be connected to the screw terminals of the Matrix Portal. Disconnect the device from the mains, connect the cable there and restart the display. If the picture stays red, get in touch with us."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faq",
+   "title": "Frequently asked questions",
+   "blocks": [
+    {
+     "h3": "Why does a display show its own QR code after an update?",
+     "id": "own-qr"
+    },
+    {
+     "p": [
+      "Its version no longer fits the others. Install the new version on the other displays too, one by one, as described under ",
+      {
+       "i": "Install a new version"
+      },
+      "."
+     ]
+    },
+    {
+     "h3": "What happens if a display loses power?",
+     "id": "power"
+    },
+    {
+     "p": [
+      "The others carry on. This can take about half a minute. If the game was paused, you may then see a QR code instead of the game: scan it once and the game is back."
+     ]
+    },
+    {
+     "h3": "What if the router is not ready at switch-on?"
+    },
+    {
+     "p": [
+      "If a display that is already set up does not find its WiFi, it opens its hotspot again. While no phone is connected to it, it tries the WiFi again by itself every 5 minutes."
+     ]
+    },
+    {
+     "h3": "What if a display no longer starts at all?"
+    },
+    {
+     "p": [
+      "Then it has to be written anew over its USB port. Get in touch with us."
+     ]
+    },
+    {
+     "h3": "Who may operate?"
+    },
+    {
+     "p": [
+      "Anyone on the same WiFi can watch, only those who had the code can operate. This keeps spectators away from the buttons, but it is not complete protection: use a WiFi you trust or a hotspot of your own."
+     ]
+    },
+    {
+     "h3": "Do we need internet in the hall?"
+    },
+    {
+     "p": [
+      "No. During play everything runs on the displays, without a server or a cloud. Only to load a new version does your WiFi need internet."
+     ]
+    },
+    {
+     "h3": "How many phones can operate at once?"
+    },
+    {
+     "p": [
+      "Up to three. They share the work, for example shot clock, game clock and score. A tablet can also operate everything alone."
+     ]
+    },
+    {
+     "h3": "Which sports are there?"
+    },
+    {
+     "p": [
+      {
+       "term": "Basketball by FIBA rules",
+       "note": "GAMiq follows the FIBA rules as far as it can. FIBA has neither tested nor officially accredited it."
+      },
+      ", ",
+      {
+       "term": "judo by IJF and DJB rules",
+       "note": "GAMiq follows the IJF and DJB rules as far as it can. Neither federation has tested or officially accredited it."
+      },
+      ", circuit training, stopwatch and interval timer. More are planned and will reach your displays as a new version."
+     ]
+    },
+    {
+     "h3": "Several courts at the same time?"
+    },
+    {
+     "p": [
+      "Yes. Several systems can run on the same WiFi, for example one per court. Give each its own name in the controls."
+     ]
+    },
+    {
+     "h3": "Which language does GAMiq speak?"
+    },
+    {
+     "p": [
+      "You choose it in the controls under ",
+      {
+       "i": "Language"
+      },
+      "; it applies to the controls and to the texts on the displays."
+     ]
+    },
+    {
+     "h3": "What does it cost?"
+    },
+    {
+     "p": [
+      "That depends on how many displays you need and how they are powered. The ",
+      {
+       "a": "prices of ready-built displays",
+       "href": "https://smengerl.github.io/gamiq-site/en/price/"
+      },
+      " are on the website, a kit is available on request. ",
+      {
+       "site": "kontakt",
+       "label": "Write to us"
+      },
+      "."
+     ]
+    }
+   ]
+  }
+ ]
+}

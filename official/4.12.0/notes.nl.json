@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "version": "4.12.0",
+ "date": "2026-12-23",
+ "lang": "nl",
+ "major": 4,
+ "summary": [
+  "Met GAMiq loopt het spel door als een paneel uitvalt, is het instelnetwerk beveiligd en zien de pagina’s er hetzelfde uit"
+ ],
+ "intro": [
+  [
+   "Met GAMiq loopt het spel door als een paneel uitvalt, is het instelnetwerk beveiligd en zien de pagina’s er hetzelfde uit. Werkt met alle panelen van versie 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nieuw",
+   "items": [
+    {
+     "title": "Het spel loopt door bij uitval",
+     "text": [
+      "Een ander paneel neemt het spel automatisch over en de telefoon gaat er zo nodig naartoe. Komt het uitgevallen paneel terug, dan doet het vanzelf weer mee."
+     ]
+    },
+    {
+     "title": "Beveiligd instelnetwerk",
+     "text": [
+      "De hotspot heeft nu een wachtwoord. Het paneel toont het en de QR-code verbindt de telefoon direct."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbeterd",
+   "items": [
+    {
+     "title": "Eén uiterlijk",
+     "text": [
+      "De telefoonpagina en de instelpagina zien er nu hetzelfde uit. De instelpagina is eenvoudiger en staat in de taal van uw paneel."
+     ]
+    },
+    {
+     "title": "Veiligere instelpagina",
+     "text": [
+      "De instelpagina biedt het uploaden van firmware en het wissen van het paneel niet meer aan."
+     ]
+    },
+    {
+     "title": "Duidelijkere hulp als een paneel uitvalt",
+     "text": [
+      "Verliest de telefoon de verbinding, dan legt de pagina dat uit en wat u kunt doen. Tijden staan stil, spelknoppen zijn geblokkeerd, signalen klinken nog."
+     ]
+    },
+    {
+     "title": "Handleiding",
+     "text": [
+      "Kleine verbeteringen, en de eerste wifi-instelling is nu ook beschreven."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Opgelost",
+   "items": [
+    {
+     "title": "De leiding gaat goed over",
+     "text": [
+      "Vanaf drie panelen volgen de andere nu de nieuwe Master, in plaats van dat een ervan zelf de leiding neemt."
+     ]
+    },
+    {
+     "title": "Geen late hoorn",
+     "text": [
+      "Na het ontgrendelen van de telefoon klinkt er geen signaal meer achteraf."
+     ]
+    },
+    {
+     "title": "Geen onterechte updatemelding",
+     "text": [
+      "Bij het openen van de details staat er niet meer dat een update loopt terwijl het paneel er alleen naar zoekt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Goed om te weten",
+   "items": [
+    {
+     "title": "Bijwerken",
+     "text": [
+      "Werk alle panelen bij. Versie 4 werkt bij via wifi en houdt instellingen, kalibratie en koppeling."
+     ]
+    },
+    {
+     "title": "Als de telefoon niet volgt",
+     "text": [
+      "Scan de QR-code op een paneel opnieuw."
+     ]
+    },
+    {
+     "title": "Wachtwoord bij het instellen",
+     "text": [
+      "Elke start van het paneel maakt een nieuw wachtwoord voor het instelnetwerk. Hebt u het oude netwerk opgeslagen, vergeet het en verbind opnieuw met het getoonde wachtwoord."
+     ]
+    },
+    {
+     "title": "Zelden een herstart",
+     "text": [
+      "In lange tests herstartte een paneel soms één keer door te weinig stroom. De oorzaak wordt nog onderzocht."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}
