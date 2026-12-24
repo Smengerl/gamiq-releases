@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "version": "4.12.1",
+ "date": "2026-12-24",
+ "lang": "de",
+ "major": 4,
+ "summary": [
+  "Diese Version macht die Handyseite im Spiel leichter bedienbar, vor allem auf kleinen Handys"
+ ],
+ "intro": [
+  [
+   "Diese Version macht die Handyseite im Spiel leichter bedienbar, vor allem auf kleinen Handys. Funktioniert mit allen Anzeigen der Version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Tasten bleiben an ihrem Platz",
+     "text": [
+      "Eine Taste, die gerade nicht geht, ist ausgegraut, statt zu verschwinden."
+     ]
+    },
+    {
+     "title": "Judo nebeneinander",
+     "text": [
+      "Weiß und Blau stehen immer nebeneinander. Blau hat eine blaue Markierung, und die Tasten Osaekomi und Hantei tragen die Farbe ihrer Seite."
+     ]
+    },
+    {
+     "title": "Klarere Namen",
+     "text": [
+      "Die Tasten für den Spielabschnitt sind beschriftet, und die Reiter passen in jeder Sprache auf kleine Handys."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Behoben",
+   "items": [
+    {
+     "title": "Alle Tasten erreichbar",
+     "text": [
+      "Auf kleinen Handys und im Querformat lässt sich die Seite bis zu jeder Taste verschieben."
+     ]
+    },
+    {
+     "title": "Kein versehentliches Beenden",
+     "text": [
+      "Ippon, Hansoku-make und Neuer Kampf brauchen im Judo zwei getrennte Tipps. Zurücksetzen ist bei laufender Zeit in Intervall, Farbwechsel und Stoppuhr gesperrt."
+     ]
+    },
+    {
+     "title": "Schnelle Tipps zählen",
+     "text": [
+      "Schnelles Tippen auf Plus oder Minus zählt jetzt jeden Tipp."
+     ]
+    },
+    {
+     "title": "Spielzeit setzen",
+     "text": [
+      "Eine Zeit, die länger als der Spielabschnitt ist, wird auf dessen Länge gesetzt."
+     ]
+    },
+    {
+     "title": "Letzte Intervallrunde",
+     "text": [
+      "Am Ende des Intervalltrainings sind alle Runden als erledigt gezeigt."
+     ]
+    },
+    {
+     "title": "Anleitung",
+     "text": [
+      "Die Anleitung zeigt Ihre eigenen Spieleinstellungen, und Fehler in den Texten sind behoben."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Aktualisieren",
+     "text": [
+      "Aktualisieren Sie alle Anzeigen. Version 4 aktualisiert über WLAN und behält Einstellungen, Farbabgleich und Koppelung."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

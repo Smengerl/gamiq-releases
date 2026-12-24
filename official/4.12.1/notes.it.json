@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "version": "4.12.1",
+ "date": "2026-12-24",
+ "lang": "it",
+ "major": 4,
+ "summary": [
+  "Questa versione rende la pagina del telefono più facile da usare durante il gioco, soprattutto sui telefoni piccoli"
+ ],
+ "intro": [
+  [
+   "Questa versione rende la pagina del telefono più facile da usare durante il gioco, soprattutto sui telefoni piccoli. Funziona con tutti i pannelli della versione 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Migliorato",
+   "items": [
+    {
+     "title": "I tasti restano al loro posto",
+     "text": [
+      "Un tasto che al momento non si può usare è grigio invece di sparire."
+     ]
+    },
+    {
+     "title": "Judo affiancato",
+     "text": [
+      "Bianco e blu stanno sempre uno accanto all’altro. Il blu ha un segno blu, e Osaekomi e Hantei portano il colore del loro lato."
+     ]
+    },
+    {
+     "title": "Nomi più chiari",
+     "text": [
+      "I tasti del periodo hanno un titolo, e le schede stanno sui telefoni piccoli in tutte le lingue."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Corretto",
+   "items": [
+    {
+     "title": "Tutti i tasti raggiungibili",
+     "text": [
+      "Sui telefoni piccoli e in orizzontale la pagina scorre fino a ogni tasto."
+     ]
+    },
+    {
+     "title": "Nessuna fine per errore",
+     "text": [
+      "Ippon, Hansoku-make e il nuovo incontro di judo richiedono due tocchi. L’azzeramento è bloccato mentre il tempo scorre."
+     ]
+    },
+    {
+     "title": "I tocchi rapidi contano",
+     "text": [
+      "Toccando velocemente più o meno ora conta ogni tocco."
+     ]
+    },
+    {
+     "title": "Impostare il tempo di gioco",
+     "text": [
+      "Un tempo più lungo del periodo viene impostato alla durata del periodo."
+     ]
+    },
+    {
+     "title": "Ultimo giro a intervalli",
+     "text": [
+      "Alla fine dell’allenamento tutti i giri risultano completati."
+     ]
+    },
+    {
+     "title": "Guida",
+     "text": [
+      "La guida mostra le vostre impostazioni di gioco e gli errori nei testi sono corretti."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Buono a sapersi",
+   "items": [
+    {
+     "title": "Aggiornamento",
+     "text": [
+      "Aggiornate tutti i pannelli. La versione 4 si aggiorna via Wi-Fi e conserva impostazioni, calibrazione e abbinamento."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

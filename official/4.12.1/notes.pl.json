@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "version": "4.12.1",
+ "date": "2026-12-24",
+ "lang": "pl",
+ "major": 4,
+ "summary": [
+  "Ta wersja ułatwia obsługę strony w telefonie podczas gry, zwłaszcza na małych telefonach"
+ ],
+ "intro": [
+  [
+   "Ta wersja ułatwia obsługę strony w telefonie podczas gry, zwłaszcza na małych telefonach. Działa ze wszystkimi panelami wersji 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Ulepszenia",
+   "items": [
+    {
+     "title": "Przyciski zostają na miejscu",
+     "text": [
+      "Przycisk, którego teraz nie można użyć, jest wyszarzony zamiast znikać."
+     ]
+    },
+    {
+     "title": "Judo obok siebie",
+     "text": [
+      "Biały i niebieski stoją zawsze obok siebie. Niebieski ma niebieski znacznik, a Osaekomi i Hantei mają kolor swojej strony."
+     ]
+    },
+    {
+     "title": "Czytelniejsze nazwy",
+     "text": [
+      "Przyciski części gry mają opis, a zakładki mieszczą się na małych telefonach w każdym języku."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Poprawki",
+   "items": [
+    {
+     "title": "Wszystkie przyciski dostępne",
+     "text": [
+      "Na małych telefonach i w poziomie stronę można przewinąć do każdego przycisku."
+     ]
+    },
+    {
+     "title": "Bez przypadkowego końca",
+     "text": [
+      "Ippon, Hansoku-make i nowa walka w judo wymagają dwóch dotknięć. Zerowanie jest zablokowane, gdy czas biegnie."
+     ]
+    },
+    {
+     "title": "Szybkie dotknięcia się liczą",
+     "text": [
+      "Przy szybkim dotykaniu plusa lub minusa liczy się teraz każde dotknięcie."
+     ]
+    },
+    {
+     "title": "Ustawianie czasu gry",
+     "text": [
+      "Czas dłuższy niż część gry jest ustawiany na jej długość."
+     ]
+    },
+    {
+     "title": "Ostatnia runda interwału",
+     "text": [
+      "Po treningu interwałowym wszystkie rundy są pokazane jako wykonane."
+     ]
+    },
+    {
+     "title": "Samouczek",
+     "text": [
+      "Samouczek pokazuje własne ustawienia gry, a błędy w tekstach są poprawione."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Warto wiedzieć",
+   "items": [
+    {
+     "title": "Aktualizacja",
+     "text": [
+      "Zaktualizuj wszystkie panele. Wersja 4 aktualizuje się przez Wi-Fi i zachowuje ustawienia, kalibrację i parowanie."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

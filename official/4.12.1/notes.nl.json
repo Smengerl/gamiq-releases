@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "version": "4.12.1",
+ "date": "2026-12-24",
+ "lang": "nl",
+ "major": 4,
+ "summary": [
+  "Deze versie maakt de telefoonpagina tijdens het spel makkelijker te bedienen, vooral op kleine telefoons"
+ ],
+ "intro": [
+  [
+   "Deze versie maakt de telefoonpagina tijdens het spel makkelijker te bedienen, vooral op kleine telefoons. Werkt met alle panelen van versie 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Verbeterd",
+   "items": [
+    {
+     "title": "Toetsen blijven op hun plek",
+     "text": [
+      "Een toets die nu niet kan, is grijs in plaats van te verdwijnen."
+     ]
+    },
+    {
+     "title": "Judo naast elkaar",
+     "text": [
+      "Wit en blauw staan altijd naast elkaar. Blauw heeft een blauwe markering, en Osaekomi en Hantei dragen de kleur van hun kant."
+     ]
+    },
+    {
+     "title": "Duidelijkere namen",
+     "text": [
+      "De periodetoetsen hebben nu een opschrift, en de tabbladen passen in elke taal op kleine telefoons."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Opgelost",
+   "items": [
+    {
+     "title": "Alle toetsen bereikbaar",
+     "text": [
+      "Op kleine telefoons en in liggende stand kunt u naar elke toets schuiven."
+     ]
+    },
+    {
+     "title": "Niet per ongeluk beëindigen",
+     "text": [
+      "Ippon, Hansoku-make en de nieuwe judopartij vragen twee tikken. Resetten is geblokkeerd terwijl de tijd loopt."
+     ]
+    },
+    {
+     "title": "Snelle tikken tellen",
+     "text": [
+      "Snel tikken op plus of min telt nu elke tik."
+     ]
+    },
+    {
+     "title": "Speeltijd instellen",
+     "text": [
+      "Een tijd langer dan de periode wordt op de lengte van de periode gezet."
+     ]
+    },
+    {
+     "title": "Laatste intervalronde",
+     "text": [
+      "Aan het einde van de intervaltraining staan alle ronden als gedaan."
+     ]
+    },
+    {
+     "title": "Uitleg",
+     "text": [
+      "De uitleg toont uw eigen spelinstellingen en fouten in de teksten zijn verbeterd."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Goed om te weten",
+   "items": [
+    {
+     "title": "Bijwerken",
+     "text": [
+      "Werk alle panelen bij. Versie 4 werkt bij via wifi en houdt instellingen, kalibratie en koppeling."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

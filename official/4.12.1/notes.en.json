@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "version": "4.12.1",
+ "date": "2026-12-24",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "This release makes the phone page easier to use during a game, above all on small phones"
+ ],
+ "intro": [
+  [
+   "This release makes the phone page easier to use during a game, above all on small phones. Works with all version 4 units."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Keys stay in place",
+     "text": [
+      "A key that does not apply right now is greyed out instead of disappearing."
+     ]
+    },
+    {
+     "title": "Judo side by side",
+     "text": [
+      "White and blue always stand next to each other. Blue has a blue mark, and the Osaekomi and Hantei keys carry the colour of their side."
+     ]
+    },
+    {
+     "title": "Clearer names",
+     "text": [
+      "The period keys now have a caption, and the tab names fit on small phones in every language."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Fixed",
+   "items": [
+    {
+     "title": "All keys reachable",
+     "text": [
+      "On small phones and in landscape the page can be scrolled to every key."
+     ]
+    },
+    {
+     "title": "No accidental ending",
+     "text": [
+      "Ippon, Hansoku-make and New contest in judo need two separate taps. Reset in interval, colour cycle and stopwatch is locked while time runs."
+     ]
+    },
+    {
+     "title": "Quick taps count",
+     "text": [
+      "Tapping plus or minus quickly now counts every tap."
+     ]
+    },
+    {
+     "title": "Setting the game time",
+     "text": [
+      "A time longer than the period is set to the length of the period."
+     ]
+    },
+    {
+     "title": "Last interval round",
+     "text": [
+      "At the end of the interval training all rounds are shown as done."
+     ]
+    },
+    {
+     "title": "Tutorial",
+     "text": [
+      "The tutorial shows your own game settings, and errors in its texts are corrected."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Updating",
+     "text": [
+      "Update all displays. Units on version 4 update over WiFi and keep their settings, calibration and pairing."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "version": "4.12.1",
+ "date": "2026-12-24",
+ "lang": "fr",
+ "major": 4,
+ "summary": [
+  "Cette version rend la page du téléphone plus facile à utiliser pendant le jeu, surtout sur les petits téléphones"
+ ],
+ "intro": [
+  [
+   "Cette version rend la page du téléphone plus facile à utiliser pendant le jeu, surtout sur les petits téléphones. Compatible avec tous les écrans de la version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Amélioré",
+   "items": [
+    {
+     "title": "Les touches restent en place",
+     "text": [
+      "Une touche inutilisable à ce moment est grisée au lieu de disparaître."
+     ]
+    },
+    {
+     "title": "Judo côte à côte",
+     "text": [
+      "Blanc et bleu sont toujours côte à côte. Le bleu a une marque bleue, et Osaekomi et Hantei portent la couleur de leur côté."
+     ]
+    },
+    {
+     "title": "Noms plus clairs",
+     "text": [
+      "Les touches de période ont un titre, et les onglets tiennent sur les petits téléphones dans toutes les langues."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Corrigé",
+   "items": [
+    {
+     "title": "Toutes les touches accessibles",
+     "text": [
+      "Sur les petits téléphones et en paysage, la page défile jusqu’à chaque touche."
+     ]
+    },
+    {
+     "title": "Pas de fin par erreur",
+     "text": [
+      "Ippon, Hansoku-make et le nouveau combat de judo demandent deux appuis. La remise à zéro est bloquée pendant que le temps tourne."
+     ]
+    },
+    {
+     "title": "Les appuis rapides comptent",
+     "text": [
+      "En appuyant vite sur plus ou moins, chaque appui compte désormais."
+     ]
+    },
+    {
+     "title": "Régler le temps de jeu",
+     "text": [
+      "Un temps plus long que la période est réglé sur la durée de la période."
+     ]
+    },
+    {
+     "title": "Dernier tour d’intervalle",
+     "text": [
+      "À la fin de l’entraînement, tous les tours sont affichés comme terminés."
+     ]
+    },
+    {
+     "title": "Tutoriel",
+     "text": [
+      "Le tutoriel montre vos propres réglages de jeu, et des erreurs dans les textes sont corrigées."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Bon à savoir",
+   "items": [
+    {
+     "title": "Mise à jour",
+     "text": [
+      "Mettez à jour tous les écrans. La version 4 se met à jour par Wi-Fi et garde réglages, calibrage et association."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "version": "4.12.1",
+ "date": "2026-12-24",
+ "lang": "es",
+ "major": 4,
+ "summary": [
+  "Esta versión facilita el uso de la página del móvil durante el partido, sobre todo en móviles pequeños"
+ ],
+ "intro": [
+  [
+   "Esta versión facilita el uso de la página del móvil durante el partido, sobre todo en móviles pequeños. Funciona con todas las pantallas de la versión 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "improved",
+   "title": "Mejorado",
+   "items": [
+    {
+     "title": "Las teclas no se mueven",
+     "text": [
+      "Una tecla que ahora no se puede usar aparece en gris en lugar de desaparecer."
+     ]
+    },
+    {
+     "title": "Judo en paralelo",
+     "text": [
+      "Blanco y azul están siempre uno al lado del otro. El azul lleva una marca azul, y Osaekomi y Hantei llevan el color de su lado."
+     ]
+    },
+    {
+     "title": "Nombres más claros",
+     "text": [
+      "Las teclas del periodo tienen ahora un título, y las pestañas caben en móviles pequeños en todos los idiomas."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Corregido",
+   "items": [
+    {
+     "title": "Todas las teclas accesibles",
+     "text": [
+      "En móviles pequeños y en horizontal la página se puede desplazar hasta cada tecla."
+     ]
+    },
+    {
+     "title": "Sin finales por error",
+     "text": [
+      "Ippon, Hansoku-make y el nuevo combate de judo piden dos toques. Reiniciar queda bloqueado mientras corre el tiempo en intervalos, colores y cronómetro."
+     ]
+    },
+    {
+     "title": "Los toques rápidos cuentan",
+     "text": [
+      "Al tocar más o menos deprisa ahora cuenta cada toque."
+     ]
+    },
+    {
+     "title": "Ajustar el tiempo de juego",
+     "text": [
+      "Un tiempo más largo que el periodo se ajusta a la duración del periodo."
+     ]
+    },
+    {
+     "title": "Última ronda del intervalo",
+     "text": [
+      "Al final del entrenamiento todas las rondas aparecen como hechas."
+     ]
+    },
+    {
+     "title": "Tutorial",
+     "text": [
+      "El tutorial muestra sus propios ajustes de juego y se han corregido errores en los textos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Conviene saber",
+   "items": [
+    {
+     "title": "Actualizar",
+     "text": [
+      "Actualice todas las pantallas. La versión 4 se actualiza por Wi-Fi y conserva ajustes, calibración y vinculación."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation",
+  "hardware"
+ ]
+}
