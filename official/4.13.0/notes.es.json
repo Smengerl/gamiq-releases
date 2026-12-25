@@ -1,0 +1,134 @@
+{
+ "schema": 1,
+ "version": "4.13.0",
+ "date": "2026-12-25",
+ "lang": "es",
+ "major": 4,
+ "summary": [
+  "Con GAMiq corrige los relojes más rápido durante el partido, y un toque accidental cuesta menos"
+ ],
+ "intro": [
+  [
+   "Con GAMiq corrige los relojes más rápido durante el partido, y un toque accidental cuesta menos. Funciona con todas las pantallas de la versión 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nuevo",
+   "items": [
+    {
+     "title": "Ajustar el reloj de tiro",
+     "text": [
+      "Con el reloj de tiro parado o agotado, toque el número e introduzca los segundos."
+     ]
+    },
+    {
+     "title": "Reglamento a la vista",
+     "text": [
+      "En judo, la página del móvil muestra el reglamento activo y el tiempo de combate, por ejemplo DJB U15 · 3:00."
+     ]
+    },
+    {
+     "title": "Tiempo tras el final",
+     "text": [
+      "Al final de un periodo o del partido se puede corregir el tiempo de juego."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Mejorado",
+   "items": [
+    {
+     "title": "Las teclas de periodo preguntan",
+     "text": [
+      "En baloncesto, cambiar de periodo requiere dos toques, para no perder el tiempo restante por error."
+     ]
+    },
+    {
+     "title": "Apagar requiere dos toques",
+     "text": [
+      "La tecla que apaga el reloj de tiro necesita dos toques."
+     ]
+    },
+    {
+     "title": "Parar es fácil",
+     "text": [
+      "La tecla de parada destaca tanto como la de inicio."
+     ]
+    },
+    {
+     "title": "Ayuda al actualizar",
+     "text": [
+      "Si una actualización falla, la página del móvil dice qué hacer."
+     ]
+    },
+    {
+     "title": "Lectores de pantalla",
+     "text": [
+      "Las ventanas conservan la posición y las teclas dicen qué cambian."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Corregido",
+   "items": [
+    {
+     "title": "Los 24 segundos esperan",
+     "text": [
+      "Con el juego parado, 24 s reinicia el reloj de tiro sin ponerlo en marcha. Antes del primer inicio la tecla no hace nada."
+     ]
+    },
+    {
+     "title": "El teclado sigue abierto",
+     "text": [
+      "El teclado ya no se cierra mientras ajusta el tiempo de juego."
+     ]
+    },
+    {
+     "title": "Bocina al final",
+     "text": [
+      "La bocina suena también cuando solo quedaba un instante."
+     ]
+    },
+    {
+     "title": "DJB U13 y U11",
+     "text": [
+      "Elegir estos reglamentos ya no muestra en su lugar reglas propias."
+     ]
+    },
+    {
+     "title": "Manual",
+     "text": [
+      "Correcciones sobre el precio y sobre qué hacer si una pantalla solo muestra rojo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Conviene saber",
+   "items": [
+    {
+     "title": "Actualización",
+     "text": [
+      "Actualice todas las pantallas. La versión 4 se actualiza por WiFi y conserva ajustes, calibración y emparejamiento."
+     ]
+    },
+    {
+     "title": "Reinicio poco frecuente",
+     "text": [
+      "Una unidad puede reiniciarse alguna vez por falta de energía. La causa aún se investiga."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

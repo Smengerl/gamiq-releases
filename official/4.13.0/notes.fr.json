@@ -1,0 +1,134 @@
+{
+ "schema": 1,
+ "version": "4.13.0",
+ "date": "2026-12-25",
+ "lang": "fr",
+ "major": 4,
+ "summary": [
+  "Avec GAMiq, vous corrigez les chronos plus vite pendant le match, et un appui involontaire coûte moins"
+ ],
+ "intro": [
+  [
+   "Avec GAMiq, vous corrigez les chronos plus vite pendant le match, et un appui involontaire coûte moins. Fonctionne avec tous les afficheurs de la version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nouveau",
+   "items": [
+    {
+     "title": "Régler le chrono des tirs",
+     "text": [
+      "Chrono des tirs arrêté ou expiré, touchez le nombre et saisissez les secondes."
+     ]
+    },
+    {
+     "title": "Règlement visible",
+     "text": [
+      "En judo, la page du téléphone affiche le règlement actif et la durée du combat, par exemple DJB U15 · 3:00."
+     ]
+    },
+    {
+     "title": "Temps après la fin",
+     "text": [
+      "À la fin d'une période ou du match, le temps de jeu peut être corrigé."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Amélioré",
+   "items": [
+    {
+     "title": "Les touches de période demandent",
+     "text": [
+      "Au basket, changer de période demande deux appuis, pour ne pas perdre le temps restant par erreur."
+     ]
+    },
+    {
+     "title": "Éteindre : deux appuis",
+     "text": [
+      "La touche qui éteint le chrono des tirs demande deux appuis."
+     ]
+    },
+    {
+     "title": "Arrêt facile à viser",
+     "text": [
+      "La touche d'arrêt ressort autant que la touche de départ."
+     ]
+    },
+    {
+     "title": "Aide à la mise à jour",
+     "text": [
+      "Si une mise à jour échoue, la page du téléphone indique quoi faire."
+     ]
+    },
+    {
+     "title": "Lecteurs d'écran",
+     "text": [
+      "Les fenêtres gardent leur position et les touches disent ce qu'elles modifient."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Corrigé",
+   "items": [
+    {
+     "title": "Les 24 secondes attendent",
+     "text": [
+      "Jeu arrêté, 24 s remet le chrono des tirs sans le lancer. Avant le premier départ, la touche ne fait rien."
+     ]
+    },
+    {
+     "title": "Le clavier reste ouvert",
+     "text": [
+      "Le clavier ne se ferme plus pendant le réglage du temps de jeu."
+     ]
+    },
+    {
+     "title": "Signal de fin",
+     "text": [
+      "Le signal retentit aussi quand il ne restait qu'un instant."
+     ]
+    },
+    {
+     "title": "DJB U13 et U11",
+     "text": [
+      "Choisir ces règlements n'affiche plus des règles personnalisées à leur place."
+     ]
+    },
+    {
+     "title": "Manuel",
+     "text": [
+      "Corrections sur le prix et sur la conduite à tenir si un afficheur ne montre que du rouge."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Bon à savoir",
+   "items": [
+    {
+     "title": "Mise à jour",
+     "text": [
+      "Mettez à jour tous les afficheurs. La version 4 se met à jour par WiFi et garde réglages, étalonnage et appairage."
+     ]
+    },
+    {
+     "title": "Redémarrage rare",
+     "text": [
+      "Un appareil peut parfois redémarrer faute d'alimentation. La cause est encore à l'étude."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

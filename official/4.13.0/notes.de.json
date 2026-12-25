@@ -1,0 +1,134 @@
+{
+ "schema": 1,
+ "version": "4.13.0",
+ "date": "2026-12-25",
+ "lang": "de",
+ "major": 4,
+ "summary": [
+  "Mit GAMiq korrigieren Sie die Uhren im Spiel schneller, und ein versehentlicher Tipp kostet weniger"
+ ],
+ "intro": [
+  [
+   "Mit GAMiq korrigieren Sie die Uhren im Spiel schneller, und ein versehentlicher Tipp kostet weniger. Funktioniert mit allen Anzeigen der Version 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Neu",
+   "items": [
+    {
+     "title": "Wurfuhr setzen",
+     "text": [
+      "Steht die Wurfuhr oder ist sie abgelaufen, tippen Sie auf die Zahl und geben die Sekunden ein."
+     ]
+    },
+    {
+     "title": "Regelwerk im Blick",
+     "text": [
+      "Im Judo zeigt die Handyseite das aktive Regelwerk und die Kampfzeit, zum Beispiel DJB U15 · 3:00."
+     ]
+    },
+    {
+     "title": "Zeit zurück nach dem Ende",
+     "text": [
+      "Am Ende eines Spielabschnitts oder des Spiels lässt sich die Spielzeit korrigieren."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbessert",
+   "items": [
+    {
+     "title": "Periodentasten fragen nach",
+     "text": [
+      "Den Spielabschnitt ändern Sie im Basketball mit zwei Tipps, damit die Restzeit nicht versehentlich verloren geht."
+     ]
+    },
+    {
+     "title": "Aus braucht zwei Tipps",
+     "text": [
+      "Die Taste, die die Wurfuhr ausschaltet, braucht zwei Tipps."
+     ]
+    },
+    {
+     "title": "Stopp gut zu treffen",
+     "text": [
+      "Die Taste zum Anhalten fällt so auf wie die zum Starten."
+     ]
+    },
+    {
+     "title": "Hilfe beim Update",
+     "text": [
+      "Schlägt ein Update fehl, sagt die Handyseite, was zu tun ist."
+     ]
+    },
+    {
+     "title": "Screenreader",
+     "text": [
+      "Fenster behalten die Position, und Tasten sagen, was sie ändern."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Behoben",
+   "items": [
+    {
+     "title": "24 Sekunden warten auf Start",
+     "text": [
+      "Bei angehaltenem Spiel setzt 24 s die Wurfuhr zurück, ohne sie zu starten. Vor dem ersten Start bewirkt die Taste nichts."
+     ]
+    },
+    {
+     "title": "Tastatur bleibt offen",
+     "text": [
+      "Die Tastatur schließt sich nicht mehr, während Sie die Spielzeit setzen."
+     ]
+    },
+    {
+     "title": "Signal am Ende",
+     "text": [
+      "Das Signal ertönt auch, wenn nur noch ein Augenblick übrig war."
+     ]
+    },
+    {
+     "title": "DJB U13 und U11",
+     "text": [
+      "Die Wahl dieser Regelwerke zeigt nicht mehr stattdessen eigene Regeln an."
+     ]
+    },
+    {
+     "title": "Handbuch",
+     "text": [
+      "Korrekturen zum Preis und dazu, was zu tun ist, wenn eine Anzeige nur Rot zeigt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Gut zu wissen",
+   "items": [
+    {
+     "title": "Aktualisieren",
+     "text": [
+      "Aktualisieren Sie alle Anzeigen. Version 4 aktualisiert über WLAN und behält Einstellungen, Farbabgleich und Koppelung."
+     ]
+    },
+    {
+     "title": "Seltener Neustart",
+     "text": [
+      "Eine Anzeige kann wegen zu wenig Strom einmal neu starten. Die Ursache wird noch untersucht."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

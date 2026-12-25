@@ -1,0 +1,134 @@
+{
+ "schema": 1,
+ "version": "4.13.0",
+ "date": "2026-12-25",
+ "lang": "en",
+ "major": 4,
+ "summary": [
+  "With GAMiq you correct the clocks faster during a game, and an accidental tap costs less"
+ ],
+ "intro": [
+  [
+   "With GAMiq you correct the clocks faster during a game, and an accidental tap costs less. Works with all version 4 units."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "New",
+   "items": [
+    {
+     "title": "Set the shot clock",
+     "text": [
+      "While the shot clock stands or has run out, tap its number and enter the seconds."
+     ]
+    },
+    {
+     "title": "Rule set in view",
+     "text": [
+      "In judo the phone page shows the active rule set and the contest time, for example DJB U15 · 3:00."
+     ]
+    },
+    {
+     "title": "Time back after the end",
+     "text": [
+      "At the end of a period or of the game, the game time can be corrected."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Improved",
+   "items": [
+    {
+     "title": "Period keys ask first",
+     "text": [
+      "Changing the period in basketball needs two taps, so the remaining time is not lost by accident."
+     ]
+    },
+    {
+     "title": "Off needs two taps",
+     "text": [
+      "The key that switches off the shot clock needs two taps."
+     ]
+    },
+    {
+     "title": "Stop is easy to hit",
+     "text": [
+      "The stop key stands out as much as the start key."
+     ]
+    },
+    {
+     "title": "Help with updates",
+     "text": [
+      "If an update fails, the phone page says what to do."
+     ]
+    },
+    {
+     "title": "Screen readers",
+     "text": [
+      "Pop-ups keep their place, and keys say what they change."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Fixed",
+   "items": [
+    {
+     "title": "24 seconds wait for Start",
+     "text": [
+      "While the game is stopped, 24 s resets the shot clock without starting it. Before the first start the key does nothing."
+     ]
+    },
+    {
+     "title": "Keyboard stays open",
+     "text": [
+      "The keyboard no longer closes while you set the game time."
+     ]
+    },
+    {
+     "title": "Horn at the end",
+     "text": [
+      "The game horn also sounds when only a moment was left."
+     ]
+    },
+    {
+     "title": "DJB U13 and U11",
+     "text": [
+      "Choosing these rule sets no longer shows your own rules instead."
+     ]
+    },
+    {
+     "title": "Manual",
+     "text": [
+      "Corrections on the price and on what to do if a display shows only red."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Good to know",
+   "items": [
+    {
+     "title": "Updating",
+     "text": [
+      "Update all displays. Units on version 4 update over WiFi and keep their settings, calibration and pairing."
+     ]
+    },
+    {
+     "title": "Rare restart",
+     "text": [
+      "A unit can sometimes restart because of low power. The cause is still being investigated."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

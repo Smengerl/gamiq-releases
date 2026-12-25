@@ -1,0 +1,134 @@
+{
+ "schema": 1,
+ "version": "4.13.0",
+ "date": "2026-12-25",
+ "lang": "nl",
+ "major": 4,
+ "summary": [
+  "Met GAMiq corrigeert u de klokken tijdens de wedstrijd sneller, en een per ongeluk getikte toets kost minder"
+ ],
+ "intro": [
+  [
+   "Met GAMiq corrigeert u de klokken tijdens de wedstrijd sneller, en een per ongeluk getikte toets kost minder. Werkt met alle schermen van versie 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nieuw",
+   "items": [
+    {
+     "title": "Schotklok instellen",
+     "text": [
+      "Staat de schotklok stil of is hij afgelopen, tik dan op het getal en voer de seconden in."
+     ]
+    },
+    {
+     "title": "Reglement in beeld",
+     "text": [
+      "Bij judo toont de telefoonpagina het actieve reglement en de wedstrijdtijd, bijvoorbeeld DJB U15 · 3:00."
+     ]
+    },
+    {
+     "title": "Tijd terug na het einde",
+     "text": [
+      "Aan het einde van een periode of van de wedstrijd kan de speeltijd worden gecorrigeerd."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Verbeterd",
+   "items": [
+    {
+     "title": "Periodetoetsen vragen na",
+     "text": [
+      "Bij basketbal vraagt een andere periode twee tikken, zodat de resterende tijd niet per ongeluk verloren gaat."
+     ]
+    },
+    {
+     "title": "Uit vraagt twee tikken",
+     "text": [
+      "De toets die de schotklok uitschakelt, vraagt twee tikken."
+     ]
+    },
+    {
+     "title": "Stop goed te raken",
+     "text": [
+      "De stoptoets valt even goed op als de starttoets."
+     ]
+    },
+    {
+     "title": "Hulp bij updates",
+     "text": [
+      "Mislukt een update, dan zegt de telefoonpagina wat u moet doen."
+     ]
+    },
+    {
+     "title": "Schermlezers",
+     "text": [
+      "Vensters houden hun positie en toetsen zeggen wat ze wijzigen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Opgelost",
+   "items": [
+    {
+     "title": "24 seconden wachten op Start",
+     "text": [
+      "Als het spel stilligt, zet 24 s de schotklok terug zonder hem te starten. Vóór de eerste start doet de toets niets."
+     ]
+    },
+    {
+     "title": "Toetsenbord blijft open",
+     "text": [
+      "Het toetsenbord sluit niet meer terwijl u de speeltijd instelt."
+     ]
+    },
+    {
+     "title": "Signaal aan het einde",
+     "text": [
+      "Het signaal klinkt ook als er nog maar een ogenblik over was."
+     ]
+    },
+    {
+     "title": "DJB U13 en U11",
+     "text": [
+      "Bij het kiezen van deze reglementen verschijnen niet langer eigen regels."
+     ]
+    },
+    {
+     "title": "Handleiding",
+     "text": [
+      "Correcties over de prijs en over wat te doen als een scherm alleen rood toont."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Goed om te weten",
+   "items": [
+    {
+     "title": "Bijwerken",
+     "text": [
+      "Werk alle schermen bij. Versie 4 werkt via WiFi bij en behoudt instellingen, kalibratie en koppeling."
+     ]
+    },
+    {
+     "title": "Zeldzame herstart",
+     "text": [
+      "Een apparaat kan soms opnieuw starten door te weinig stroom. De oorzaak wordt nog onderzocht."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

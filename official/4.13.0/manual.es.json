@@ -1,0 +1,472 @@
+{
+ "schema": 1,
+ "version": "4.13.0",
+ "lang": "es",
+ "title": "Manual de GAMiq",
+ "intro": [
+  {
+   "p": [
+    "Cómo instalar GAMiq, ajustarlo y resolver problemas cuando algo no funciona. El manejo durante un partido lo explica el ",
+    {
+     "i": "Tutorial"
+    },
+    " en su teléfono, justo al lado de los botones."
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "id": "what-you-need",
+   "title": "Qué necesita",
+   "blocks": [
+    {
+     "ul": [
+      [
+       "Una o varias pantallas GAMiq (hasta cinco por partido). Cada una necesita corriente: por USB o por la alimentación integrada."
+      ],
+      [
+       "Una red Wi-Fi, por ejemplo la de la sede del club, y su contraseña. También sirve compartir la conexión de un teléfono. Hace falta una red de 2,4 GHz, que ofrecen casi todos los routers."
+      ],
+      [
+       "Un teléfono o una tableta. No hay que instalar ninguna aplicación, basta el navegador."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mounting",
+   "title": "Colocar y colgar",
+   "blocks": [
+    {
+     "p": [
+      "La pantalla puede estar de pie o colgada en la pared o el techo. Para colgarla, los paneles laterales necesitan ganchos (opcionales)."
+     ]
+    },
+    {
+     "h3": "De pie"
+    },
+    {
+     "ul": [
+      [
+       "Coloque la pantalla sobre una superficie plana y firme, apoyada en los pies de goma."
+      ],
+      [
+       "Tienda el cable de corriente de modo que nadie tropiece con él y no pueda tirar la pantalla."
+      ]
+     ]
+    },
+    {
+     "h3": "Colgada"
+    },
+    {
+     "ul": [
+      [
+       "No coloque la pantalla por encima de jugadores ni de espectadores."
+      ],
+      [
+       "Cada gancho va sujeto con cuatro tornillos. Compruebe antes de cada partido que está firme."
+      ],
+      [
+       "No fije la pantalla a canastas, porterías u otras partes móviles."
+      ],
+      [
+       "El cable de corriente no debe soportar peso."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "first-start",
+   "title": "Instalar una vez",
+   "blocks": [
+    {
+     "p": [
+      "Estos pasos solo hay que hacerlos la primera vez, con cada pantalla."
+     ]
+    },
+    {
+     "h3": "1. Encender la pantalla y conectar el teléfono"
+    },
+    {
+     "p": [
+      "La pantalla crea su propia red Wi-Fi pequeña, un punto de acceso. Muestra por turnos el nombre del punto de acceso y un código QR. Apunte la cámara del teléfono al código QR, o elija el nombre en los ajustes Wi-Fi del teléfono. Con el código QR el teléfono se conecta directamente. Si elige el nombre a mano, escriba la contraseña que la pantalla muestra debajo. Cambia cada vez que se enciende la pantalla: si un teléfono ya no se conecta, borre en él la red guardada y vuelva a escanear."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/hotspot_text-es.png",
+      "alt": "La pantalla muestra el nombre de su punto de acceso"
+     }
+    },
+    {
+     "img": {
+      "src": "img/qr_hotspot-es.png",
+      "alt": "La pantalla muestra el código QR de su punto de acceso"
+     }
+    },
+    {
+     "h3": "2. Elegir su Wi-Fi"
+    },
+    {
+     "p": [
+      "En el teléfono se abre una página de instalación. Toque ",
+      {
+       "i": "Configurar Wi-Fi"
+      },
+      ", elija su Wi-Fi, escriba la contraseña y toque ",
+      {
+       "i": "Guardar"
+      },
+      ". Si la página no se abre sola, escriba ",
+      {
+       "b": "192.168.4.1"
+      },
+      " en el navegador."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/portal_menu-es.png",
+      "alt": "La página de configuración en el móvil"
+     }
+    },
+    {
+     "img": {
+      "src": "img/portal_wifi-es.png",
+      "alt": "La lista de redes wifi, con el nombre, la contraseña y guardar debajo"
+     }
+    },
+    {
+     "h3": "3. Esperar un momento"
+    },
+    {
+     "p": [
+      "La pantalla se reinicia y se conecta. Una marca verde significa que lo ha conseguido. Si vuelve a aparecer el punto de acceso, revise la contraseña y repita los pasos 1 y 2."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/connected-es.png",
+      "alt": "Marca verde: la pantalla está conectada al Wi-Fi"
+     }
+    }
+   ]
+  },
+  {
+   "id": "every-start",
+   "title": "Antes de cada partido",
+   "blocks": [
+    {
+     "h3": "1. Encender todas las pantallas"
+    },
+    {
+     "p": [
+      "En unos diez segundos se habrán encontrado. No hay nada que elegir ni que ajustar."
+     ]
+    },
+    {
+     "h3": "2. Escanear el código QR"
+    },
+    {
+     "p": [
+      "Conecte el teléfono al mismo Wi-Fi que las pantallas. Escanee después el código QR de la pantalla: se abre el control y su teléfono puede manejar."
+     ]
+    },
+    {
+     "p": [
+      "Si el escaneo no funciona, escriba en el navegador los números que hay bajo el código QR (192.168.178.68 en el ejemplo) y después el código de seis cifras."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/qr_master-es.png",
+      "alt": "Código QR, dirección y código debajo (valores de ejemplo)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "update",
+   "title": "Instalar una versión nueva",
+   "blocks": [
+    {
+     "p": [
+      "Las funciones nuevas y los tipos de juego nuevos llegan a sus pantallas por Wi-Fi. No hacen falta cables, herramientas ni técnicos."
+     ]
+    },
+    {
+     "h3": "Iniciar la actualización"
+    },
+    {
+     "p": [
+      "Abra el control en el teléfono y toque ",
+      {
+       "i": "Ajustes"
+      },
+      " (la rueda dentada). En la pantalla que quiera actualizar, toque ",
+      {
+       "i": "Actualizar"
+      },
+      ". El Wi-Fi debe tener internet y no puede haber ningún partido en marcha. La pantalla muestra el progreso."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_load-es.png",
+      "alt": "La actualización está en marcha: el anillo se va llenando"
+     }
+    },
+    {
+     "h3": "Marca verde: listo"
+    },
+    {
+     "p": [
+      "La pantalla tiene la versión nueva."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_done-es.png",
+      "alt": "Marca verde: la actualización se ha hecho"
+     }
+    },
+    {
+     "h3": "Cruz roja: no ha funcionado"
+    },
+    {
+     "p": [
+      "Bajo la cruz aparece el motivo. La pantalla sigue con la versión anterior. Revise la conexión a internet y vuelva a intentarlo."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_failed-es.png",
+      "alt": "Cruz roja con el motivo del error"
+     }
+    },
+    {
+     "h3": "«Volver a» y un número"
+    },
+    {
+     "p": [
+      "La versión nueva no arrancó bien. La pantalla ha vuelto sola a la anterior y funciona como antes."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_back-es.png",
+      "alt": "La pantalla ha vuelto a la versión anterior"
+     }
+    }
+   ]
+  },
+  {
+   "id": "troubleshooting",
+   "title": "Cuando algo no funciona",
+   "blocks": [
+    {
+     "h3": "Conexión perdida",
+     "id": "connection"
+    },
+    {
+     "p": [
+      "Si el teléfono muestra «Conexión perdida» o el tiempo se queda parado, no llega a las pantallas. Compruebe que está en el mismo Wi-Fi que ellas. El partido sigue en las pantallas."
+     ]
+    },
+    {
+     "h3": "No hay sonido",
+     "id": "sound"
+    },
+    {
+     "p": [
+      "Las pantallas no tienen altavoz, el sonido sale de su teléfono."
+     ]
+    },
+    {
+     "ul": [
+      [
+       "Si hace falta, vincule un altavoz Bluetooth con el teléfono."
+      ],
+      [
+       "Active el sonido en el control y toque la página una vez después de cargarla."
+      ],
+      [
+       "Deje el control abierto en primer plano. Un teléfono bloqueado no suena: antes del partido, ponga el bloqueo de pantalla en el tiempo más largo o desactívelo."
+      ]
+     ]
+    },
+    {
+     "h3": "El teléfono no se vincula",
+     "id": "pairing"
+    },
+    {
+     "p": [
+      {
+       "b": "No se reconoce el código QR:"
+      },
+      " de cerca, algunas cámaras leen mal los puntos luminosos. Sostenga el teléfono a una distancia de uno a tres metros, o escriba en el navegador los números que hay bajo el código QR."
+     ]
+    },
+    {
+     "p": [
+      {
+       "b": "El código se rechaza:"
+      },
+      " use el código que aparece bajo el código QR de la pantalla. Tras varios intentos erróneos la entrada se bloquea un momento; espere a que termine la cuenta del botón."
+     ]
+    },
+    {
+     "h3": "La pantalla solo muestra rojo",
+     "id": "only-red"
+    },
+    {
+     "p": [
+      "La imagen es toda roja, faltan el verde y el azul, también en el logotipo y en las imágenes de prueba. Entonces la pantalla no recibe suficiente corriente. ",
+      {
+       "b": "No abra el aparato:"
+      },
+      " dentro puede haber tensión de red. Siga jugando sin esta pantalla y póngase en contacto con el vendedor o con la persona del club responsable de las pantallas."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faq",
+   "title": "Preguntas frecuentes",
+   "blocks": [
+    {
+     "h3": "¿Por qué una pantalla muestra su propio código QR tras una actualización?",
+     "id": "own-qr"
+    },
+    {
+     "p": [
+      "Su versión ya no coincide con las demás. Instale la versión nueva también en las otras pantallas, una a una, como se explica en ",
+      {
+       "i": "Instalar una versión nueva"
+      },
+      "."
+     ]
+    },
+    {
+     "h3": "¿Qué pasa si una pantalla se queda sin corriente?",
+     "id": "power"
+    },
+    {
+     "p": [
+      "Las demás siguen. Esto puede tardar alrededor de medio minuto. Si el partido estaba en pausa, puede que vea un código QR en lugar del partido: escanéelo una vez y el partido vuelve."
+     ]
+    },
+    {
+     "h3": "¿Y si el router no está listo al encender?"
+    },
+    {
+     "p": [
+      "Si una pantalla ya instalada no encuentra su Wi-Fi, vuelve a abrir su punto de acceso. Mientras no haya ningún teléfono conectado a él, lo reintenta sola cada 5 minutos."
+     ]
+    },
+    {
+     "h3": "¿Y si una pantalla ya no arranca?"
+    },
+    {
+     "p": [
+      "Entonces hay que volver a programarla por su puerto USB. Contáctenos."
+     ]
+    },
+    {
+     "h3": "¿Quién puede manejar?"
+    },
+    {
+     "p": [
+      "Cualquiera en el mismo Wi-Fi puede mirar, pero solo maneja quien haya recibido el código. Así los espectadores no tocan los botones, pero no es una protección completa: use un Wi-Fi de confianza o su propio punto de acceso."
+     ]
+    },
+    {
+     "h3": "¿Para qué sirve el Modo de mantenimiento?",
+     "id": "engineering"
+    },
+    {
+     "p": [
+      "Solo para diagnóstico y búsqueda de fallos, no para jugar. Actívelo únicamente si se lo pedimos o mientras busca un fallo, y desactívelo después. Mientras está activado, la pantalla muestra ",
+      {
+       "i": "ENG"
+      },
+      " al arrancar."
+     ]
+    },
+    {
+     "h3": "¿Hace falta internet en el pabellón?"
+    },
+    {
+     "p": [
+      "No. Durante el juego todo funciona en las pantallas, sin servidor ni nube. Su Wi-Fi solo necesita internet para cargar una versión nueva."
+     ]
+    },
+    {
+     "h3": "¿Cuántos teléfonos pueden manejar a la vez?"
+    },
+    {
+     "p": [
+      "Hasta tres. Se reparten el trabajo, por ejemplo los 24 segundos, el reloj y el marcador. Una tableta también puede manejarlo todo sola."
+     ]
+    },
+    {
+     "h3": "¿Qué deportes?"
+    },
+    {
+     "p": [
+      {
+       "term": "Baloncesto según las reglas FIBA",
+       "note": "GAMiq sigue las reglas de la FIBA en lo posible. La FIBA no ha probado ni acreditado oficialmente GAMiq."
+      },
+      ", ",
+      {
+       "term": "judo según las reglas IJF y DJB",
+       "note": "GAMiq sigue las reglas de la IJF y de la DJB en lo posible. Ninguna de las dos federaciones ha probado ni acreditado oficialmente GAMiq."
+      },
+      ", circuito, cronómetro y temporizador de intervalos. Hay más previstos y llegarán a sus pantallas con una versión nueva."
+     ]
+    },
+    {
+     "h3": "¿Varias pistas a la vez?"
+    },
+    {
+     "p": [
+      "Sí. En el mismo Wi-Fi pueden funcionar varios sistemas, por ejemplo uno por pista. Ponga a cada uno su nombre en el control."
+     ]
+    },
+    {
+     "h3": "¿Qué idioma habla GAMiq?"
+    },
+    {
+     "p": [
+      "Usted lo elige en el control, en ",
+      {
+       "i": "Idioma"
+      },
+      "; vale para el control y para los textos de las pantallas."
+     ]
+    },
+    {
+     "h3": "¿Cuánto cuesta?"
+    },
+    {
+     "p": [
+      "Depende de cuántas pantallas necesite y de cómo se alimenten. Los ",
+      {
+       "a": "precios de las pantallas terminadas",
+       "href": "https://smengerl.github.io/gamiq-site/es/price/"
+      },
+      " están en la web; el kit, bajo petición. ",
+      {
+       "site": "kontakt",
+       "label": "Escríbanos"
+      },
+      "."
+     ]
+    }
+   ]
+  }
+ ]
+}

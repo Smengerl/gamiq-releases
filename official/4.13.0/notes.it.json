@@ -1,0 +1,134 @@
+{
+ "schema": 1,
+ "version": "4.13.0",
+ "date": "2026-12-25",
+ "lang": "it",
+ "major": 4,
+ "summary": [
+  "Con GAMiq correggete più in fretta i cronometri durante la partita, e un tocco per sbaglio costa meno"
+ ],
+ "intro": [
+  [
+   "Con GAMiq correggete più in fretta i cronometri durante la partita, e un tocco per sbaglio costa meno. Funziona con tutti i display della versione 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nuovo",
+   "items": [
+    {
+     "title": "Impostare il tempo di tiro",
+     "text": [
+      "Con il cronometro di tiro fermo o scaduto, toccate il numero e inserite i secondi."
+     ]
+    },
+    {
+     "title": "Regolamento in vista",
+     "text": [
+      "Nel judo la pagina del telefono mostra il regolamento attivo e il tempo di gara, per esempio DJB U15 · 3:00."
+     ]
+    },
+    {
+     "title": "Tempo dopo la fine",
+     "text": [
+      "Alla fine di un periodo o della partita si può correggere il tempo di gioco."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Migliorato",
+   "items": [
+    {
+     "title": "I tasti periodo chiedono",
+     "text": [
+      "Nel basket cambiare periodo richiede due tocchi, così il tempo rimasto non va perso per sbaglio."
+     ]
+    },
+    {
+     "title": "Spegni con due tocchi",
+     "text": [
+      "Il tasto che spegne il cronometro di tiro richiede due tocchi."
+     ]
+    },
+    {
+     "title": "Stop facile da premere",
+     "text": [
+      "Il tasto di arresto risalta quanto quello di avvio."
+     ]
+    },
+    {
+     "title": "Aiuto con gli aggiornamenti",
+     "text": [
+      "Se un aggiornamento non riesce, la pagina del telefono dice cosa fare."
+     ]
+    },
+    {
+     "title": "Lettori di schermo",
+     "text": [
+      "Le finestre mantengono la posizione e i tasti dicono cosa cambiano."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Corretto",
+   "items": [
+    {
+     "title": "I 24 secondi aspettano",
+     "text": [
+      "A gioco fermo, 24 s azzera il cronometro di tiro senza avviarlo. Prima del primo avvio il tasto non fa nulla."
+     ]
+    },
+    {
+     "title": "La tastiera resta aperta",
+     "text": [
+      "La tastiera non si chiude più mentre impostate il tempo di gioco."
+     ]
+    },
+    {
+     "title": "Sirena alla fine",
+     "text": [
+      "La sirena suona anche quando restava solo un istante."
+     ]
+    },
+    {
+     "title": "DJB U13 e U11",
+     "text": [
+      "Scegliendo questi regolamenti non compaiono più regole proprie al loro posto."
+     ]
+    },
+    {
+     "title": "Manuale",
+     "text": [
+      "Correzioni sul prezzo e su cosa fare se un display mostra solo rosso."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Buono a sapersi",
+   "items": [
+    {
+     "title": "Aggiornamento",
+     "text": [
+      "Aggiornate tutti i display. La versione 4 si aggiorna via WiFi e mantiene impostazioni, calibrazione e abbinamento."
+     ]
+    },
+    {
+     "title": "Riavvio raro",
+     "text": [
+      "Un apparecchio può a volte riavviarsi per poca corrente. La causa è ancora in esame."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}

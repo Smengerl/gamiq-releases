@@ -1,0 +1,472 @@
+{
+ "schema": 1,
+ "version": "4.13.0",
+ "lang": "fr",
+ "title": "Manuel GAMiq",
+ "intro": [
+  {
+   "p": [
+    "Comment installer GAMiq, le configurer et vous dépanner quand quelque chose ne marche pas. La commande pendant un match est expliquée par le ",
+    {
+     "i": "Tutoriel"
+    },
+    " sur votre téléphone, directement à côté des boutons."
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "id": "what-you-need",
+   "title": "Ce qu’il vous faut",
+   "blocks": [
+    {
+     "ul": [
+      [
+       "Un ou plusieurs écrans GAMiq (jusqu’à cinq par match). Chacun a besoin d’alimentation : par USB ou par l’alimentation intégrée."
+      ],
+      [
+       "Un réseau Wi-Fi, par exemple celui de votre club-house, et son mot de passe. Le partage de connexion d’un téléphone convient aussi. Il faut un réseau 2,4 GHz, que presque toutes les box proposent."
+      ],
+      [
+       "Un téléphone ou une tablette. Aucune application à installer, le navigateur suffit."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mounting",
+   "title": "Poser et suspendre",
+   "blocks": [
+    {
+     "p": [
+      "L’écran peut être posé ou suspendu à un mur ou au plafond. Pour le suspendre, les panneaux latéraux ont besoin de crochets (en option)."
+     ]
+    },
+    {
+     "h3": "Posé"
+    },
+    {
+     "ul": [
+      [
+       "Posez l’écran sur une surface plane et solide, sur ses pieds en caoutchouc."
+      ],
+      [
+       "Faites passer le câble d’alimentation de sorte que personne ne trébuche et qu’il ne puisse pas faire tomber l’écran."
+      ]
+     ]
+    },
+    {
+     "h3": "Suspendu"
+    },
+    {
+     "ul": [
+      [
+       "Ne fixez pas l’écran au-dessus des joueurs ou des spectateurs."
+      ],
+      [
+       "Chaque crochet tient par quatre vis. Vérifiez avant chaque match qu’il est bien serré."
+      ],
+      [
+       "Ne fixez pas l’écran aux paniers, aux buts ou à d’autres éléments mobiles."
+      ],
+      [
+       "Le câble d’alimentation ne doit porter aucun poids."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "first-start",
+   "title": "Installer une fois",
+   "blocks": [
+    {
+     "p": [
+      "Ces étapes ne sont à faire que la première fois, pour chaque écran."
+     ]
+    },
+    {
+     "h3": "1. Allumer l’écran et connecter votre téléphone"
+    },
+    {
+     "p": [
+      "L’écran crée son propre petit réseau Wi-Fi, un point d’accès. Il affiche en alternance le nom du point d’accès et un code QR. Visez le code QR avec l’appareil photo du téléphone, ou choisissez le nom dans les réglages Wi-Fi du téléphone. Avec le code QR, le téléphone se connecte directement. Si vous choisissez le nom à la main, saisissez le mot de passe que l’écran affiche en dessous. Il change à chaque mise en marche : si un téléphone ne se connecte plus, supprimez-y le réseau enregistré et scannez à nouveau."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/hotspot_text-fr.png",
+      "alt": "L’écran affiche le nom de son point d’accès"
+     }
+    },
+    {
+     "img": {
+      "src": "img/qr_hotspot-fr.png",
+      "alt": "L’écran affiche le code QR de son point d’accès"
+     }
+    },
+    {
+     "h3": "2. Choisir votre Wi-Fi"
+    },
+    {
+     "p": [
+      "Une page d’installation s’ouvre sur votre téléphone. Touchez ",
+      {
+       "i": "Configurer le Wi-Fi"
+      },
+      ", choisissez votre Wi-Fi, saisissez le mot de passe et touchez ",
+      {
+       "i": "Enregistrer"
+      },
+      ". Si la page ne s’ouvre pas d’elle-même, tapez ",
+      {
+       "b": "192.168.4.1"
+      },
+      " dans le navigateur."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/portal_menu-fr.png",
+      "alt": "La page de configuration sur le téléphone"
+     }
+    },
+    {
+     "img": {
+      "src": "img/portal_wifi-fr.png",
+      "alt": "La liste des réseaux Wi-Fi, avec en dessous le nom, le mot de passe et l’enregistrement"
+     }
+    },
+    {
+     "h3": "3. Patienter un instant"
+    },
+    {
+     "p": [
+      "L’écran redémarre et se connecte. Une coche verte signifie que c’est réussi. Si le point d’accès réapparaît, vérifiez le mot de passe et reprenez les étapes 1 et 2."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/connected-fr.png",
+      "alt": "Coche verte : l’écran est connecté au Wi-Fi"
+     }
+    }
+   ]
+  },
+  {
+   "id": "every-start",
+   "title": "Avant chaque match",
+   "blocks": [
+    {
+     "h3": "1. Allumer tous les écrans"
+    },
+    {
+     "p": [
+      "Au bout d’une dizaine de secondes, ils se sont trouvés. Il n’y a rien à choisir ni à régler."
+     ]
+    },
+    {
+     "h3": "2. Scanner le code QR"
+    },
+    {
+     "p": [
+      "Connectez votre téléphone au même Wi-Fi que les écrans. Scannez ensuite le code QR de l’écran : les commandes s’ouvrent et votre téléphone peut commander."
+     ]
+    },
+    {
+     "p": [
+      "Si le scan ne marche pas, tapez dans le navigateur les chiffres sous le code QR (192.168.178.68 dans l’exemple), puis le code à six chiffres."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/qr_master-fr.png",
+      "alt": "Code QR, adresse et code en dessous (valeurs d’exemple)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "update",
+   "title": "Installer une nouvelle version",
+   "blocks": [
+    {
+     "p": [
+      "Les nouvelles fonctions et les nouveaux types de jeu arrivent sur vos écrans par le Wi-Fi. Il ne faut ni câble, ni outil, ni technicien."
+     ]
+    },
+    {
+     "h3": "Lancer la mise à jour"
+    },
+    {
+     "p": [
+      "Ouvrez les commandes sur votre téléphone et touchez ",
+      {
+       "i": "Réglages"
+      },
+      " (roue dentée). Pour l’écran à mettre à jour, touchez ",
+      {
+       "i": "Mettre à jour"
+      },
+      ". Le Wi-Fi doit avoir internet, et aucun match ne doit être en cours. L’écran montre la progression."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_load-fr.png",
+      "alt": "La mise à jour est en cours : l’anneau se remplit"
+     }
+    },
+    {
+     "h3": "Coche verte : terminé"
+    },
+    {
+     "p": [
+      "L’écran a la nouvelle version."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_done-fr.png",
+      "alt": "Coche verte : la mise à jour a réussi"
+     }
+    },
+    {
+     "h3": "Croix rouge : échec"
+    },
+    {
+     "p": [
+      "La raison est affichée sous la croix. L’écran continue avec l’ancienne version. Vérifiez la connexion internet et réessayez."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_failed-fr.png",
+      "alt": "Croix rouge avec la raison de l’échec"
+     }
+    },
+    {
+     "h3": "« Retour à » et un numéro"
+    },
+    {
+     "p": [
+      "La nouvelle version n’a pas démarré correctement. L’écran est revenu seul à l’ancienne et fonctionne comme avant."
+     ]
+    },
+    {
+     "img": {
+      "src": "img/update_back-fr.png",
+      "alt": "L’écran est revenu à l’ancienne version"
+     }
+    }
+   ]
+  },
+  {
+   "id": "troubleshooting",
+   "title": "Quand quelque chose ne marche pas",
+   "blocks": [
+    {
+     "h3": "Connexion perdue",
+     "id": "connection"
+    },
+    {
+     "p": [
+      "Si votre téléphone indique « Connexion perdue » ou si le temps reste figé, il n’atteint pas les écrans. Vérifiez qu’il est sur le même Wi-Fi qu’eux. Le match sur les écrans continue."
+     ]
+    },
+    {
+     "h3": "Pas de son",
+     "id": "sound"
+    },
+    {
+     "p": [
+      "Les écrans n’ont pas de haut-parleur, le son vient de votre téléphone."
+     ]
+    },
+    {
+     "ul": [
+      [
+       "Au besoin, associez une enceinte Bluetooth au téléphone."
+      ],
+      [
+       "Activez le son dans les commandes et touchez la page une fois après son chargement."
+      ],
+      [
+       "Gardez les commandes ouvertes au premier plan. Un téléphone verrouillé reste muet : réglez avant le match le verrouillage d’écran sur la durée la plus longue ou désactivez-le."
+      ]
+     ]
+    },
+    {
+     "h3": "Le téléphone ne s’associe pas",
+     "id": "pairing"
+    },
+    {
+     "p": [
+      {
+       "b": "Le code QR n’est pas reconnu :"
+      },
+      " De près, certains appareils photo lisent mal les points lumineux. Tenez le téléphone à un à trois mètres, ou tapez dans le navigateur les chiffres sous le code QR."
+     ]
+    },
+    {
+     "p": [
+      {
+       "b": "Le code est refusé :"
+      },
+      " Utilisez le code affiché sous le code QR de l’écran. Après plusieurs essais erronés, la saisie est bloquée un moment ; attendez la fin du compteur sur le bouton."
+     ]
+    },
+    {
+     "h3": "L’écran n’affiche que du rouge",
+     "id": "only-red"
+    },
+    {
+     "p": [
+      "L’image est entièrement rouge, le vert et le bleu manquent, aussi sur le logo et les images de test. L’écran n’est alors pas assez alimenté. ",
+      {
+       "b": "N’ouvrez pas l’appareil :"
+      },
+      " il peut contenir la tension du secteur. Continuez à jouer sans cet écran et contactez le vendeur ou la personne du club responsable des écrans."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faq",
+   "title": "Questions fréquentes",
+   "blocks": [
+    {
+     "h3": "Pourquoi un écran affiche-t-il son propre code QR après une mise à jour ?",
+     "id": "own-qr"
+    },
+    {
+     "p": [
+      "Sa version ne correspond plus aux autres. Installez la nouvelle version sur les autres écrans aussi, un par un, comme décrit sous ",
+      {
+       "i": "Installer une nouvelle version"
+      },
+      "."
+     ]
+    },
+    {
+     "h3": "Que se passe-t-il si un écran n’est plus alimenté ?",
+     "id": "power"
+    },
+    {
+     "p": [
+      "Les autres continuent. Cela peut prendre environ une demi-minute. Si le match était en pause, il se peut que vous voyiez un code QR au lieu du match : scannez-le une fois et le match revient."
+     ]
+    },
+    {
+     "h3": "Et si la box n’est pas prête à l’allumage ?"
+    },
+    {
+     "p": [
+      "Si un écran déjà installé ne trouve pas son Wi-Fi, il rouvre son point d’accès. Tant qu’aucun téléphone n’y est connecté, il réessaie seul toutes les 5 minutes."
+     ]
+    },
+    {
+     "h3": "Et si un écran ne démarre plus du tout ?"
+    },
+    {
+     "p": [
+      "Il faut alors le reprogrammer par sa prise USB. Contactez-nous."
+     ]
+    },
+    {
+     "h3": "Qui peut commander ?"
+    },
+    {
+     "p": [
+      "Toute personne sur le même Wi-Fi peut regarder, seules celles qui ont eu le code peuvent commander. Cela éloigne les spectateurs des boutons, mais ce n’est pas une protection complète : utilisez un Wi-Fi de confiance ou votre propre point d’accès."
+     ]
+    },
+    {
+     "h3": "À quoi sert le Mode maintenance ?",
+     "id": "engineering"
+    },
+    {
+     "p": [
+      "Uniquement au diagnostic et à la recherche de pannes, pas au jeu. Activez-le seulement si nous vous le demandons ou pendant que vous cherchez une panne, puis désactivez-le. Tant qu’il est actif, l’écran affiche ",
+      {
+       "i": "ENG"
+      },
+      " au démarrage."
+     ]
+    },
+    {
+     "h3": "Faut-il internet dans la salle ?"
+    },
+    {
+     "p": [
+      "Non. Pendant le jeu, tout tourne sur les écrans, sans serveur ni cloud. Votre Wi-Fi n’a besoin d’internet que pour charger une nouvelle version."
+     ]
+    },
+    {
+     "h3": "Combien de téléphones peuvent commander en même temps ?"
+    },
+    {
+     "p": [
+      "Jusqu’à trois. Ils se partagent le travail, par exemple les 24 secondes, le chrono et le score. Une tablette peut aussi tout commander seule."
+     ]
+    },
+    {
+     "h3": "Quels sports ?"
+    },
+    {
+     "p": [
+      {
+       "term": "Basket selon les règles FIBA",
+       "note": "GAMiq suit les règles de la FIBA autant que possible. La FIBA n’a ni testé ni officiellement accrédité GAMiq."
+      },
+      ", ",
+      {
+       "term": "judo selon les règles IJF et DJB",
+       "note": "GAMiq suit les règles de l’IJF et du DJB autant que possible. Aucune des deux fédérations n’a testé ni officiellement accrédité GAMiq."
+      },
+      ", circuit training, chronomètre et minuteur d’intervalles. D’autres sont prévus et arriveront sur vos écrans avec une nouvelle version."
+     ]
+    },
+    {
+     "h3": "Plusieurs terrains en même temps ?"
+    },
+    {
+     "p": [
+      "Oui. Plusieurs systèmes peuvent fonctionner sur le même Wi-Fi, par exemple un par terrain. Donnez à chacun son nom dans les commandes."
+     ]
+    },
+    {
+     "h3": "Quelle langue parle GAMiq ?"
+    },
+    {
+     "p": [
+      "Vous la choisissez dans les commandes sous ",
+      {
+       "i": "Langue"
+      },
+      " ; elle vaut pour les commandes et pour les textes des écrans."
+     ]
+    },
+    {
+     "h3": "Combien ça coûte ?"
+    },
+    {
+     "p": [
+      "Cela dépend du nombre d’écrans et de leur alimentation. Les ",
+      {
+       "a": "tarifs des écrans prêts à l’emploi",
+       "href": "https://smengerl.github.io/gamiq-site/fr/price/"
+      },
+      " sont sur le site, le kit est disponible sur demande. ",
+      {
+       "site": "kontakt",
+       "label": "Écrivez-nous"
+      },
+      "."
+     ]
+    }
+   ]
+  }
+ ]
+}

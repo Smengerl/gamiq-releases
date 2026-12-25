@@ -1,0 +1,134 @@
+{
+ "schema": 1,
+ "version": "4.13.0",
+ "date": "2026-12-25",
+ "lang": "pl",
+ "major": 4,
+ "summary": [
+  "Z GAMiq szybciej poprawisz zegary w trakcie meczu, a przypadkowe dotknięcie kosztuje mniej"
+ ],
+ "intro": [
+  [
+   "Z GAMiq szybciej poprawisz zegary w trakcie meczu, a przypadkowe dotknięcie kosztuje mniej. Działa ze wszystkimi wyświetlaczami wersji 4."
+  ]
+ ],
+ "sections": [
+  {
+   "id": "new",
+   "title": "Nowości",
+   "items": [
+    {
+     "title": "Ustawianie zegara akcji",
+     "text": [
+      "Gdy zegar akcji stoi lub się skończył, dotknij liczby i wpisz sekundy."
+     ]
+    },
+    {
+     "title": "Przepisy na widoku",
+     "text": [
+      "W judo strona w telefonie pokazuje aktywne przepisy i czas walki, na przykład DJB U15 · 3:00."
+     ]
+    },
+    {
+     "title": "Czas po zakończeniu",
+     "text": [
+      "Na koniec kwarty lub meczu można poprawić czas gry."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "improved",
+   "title": "Ulepszenia",
+   "items": [
+    {
+     "title": "Przyciski kwart pytają",
+     "text": [
+      "W koszykówce zmiana kwarty wymaga dwóch dotknięć, aby nie stracić przypadkiem pozostałego czasu."
+     ]
+    },
+    {
+     "title": "Wyłączenie: dwa dotknięcia",
+     "text": [
+      "Przycisk wyłączający zegar akcji wymaga dwóch dotknięć."
+     ]
+    },
+    {
+     "title": "Stop łatwo trafić",
+     "text": [
+      "Przycisk zatrzymania wyróżnia się tak jak przycisk startu."
+     ]
+    },
+    {
+     "title": "Pomoc przy aktualizacji",
+     "text": [
+      "Gdy aktualizacja się nie powiedzie, strona w telefonie mówi, co zrobić."
+     ]
+    },
+    {
+     "title": "Czytniki ekranu",
+     "text": [
+      "Okna zachowują położenie, a przyciski mówią, co zmieniają."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "title": "Poprawki",
+   "items": [
+    {
+     "title": "24 sekundy czekają na start",
+     "text": [
+      "Gdy gra stoi, 24 s ustawia zegar akcji od nowa bez uruchamiania. Przed pierwszym startem przycisk nic nie robi."
+     ]
+    },
+    {
+     "title": "Klawiatura zostaje otwarta",
+     "text": [
+      "Klawiatura nie zamyka się już podczas ustawiania czasu gry."
+     ]
+    },
+    {
+     "title": "Syrena na koniec",
+     "text": [
+      "Syrena brzmi także wtedy, gdy została tylko chwila."
+     ]
+    },
+    {
+     "title": "DJB U13 i U11",
+     "text": [
+      "Po wyborze tych przepisów nie pojawiają się już zamiast nich własne zasady."
+     ]
+    },
+    {
+     "title": "Instrukcja",
+     "text": [
+      "Poprawki dotyczące ceny i postępowania, gdy wyświetlacz pokazuje tylko czerwień."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "good",
+   "title": "Warto wiedzieć",
+   "items": [
+    {
+     "title": "Aktualizacja",
+     "text": [
+      "Zaktualizuj wszystkie wyświetlacze. Wersja 4 aktualizuje się przez WiFi i zachowuje ustawienia, kalibrację i parowanie."
+     ]
+    },
+    {
+     "title": "Rzadki restart",
+     "text": [
+      "Urządzenie może czasem uruchomić się ponownie z braku zasilania. Przyczyna jest jeszcze badana."
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  "simulation"
+ ]
+}
